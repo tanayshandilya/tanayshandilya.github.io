@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Cyber Briefings for India — Tanay Shandilya</title>
+    <link>https://tanayshandilya.github.io/alerts/</link>
+    <description>India-first cybersecurity alerts with plain-English summaries and technical breakdowns.</description>
+    <language>en-IN</language>
+    <item>
+      <title>#ScamAlert | CERT-In Warns Indians About AI-Powered Phishing Scams</title>
+      <link>https://tanayshandilya.github.io/alerts/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/alerts/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</guid>
+      <pubDate>Mon, 28 Dec 2026 14:35:38 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>Peradaban.id Impact: Everyday smartphone, banking, and UPI users in India.</description>
+    </item>
+    <item>
+      <title>#PolicyUpdate | Is India Quantum Ready? What CERT-In and RBI's New Deadlines Mean...</title>
+      <link>https://tanayshandilya.github.io/alerts/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/alerts/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:00 +0000</pubDate>
+      <category>#PolicyUpdate</category>
+      <description>The Crypto Times Impact: Indian organizations, digital platforms, and regulated sectors.</description>
+    </item>
+    <item>
+      <title>#CyberAttack | MeitY Advances India’s AI Roadmap with Trillion-Parameter Models,...</title>
+      <link>https://tanayshandilya.github.io/alerts/posts/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/alerts/posts/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion.html</guid>
+      <pubDate>Mon, 28 Dec 2026 06:06:42 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>CXO Digitalpulse Impact: Affected organizations and users relying on their services.</description>
+    </item>
+  </channel>
+</rss>

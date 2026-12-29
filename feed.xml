@@ -14,6 +14,14 @@
       <description>Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens. Impact: Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.</description>
     </item>
     <item>
+      <title>#ScamAlert | Removing a fraud prevention test from Claude</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html</guid>
+      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>Trending security/privacy discussion on Hacker News (938 points, 663 comments). Review the linked primary report for verified details. Impact: Everyday smartphone, banking, and UPI users in India.</description>
+    </item>
+    <item>
       <title>#TechAdvisory | Apple security flaw under active cyberattacks, warns CERT-In</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-28-apple-security-flaw-under-active-cyberattacks.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-apple-security-flaw-under-active-cyberattacks.html</guid>

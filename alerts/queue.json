@@ -1,35 +1,10 @@
 {
-  "generated_at": "2026-12-29T18:55:33.963006+00:00",
+  "generated_at": "2026-12-29T18:56:49.159052+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 14,
-  "unposted_count": 3,
+  "unposted_count": 2,
   "unposted_items": [
-    {
-      "slug": "2026-12-29-cert-in-issues-high-severity-security-warning",
-      "headline": "CERT-In issues high-severity security warning for Apple devices",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T10:19:14+00:00",
-      "published_at_iso": "2026-12-29T18:55:19.562015+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "DNA India",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-cert-in-issues-high-severity-security-warning.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-5.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | CERT-In issues high-severity security warning for Apple devices*\n_🗓 Dec 29, 2026 · HIGH · India_\n\n> *Quick Take:* CERT-In issued a high-severity alert warning Apple device users about critical security flaws that could allow hackers to gain control.\n\n👥 *Who's affected:* Users of iPhones, iPads, and Apple Watches in India could be affected by these vulnerabilities.\n\n🛡 *What to do now:*\n- Update your iPhone, iPad, and Apple Watch to the latest software version\n- Enable automatic software updates in your Apple device settings\n- Report any suspicious device behavior to cybercrime.gov.in\n\n📖 *Full breakdown & source (DNA India):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-cert-in-issues-high-severity-security-warning.html\n_— Tanay Shandilya_"
-    },
     {
       "slug": "2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach",
       "headline": "Hackers Steal Google Gemini 4 AI Code in Breach",
@@ -93,8 +68,8 @@
       "reported_date": "Dec 29, 2026",
       "published_iso": "2026-12-29T10:19:14+00:00",
       "published_at_iso": "2026-12-29T18:55:19.562015+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2026-12-29T18:56:43.337243+00:00",
       "source_name": "DNA India",
       "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-cert-in-issues-high-severity-security-warning.html",
       "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning.png",

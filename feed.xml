@@ -30,6 +30,14 @@
       <description>India's cyber agency CERT-In has issued a high-severity warning regarding actively exploited security flaws in Apple devices. Impact: Apple device users across India are at risk of potential attacks exploiting these vulnerabilities.</description>
     </item>
     <item>
+      <title>#AIRisk | Claude Desktop may be secretly checking your device</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-28-claude-desktop-may-be-secretly-checking-your.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-claude-desktop-may-be-secretly-checking-your.html</guid>
+      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+      <category>#AIRisk</category>
+      <description>Claude Desktop includes a hidden device‑check that silently gathers system information without clear user consent. Impact: Indian users running Claude Desktop on Windows or macOS could have their device details collected unnoticed.</description>
+    </item>
+    <item>
       <title>#ScamAlert | CERT-In Warns Indians About AI-Powered Phishing Scams</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</guid>

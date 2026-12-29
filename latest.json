@@ -21,7 +21,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-6.png"
   ],
   "whatsapp_caption": "⚠️ *#CyberAttack | Ansible Galaxy Breached to Steal GitHub Tokens*\n_🗓 Dec 29, 2026 · HIGH · India_\n\n> *Quick Take:* Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens.\n\n👥 *Who's affected:* Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.\n\n🛡 *What to do now:*\n- Check your GitHub account for unauthorized OAuth app access\n- Revoke unknown or suspicious third-party access tokens\n- Audit downloaded Ansible collections for malicious code\n\n📖 *Full breakdown & source (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-29T09:57:24.653314+00:00",
+  "generated_at": "2026-12-29T10:17:33.655867+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 8,

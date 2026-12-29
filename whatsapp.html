@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <title>WhatsApp Queue | Cyber Briefings for India</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    .wa-toolbar { display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin:1.25rem 0 1.5rem; }
+    .wa-stats { font-family:"IBM Plex Mono", monospace; font-size:0.88rem; color:#065f46; font-weight:600; }
+    .wa-list { display:grid; gap:1rem; }
+    .wa-item { background:#fff; border:1px solid #d1e3dc; border-radius:12px; padding:1.1rem 1.2rem; display:grid; gap:0.75rem; }
+    .wa-item.is-posted { opacity:0.65; background:#f8fbfa; }
+    .wa-head { display:flex; flex-wrap:wrap; gap:0.6rem; align-items:flex-start; justify-content:space-between; }
+    .wa-title { font-family:"Poppins", sans-serif; font-size:1.08rem; font-weight:700; margin:0; color:#0f172a; }
+    .wa-meta { font-family:"IBM Plex Mono", monospace; font-size:0.78rem; color:#475569; }
+    .wa-check { display:inline-flex; align-items:center; gap:0.45rem; font-weight:600; font-size:0.9rem; cursor:pointer; user-select:none; white-space:nowrap; }
+    .wa-check input { width:1.1rem; height:1.1rem; accent-color:#059669; cursor:pointer; }
+    .wa-actions { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; }
+    .wa-slides { display:flex; flex-wrap:wrap; gap:0.4rem; }
+    .wa-slides a { font-family:"IBM Plex Mono", monospace; font-size:0.78rem; padding:0.25rem 0.55rem; border:1px solid #cbd5e1; border-radius:6px; text-decoration:none; color:#0f172a; background:#f8fafc; }
+    .wa-caption { white-space:pre-wrap; font-family:"Inter", sans-serif; font-size:0.86rem; background:#f4f8f6; border:1px solid #d1e3dc; border-radius:8px; padding:0.75rem; margin:0; color:#1e293b; }
+    .wa-badge-pending { background:#fef3c7; color:#92400e; padding:0.15rem 0.5rem; border-radius:999px; font-family:"IBM Plex Mono", monospace; font-size:0.72rem; font-weight:700; }
+    .wa-badge-sent { background:#d1fae5; color:#065f46; padding:0.15rem 0.5rem; border-radius:999px; font-family:"IBM Plex Mono", monospace; font-size:0.72rem; font-weight:700; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container nav-bar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;CB/&gt;</span><span>Cyber Briefings</span><span class="brand-sub">by Tanay Shandilya</span></a><nav class="nav-links" aria-label="Primary"><a class="nav-btn" href="https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q" rel="noopener">WhatsApp</a><a class="nav-btn nav-btn-primary" href="https://t.me/imtanayshandilya" rel="noopener">Telegram</a><a class="nav-btn" href="feed.xml">RSS</a></nav></div></header>
+  <main id="main" class="container">
+    <a class="back-link" href="index.html">← All briefings</a>
+    <header class="archive-head" style="margin-bottom:0.5rem">
+      <div>
+        <span class="eyebrow">Mobile Checklist · Saved On This Device</span>
+        <h1>WhatsApp Posting Queue</h1>
+        <p class="archive-sub">See which approved briefings still need posting to WhatsApp. Copy any caption, grab slides, and tick off what you've sent.</p>
+      </div>
+      <div class="hero-actions"><a class="btn btn-primary" href="https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q" rel="noopener">Open WhatsApp Channel ↗</a></div>
+    </header>
+    <div class="wa-toolbar">
+      <div class="wa-stats" id="wa-stats">Loading…</div>
+      <div class="filters">
+        <button type="button" class="filter-pill" data-wa-filter="pending" aria-pressed="true">Pending only</button>
+        <button type="button" class="filter-pill" data-wa-filter="all" aria-pressed="false">Show all</button>
+      </div>
+    </div>
+    <section class="wa-list" id="wa-list" aria-label="WhatsApp posting checklist"></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Tanay Shandilya — Cybersecurity Expert · AI Security</span><span>Plain-English cybersecurity briefings · <a href="feed.xml">Subscribe via RSS</a></span></div></footer>
+  <script>
+    (function () {
+      const KEY = 'cb_wa_posted_slugs_v1';
+      const items = [{"slug": "2026-12-29-ansible-galaxy-breached-to-steal-github-tokens", "headline": "Ansible Galaxy Breached to Steal GitHub Tokens", "category": "cyber_attack", "hashtag": "#CyberAttack", "severity": "high", "india_relevant": true, "reported_date": "Dec 29, 2026", "published_iso": "2026-12-29T03:17:05+00:00", "published_at_iso": "2026-12-29T09:47:30+00:00", "source_name": "The Hacker News", "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.png", "slide_count": 6, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-5.png", "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-6.png"], "whatsapp_caption": "⚠️ *#CyberAttack | Ansible Galaxy Breached to Steal GitHub Tokens*\n_🗓 Dec 29, 2026 · HIGH · India_\n\n> *Quick Take:* Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens.\n\n👥 *Who's affected:* Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.\n\n🛡 *What to do now:*\n- Check your GitHub account for unauthorized OAuth app access\n- Revoke unknown or suspicious third-party access tokens\n- Audit downloaded Ansible collections for malicious code\n\n📖 *Full breakdown & source (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-28-major-indian-banks-face-cyber-attacks-in", "headline": "Major Indian Banks Face Cyber Attacks in December", "category": "cyber_attack", "hashtag": "#CyberAttack", "severity": "high", "india_relevant": true, "reported_date": "Dec 28, 2026", "published_iso": "2026-12-28T06:35:43+00:00", "published_at_iso": "2026-12-29T09:47:00+00:00", "source_name": "Deccan Herald", "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-major-indian-banks-face-cyber-attacks-in.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in.png", "slide_count": 5, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-5.png"], "whatsapp_caption": "⚠️ *#CyberAttack | Major Indian Banks Face Cyber Attacks in December*\n_🗓 Dec 28, 2026 · HIGH · India_\n\n> *Quick Take:* Major Indian financial institutions including Axis Bank and SBI faced cyber attacks in December, raising digital security concerns.\n\n👥 *Who's affected:* Bank customers across India using digital banking services could be affected by security breaches.\n\n🛡 *What to do now:*\n- Monitor your bank accounts regularly for unauthorized transactions\n- Change your net banking passwords and enable multi-factor auth\n- Report financial fraud immediately to cybercrime.gov.in or `1930`\n\n📖 *Full breakdown & source (Deccan Herald):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-major-indian-banks-face-cyber-attacks-in.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-28-apple-security-flaw-under-active-cyberattacks", "headline": "Apple security flaw under active cyberattacks, warns CERT-In", "category": "tech_advisory", "hashtag": "#TechAdvisory", "severity": "high", "india_relevant": true, "reported_date": "Dec 28, 2026", "published_iso": "2026-12-28T21:40:43+00:00", "published_at_iso": "2026-12-28T21:40:43+00:00", "source_name": "electronics.economictimes.indiatimes.com", "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-apple-security-flaw-under-active-cyberattacks.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks.png", "slide_count": 6, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-5.png", "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-6.png"], "whatsapp_caption": "🛠️ *#TechAdvisory | Apple security flaw under active cyberattacks, warns CERT-In*\n_🗓 Dec 28, 2026 · HIGH · India_\n\n> *Quick Take:* India's cyber agency CERT-In has issued a high-severity warning regarding actively exploited security flaws in Apple devices.\n\n👥 *Who's affected:* Apple device users across India are at risk of potential attacks exploiting these vulnerabilities.\n\n🛡 *What to do now:*\n- Update your Apple devices immediately\n- Enable automatic updates in settings\n- Restart your device after updating\n\n🧑‍💻 *For experts:* Advisory issued by CERT-In\n\n📖 *Full breakdown & source (electronics.economictimes.indiatimes.com):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-apple-security-flaw-under-active-cyberattacks.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-28-cert-in-warns-indians-about-ai-powered-phishing", "headline": "CERT-In Warns Indians About AI-Powered Phishing Scams", "category": "scam_alert", "hashtag": "#ScamAlert", "severity": "high", "india_relevant": true, "reported_date": "Dec 28, 2026", "published_iso": "2026-12-28T14:35:38+00:00", "published_at_iso": "2026-12-28T14:35:38+00:00", "source_name": "Peradaban.id", "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.png", "slide_count": 5, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing-slide-5.png"], "whatsapp_caption": "🚨 *#ScamAlert | CERT-In Warns Indians About AI-Powered Phishing Scams*\n_🗓 Dec 28, 2026 · HIGH · India_\n\n> *Quick Take:* Peradaban.id\n\n👥 *Who's affected:* Everyday smartphone, banking, and UPI users in India.\n\n🛡 *What to do now:*\n- Ignore unexpected links, APKs, or urgent threats\n- Verify directly in the official app or website\n- Report cyber fraud: call `1930` or cybercrime.gov.in\n\n📖 *Full breakdown & source (Peradaban.id):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis", "headline": "Is India Quantum Ready? What CERT-In and RBI's New Deadlines Mean...", "category": "policy_update", "hashtag": "#PolicyUpdate", "severity": "medium", "india_relevant": true, "reported_date": "Dec 28, 2026", "published_iso": "2026-12-28T07:27:00+00:00", "published_at_iso": "2026-12-28T07:27:00+00:00", "source_name": "The Crypto Times", "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.png", "slide_count": 5, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-5.png"], "whatsapp_caption": "📜 *#PolicyUpdate | Is India Quantum Ready? What CERT-In and RBI's New Deadlines Mean...*\n_🗓 Dec 28, 2026 · MEDIUM · India_\n\n> *Quick Take:* The Crypto Times\n\n👥 *Who's affected:* Indian organizations, digital platforms, and regulated sectors.\n\n🛡 *What to do now:*\n- Review the key rule changes in the linked report\n- Businesses: check compliance timelines with your team\n- Follow official CERT-In / regulator announcements\n\n📖 *Full breakdown & source (The Crypto Times):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-28-meity-advances-indias-ai-roadmap-with-trillion", "headline": "MeitY Advances India’s AI Roadmap with Trillion-Parameter Models,...", "category": "cyber_attack", "hashtag": "#CyberAttack", "severity": "medium", "india_relevant": true, "reported_date": "Dec 28, 2026", "published_iso": "2026-12-28T06:06:42+00:00", "published_at_iso": "2026-12-28T06:06:42+00:00", "source_name": "CXO Digitalpulse", "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion.png", "slide_count": 5, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion-slide-5.png"], "whatsapp_caption": "⚠️ *#CyberAttack | MeitY Advances India’s AI Roadmap with Trillion-Parameter Models,...*\n_🗓 Dec 28, 2026 · MEDIUM · India_\n\n> *Quick Take:* CXO Digitalpulse\n\n👥 *Who's affected:* Affected organizations and users relying on their services.\n\n🛡 *What to do now:*\n- Stay alert for phishing tied to this incident\n- Update your devices and keep backups offline\n- Follow official updates before sharing unverified news\n\n📖 *Full breakdown & source (CXO Digitalpulse):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-meity-advances-indias-ai-roadmap-with-trillion.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-28-senior-citizens-scammed-of-rs-76-crore", "headline": "Senior Citizens Scammed of Rs 7.6 Crore", "category": "scam_alert", "hashtag": "#ScamAlert", "severity": "high", "india_relevant": true, "reported_date": "Dec 28, 2026", "published_iso": "2026-12-28T02:12:49+00:00", "published_at_iso": "2026-12-28T02:12:49+00:00", "source_name": "The New Indian Express", "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-senior-citizens-scammed-of-rs-76-crore.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-senior-citizens-scammed-of-rs-76-crore.png", "slide_count": 5, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-28-senior-citizens-scammed-of-rs-76-crore-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-28-senior-citizens-scammed-of-rs-76-crore-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-28-senior-citizens-scammed-of-rs-76-crore-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-28-senior-citizens-scammed-of-rs-76-crore-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-28-senior-citizens-scammed-of-rs-76-crore-slide-5.png"], "whatsapp_caption": "🚨 *#ScamAlert | Senior Citizens Scammed of Rs 7.6 Crore*\n_🗓 Dec 28, 2026 · HIGH · India_\n\n> *Quick Take:* Fraudsters pretended to be officials and claimed a digital arrest, tricking senior citizens in Tiruchirappalli into paying Rs 7.6 crore.\n\n👥 *Who's affected:* Senior citizens and other residents in Tamil Nadu who may receive similar fake arrest calls could be targeted.\n\n🛡 *What to do now:*\n- Do not share personal or bank details with unknown callers.\n- Verify any arrest claim with local police before paying.\n- Report the fraud to `1930` or cybercrime.gov.in.\n\n📖 *Full breakdown & source (The New Indian Express):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-senior-citizens-scammed-of-rs-76-crore.html\n_— Tanay Shandilya_"}, {"slug": "2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses", "headline": "Digital arrest scams cause Rs 55,000 crore losses", "category": "scam_alert", "hashtag": "#ScamAlert", "severity": "critical", "india_relevant": true, "reported_date": "Dec 27, 2026", "published_iso": "2026-12-27T10:11:51+00:00", "published_at_iso": "2026-12-27T10:11:51+00:00", "source_name": "Indian Television Dot Com", "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses.html", "card_url": "https://tanayshandilya.github.io/cards/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses.png", "slide_count": 5, "slide_urls": ["https://tanayshandilya.github.io/cards/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses-slide-1.png", "https://tanayshandilya.github.io/cards/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses-slide-2.png", "https://tanayshandilya.github.io/cards/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses-slide-3.png", "https://tanayshandilya.github.io/cards/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses-slide-4.png", "https://tanayshandilya.github.io/cards/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses-slide-5.png"], "whatsapp_caption": "🚨 *#ScamAlert | Digital arrest scams cause Rs 55,000 crore losses*\n_🗓 Dec 27, 2026 · CRITICAL · India_\n\n> *Quick Take:* Fraudsters posing as law enforcement officials have scammed victims out of Rs 55,000 crore over the last five years using digital arrest tactics.\n\n👥 *Who's affected:* Everyday internet users and families across India are targeted by these high-stakes impersonation scams.\n\n🛡 *What to do now:*\n- Disconnect immediately and do not pay any money\n- Report instantly on cybercrime.gov.in or call `1930`\n- Block the numbers used by the fake officers\n\n📖 *Full breakdown & source (Indian Television Dot Com):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-27-digital-arrest-scams-cause-rs-55000-crore-losses.html\n_— Tanay Shandilya_"}];
+      let filter = 'pending';
+      const load = () => {
+        try { return new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); }
+        catch { return new Set(); }
+      };
+      const save = (set) => localStorage.setItem(KEY, JSON.stringify(Array.from(set)));
+      let posted = load();
+      const list = document.getElementById('wa-list');
+      const stats = document.getElementById('wa-stats');
+      const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+      function render() {
+        const pendingCount = items.filter((it) => !posted.has(it.slug)).length;
+        const sentCount = items.length - pendingCount;
+        stats.textContent = `${pendingCount} pending · ${sentCount} sent (saved on this browser)`;
+        const shown = filter === 'pending' ? items.filter((it) => !posted.has(it.slug)) : items;
+        if (!shown.length) {
+          list.innerHTML = '<div class="empty-state"><p>All caught up! Every recent briefing is marked posted to WhatsApp.</p></div>';
+          return;
+        }
+        list.innerHTML = shown.map((it) => {
+          const isSent = posted.has(it.slug);
+          const slideLinks = (it.slide_urls || []).map((u, idx) =>
+            `<a href="${esc(u)}" target="_blank" rel="noopener">Slide ${idx + 1}</a>`
+          ).join('');
+          return `<article class="wa-item ${isSent ? 'is-posted' : ''}">
+            <div class="wa-head">
+              <div>
+                <div class="wa-meta">
+                  <span class="${isSent ? 'wa-badge-sent' : 'wa-badge-pending'}">${isSent ? 'SENT' : 'PENDING'}</span>
+                  · ${esc(it.hashtag)} · ${esc(String(it.severity || '').toUpperCase())} · ${esc(it.reported_date)} · ${esc(it.source_name)}
+                </div>
+                <h2 class="wa-title">${esc(it.headline)}</h2>
+              </div>
+              <label class="wa-check">
+                <input type="checkbox" data-wa-toggle="${esc(it.slug)}" ${isSent ? 'checked' : ''}>
+                <span>Posted to WA</span>
+              </label>
+            </div>
+            <div class="wa-actions">
+              <button type="button" class="btn btn-primary" data-wa-copy="${esc(it.slug)}">Copy WhatsApp Caption</button>
+              <a class="btn" href="posts/${esc(it.slug)}.html">View Slides ↗</a>
+              <div class="wa-slides">${slideLinks}</div>
+            </div>
+            <details>
+              <summary style="cursor:pointer;font-size:0.86rem;color:#047857;font-weight:600">Preview caption</summary>
+              <pre class="wa-caption">${esc(it.whatsapp_caption)}</pre>
+            </details>
+          </article>`;
+        }).join('');
+
+        list.querySelectorAll('[data-wa-toggle]').forEach((cb) => {
+          cb.addEventListener('change', () => {
+            const slug = cb.dataset.waToggle;
+            if (cb.checked) posted.add(slug); else posted.delete(slug);
+            save(posted);
+            render();
+          });
+        });
+        list.querySelectorAll('[data-wa-copy]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const item = items.find((x) => x.slug === btn.dataset.waCopy);
+            if (!item) return;
+            try {
+              await navigator.clipboard.writeText(item.whatsapp_caption);
+              const old = btn.textContent;
+              btn.textContent = 'Copied ✓';
+              setTimeout(() => { btn.textContent = old; }, 1500);
+            } catch {
+              prompt('Copy caption:', item.whatsapp_caption);
+            }
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-wa-filter]').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          filter = pill.dataset.waFilter;
+          document.querySelectorAll('[data-wa-filter]').forEach((p) => p.setAttribute('aria-pressed', String(p === pill)));
+          render();
+        });
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>

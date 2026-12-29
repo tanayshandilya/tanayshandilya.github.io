@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#AIRisk | Hackers Steal Google Gemini 4 AI Code in Breach</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:11:48 +0000</pubDate>
+      <category>#AIRisk</category>
+      <description>Hackers breached Google's cloud testing environment on Christmas and stole source code for the Gemini 4 Hydrogen and Carbon AI models using an employee credential flaw. Impact: Global users and developers relying on Google AI tools could face security risks from exposed AI model code.</description>
+    </item>
+    <item>
       <title>#CyberAttack | SBI Digital Services Outage Lasts Over 5 Hours</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html</guid>

@@ -1,24 +1,24 @@
 {
-  "slug": "2026-12-28-apple-security-flaw-under-active-cyberattacks",
-  "headline": "Apple security flaw under active cyberattacks, warns CERT-In",
-  "category": "tech_advisory",
-  "hashtag": "#TechAdvisory",
+  "slug": "2026-12-29-ansible-galaxy-breached-to-steal-github-tokens",
+  "headline": "Ansible Galaxy Breached to Steal GitHub Tokens",
+  "category": "cyber_attack",
+  "hashtag": "#CyberAttack",
   "severity": "high",
-  "reported_date": "Dec 28, 2026",
-  "published_iso": "2026-12-28T21:40:43+00:00",
-  "source_name": "electronics.economictimes.indiatimes.com",
-  "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-apple-security-flaw-under-active-cyberattacks.html",
+  "reported_date": "Dec 29, 2026",
+  "published_iso": "2026-12-29T03:17:05+00:00",
+  "source_name": "The Hacker News",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks.png",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-28-apple-security-flaw-under-active-cyberattacks-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-6.png"
   ],
-  "whatsapp_caption": "🛠️ *#TechAdvisory | Apple security flaw under active cyberattacks, warns CERT-In*\n_🗓 Dec 28, 2026 · HIGH · India_\n\n> *Quick Take:* India's cyber agency CERT-In has issued a high-severity warning regarding actively exploited security flaws in Apple devices.\n\n👥 *Who's affected:* Apple device users across India are at risk of potential attacks exploiting these vulnerabilities.\n\n🛡 *What to do now:*\n- Update your Apple devices immediately\n- Enable automatic updates in settings\n- Restart your device after updating\n\n🧑‍💻 *For experts:* Advisory issued by CERT-In\n\n📖 *Full breakdown & source (electronics.economictimes.indiatimes.com):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-apple-security-flaw-under-active-cyberattacks.html\n_— Tanay Shandilya_"
+  "whatsapp_caption": "⚠️ *#CyberAttack | Ansible Galaxy Breached to Steal GitHub Tokens*\n_🗓 Dec 29, 2026 · HIGH · India_\n\n> *Quick Take:* Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens.\n\n👥 *Who's affected:* Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.\n\n🛡 *What to do now:*\n- Check your GitHub account for unauthorized OAuth app access\n- Revoke unknown or suspicious third-party access tokens\n- Audit downloaded Ansible collections for malicious code\n\n📖 *Full breakdown & source (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html\n_— Tanay Shandilya_"
 }

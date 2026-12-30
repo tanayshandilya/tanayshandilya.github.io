@@ -30,6 +30,14 @@
       <description>CERT-In issued a high-severity alert warning Apple device users about critical security flaws that could allow hackers to gain control. Impact: Users of iPhones, iPads, and Apple Watches in India could be affected by these vulnerabilities.</description>
     </item>
     <item>
+      <title>#PolicyUpdate | Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:31:03 +0000</pubDate>
+      <category>#PolicyUpdate</category>
+      <description>Legal experts published an examination of India's Data Empowerment and Protection Architecture (DEPA) and its compliance implications under the Digital Personal Data Protection (DPDP) Act when applied to artificial intelligence training. Impact: Organizations and developers training AI models using Indian consumer data must navigate compliance with DPDP provisions.</description>
+    </item>
+    <item>
       <title>#DataBreach | Citrix Cloud Breach Exposes Customer Data, Rotate Credentials</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html</guid>
@@ -100,6 +108,14 @@
       <pubDate>Mon, 28 Dec 2026 06:35:43 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Major Indian financial institutions including Axis Bank and SBI faced cyber attacks in December, raising digital security concerns. Impact: Bank customers across India using digital banking services could be affected by security breaches.</description>
+    </item>
+    <item>
+      <title>#CyberAttack | Bank of India Halts Online Banking After Cyber Attack</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-28-bank-of-india-halts-online-banking-after-cyber.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-bank-of-india-halts-online-banking-after-cyber.html</guid>
+      <pubDate>Mon, 28 Dec 2026 06:13:51 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>A cyber attack forced Bank of India to shut down its digital banking platforms, suspending retail and corporate online services. Impact: All Bank of India online account holders in India are unable to use internet banking.</description>
     </item>
     <item>
       <title>#CyberAttack | MeitY Advances India’s AI Roadmap with Trillion-Parameter Models,...</title>

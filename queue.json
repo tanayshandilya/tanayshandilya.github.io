@@ -1,10 +1,36 @@
 {
-  "generated_at": "2026-12-30T09:36:00.105481+00:00",
+  "generated_at": "2026-12-30T09:36:21.491165+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
-  "count": 25,
-  "unposted_count": 3,
+  "count": 26,
+  "unposted_count": 4,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-music-marketplace-leakedcx-shuts-down",
+      "headline": "Music marketplace Leaked.cx shuts down permanently following massive data breach",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T08:36:09+00:00",
+      "published_at_iso": "2026-12-30T09:35:48.541983+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Security Affairs",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Music marketplace Leaked.cx shuts down permanently following massive data breach*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Leaked.cx forum and marketplace permanently shut down after hackers stole its entire database, exposing 325,000 user accounts.\n\n👥 *Who should care:* Users who registered on the Leaked.cx platform may have had their account credentials, messages, and crypto payments exposed.\n\n🔎 *Why this matters:* This incident highlights the inherent vulnerabilities of niche file-sharing and community platforms that store sensitive user interactions and payment histories. Even…\n\n⚡ *What this actually means:* The breach is strictly limited to the niche Leaked.cx community platform and its 325,000 registered accounts.\n\n🛡 *What to do now:*\n- Change reused passwords immediately if you had a Leaked.cx account\n- Monitor personal email and financial accounts for suspicious activity\n\n⛔ *Avoid:* Do not panic or reset passwords on unrelated, secure services where you did not reuse credentials\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-29-vim-text-editor-flaw-allows-arbitrary-command",
       "headline": "Vim Text Editor Flaw Allows Arbitrary Command Execution",
@@ -86,6 +112,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-music-marketplace-leakedcx-shuts-down",
+      "headline": "Music marketplace Leaked.cx shuts down permanently following massive data breach",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T08:36:09+00:00",
+      "published_at_iso": "2026-12-30T09:35:48.541983+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Security Affairs",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Music marketplace Leaked.cx shuts down permanently following massive data breach*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Leaked.cx forum and marketplace permanently shut down after hackers stole its entire database, exposing 325,000 user accounts.\n\n👥 *Who should care:* Users who registered on the Leaked.cx platform may have had their account credentials, messages, and crypto payments exposed.\n\n🔎 *Why this matters:* This incident highlights the inherent vulnerabilities of niche file-sharing and community platforms that store sensitive user interactions and payment histories. Even…\n\n⚡ *What this actually means:* The breach is strictly limited to the niche Leaked.cx community platform and its 325,000 registered accounts.\n\n🛡 *What to do now:*\n- Change reused passwords immediately if you had a Leaked.cx account\n- Monitor personal email and financial accounts for suspicious activity\n\n⛔ *Avoid:* Do not panic or reset passwords on unrelated, secure services where you did not reuse credentials\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-29-vim-text-editor-flaw-allows-arbitrary-command",
       "headline": "Vim Text Editor Flaw Allows Arbitrary Command Execution",

@@ -23,7 +23,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-28-backdoor-in-debian-linux-slide-6.png"
   ],
   "whatsapp_caption": "⚠️ *#CyberAttack | Backdoor in Debian Linux*\n_🗓 Dec 28, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows.\n\n👥 *Who should care:* Organizations and users directly relying on the affected service.\n\n🔎 *Why this matters:* Defense-in-depth limits blast radius: isolating affected systems quickly and separating confirmed facts from unverified claims keeps customer response proportional.\n\n🛡 *What to do now:*\n- Check official organization advisories for affected services\n- Stay alert for follow-up phishing using incident headlines\n- Ensure critical systems and backups stay isolated and updated\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-backdoor-in-debian-linux.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-30T06:49:46.973116+00:00",
+  "generated_at": "2026-12-30T07:03:03.959492+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 22,

@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore",
-  "headline": "Bank of India Cyber Fraud Drains Over Rs 5 Crore",
-  "category": "scam_alert",
-  "hashtag": "#ScamAlert",
-  "severity": "high",
+  "slug": "2026-12-30-rbi-warns-ai-and-cyber-threats-could",
+  "headline": "RBI warns AI and cyber threats could destabilize Indian finance",
+  "category": "policy_update",
+  "hashtag": "#PolicyUpdate",
+  "severity": "medium",
   "india_relevant": true,
   "reported_date": "Dec 30, 2026",
-  "published_iso": "2026-12-30T12:55:28+00:00",
-  "published_at_iso": "2026-12-30T14:39:04.933514+00:00",
+  "published_iso": "2026-12-30T12:35:30+00:00",
+  "published_at_iso": "2026-12-30T14:39:09.693067+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "NDTV Profit",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.png",
+  "source_name": "Rediff Money",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-6.png"
   ],
-  "whatsapp_caption": "🚨 *#ScamAlert | Bank of India Cyber Fraud Drains Over Rs 5 Crore*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Fraudsters siphoned Rs 5.22 crore from 67 Bank of India accounts, bypassing standard one-time password verification mechanisms.\n\n👥 *Who should care:* Bank of India account holders in India could face unexpected financial losses through unauthorized account drainage.\n\n🔎 *Why this matters:* This incident highlights a critical vulnerability in relying solely on standard OTP checks as a silver bullet for transaction security. When multi-factor…\n\n⚡ *What this actually means:* Advanced fraud techniques can circumvent OTP validation via session hijacking or compromised device trust.\n\n🛡 *What to do now:*\n- Review your Bank of India statements for unauthorized transfers\n- Report financial fraud immediately via cybercrime.gov.in or call `1930`\n- Contact your bank to freeze compromised accounts right away\n\n⛔ *Avoid:* Do not ignore small unauthorized debit alerts\n\n📖 *Full breakdown & verified sources (NDTV Profit):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-30T14:39:42.948424+00:00",
+  "whatsapp_caption": "📜 *#PolicyUpdate | RBI warns AI and cyber threats could destabilize Indian finance*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector.\n\n👥 *Who should care:* Banks, payment processors, fintech companies and their customers could feel the impact.\n\n🔎 *Why this matters:* The advisory matters because many institutions still rely on rule‑based security that struggles to identify AI‑generated content, creating a blind spot that attackers…\n\n⚡ *What this actually means:* RBI is alerting to potential future risks, not confirming an ongoing breach.\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all financial accounts.\n- Deploy AI‑enhanced email and voice‑call verification tools.\n- Review and update incident‑response plans to include AI‑driven scenarios.\n\n⛔ *Avoid:* Do not ignore AI‑generated messages that appear legitimate.\n\n📖 *Full breakdown & verified sources (Rediff Money):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html\n_— Tanay Shandilya_",
+  "generated_at": "2026-12-30T14:39:51.265510+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 5,
+  "unposted_count": 6,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-rbi-warns-ai-and-cyber-threats-could",
+      "headline": "RBI warns AI and cyber threats could destabilize Indian finance",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T12:35:30+00:00",
+      "published_at_iso": "2026-12-30T14:39:09.693067+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Rediff Money",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | RBI warns AI and cyber threats could destabilize Indian finance*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector.\n\n👥 *Who should care:* Banks, payment processors, fintech companies and their customers could feel the impact.\n\n🔎 *Why this matters:* The advisory matters because many institutions still rely on rule‑based security that struggles to identify AI‑generated content, creating a blind spot that attackers…\n\n⚡ *What this actually means:* RBI is alerting to potential future risks, not confirming an ongoing breach.\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all financial accounts.\n- Deploy AI‑enhanced email and voice‑call verification tools.\n- Review and update incident‑response plans to include AI‑driven scenarios.\n\n⛔ *Avoid:* Do not ignore AI‑generated messages that appear legitimate.\n\n📖 *Full breakdown & verified sources (Rediff Money):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore",
       "headline": "Bank of India Cyber Fraud Drains Over Rs 5 Crore",
@@ -161,6 +187,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-rbi-warns-ai-and-cyber-threats-could",
+      "headline": "RBI warns AI and cyber threats could destabilize Indian finance",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T12:35:30+00:00",
+      "published_at_iso": "2026-12-30T14:39:09.693067+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Rediff Money",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | RBI warns AI and cyber threats could destabilize Indian finance*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector.\n\n👥 *Who should care:* Banks, payment processors, fintech companies and their customers could feel the impact.\n\n🔎 *Why this matters:* The advisory matters because many institutions still rely on rule‑based security that struggles to identify AI‑generated content, creating a blind spot that attackers…\n\n⚡ *What this actually means:* RBI is alerting to potential future risks, not confirming an ongoing breach.\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all financial accounts.\n- Deploy AI‑enhanced email and voice‑call verification tools.\n- Review and update incident‑response plans to include AI‑driven scenarios.\n\n⛔ *Avoid:* Do not ignore AI‑generated messages that appear legitimate.\n\n📖 *Full breakdown & verified sources (Rediff Money):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore",
       "headline": "Bank of India Cyber Fraud Drains Over Rs 5 Crore",
@@ -908,31 +960,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing-slide-5.png"
       ],
       "whatsapp_caption": "🚨 *#ScamAlert | CERT-In Warns Indians About AI-Powered Phishing Scams*\n_🗓 Dec 28, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Peradaban.id\n\n👥 *Who should care:* Everyday smartphone, banking, and UPI users in India.\n\n🛡 *What to do now:*\n- Ignore unexpected links, APKs, or urgent threats\n- Verify directly in the official app or website\n- Report cyber fraud: call `1930` or cybercrime.gov.in\n\n📖 *Full breakdown & verified sources (Peradaban.id):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis",
-      "headline": "Is India Quantum Ready? What CERT-In and RBI's New Deadlines Mean...",
-      "category": "policy_update",
-      "hashtag": "#PolicyUpdate",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 28, 2026",
-      "published_iso": "2026-12-28T07:27:00+00:00",
-      "published_at_iso": "2026-12-28T07:27:00+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T00:00:00+00:00",
-      "source_name": "The Crypto Times",
-      "blog_url": "https://tanayshandilya.github.io/alerts/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis-slide-5.png"
-      ],
-      "whatsapp_caption": "📜 *#PolicyUpdate | Is India Quantum Ready? What CERT-In and RBI's New Deadlines Mean...*\n_🗓 Dec 28, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* The Crypto Times\n\n👥 *Who should care:* Indian organizations, digital platforms, and regulated sectors.\n\n🛡 *What to do now:*\n- Review the key rule changes in the linked report\n- Businesses: check compliance timelines with your team\n- Follow official CERT-In / regulator announcements\n\n📖 *Full breakdown & verified sources (The Crypto Times):*\nhttps://tanayshandilya.github.io/alerts/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html\n_— Tanay Shandilya_"
     }
   ]
 }

@@ -150,6 +150,14 @@
       <description>Claude Desktop includes a hidden device‑check that silently gathers system information without clear user consent. Impact: Indian users running Claude Desktop on Windows or macOS could have their device details collected unnoticed.</description>
     </item>
     <item>
+      <title>#CyberAttack | CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-28-cryraster-hides-64-mb-windows-installer-for.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cryraster-hides-64-mb-windows-installer-for.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:04:50 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). Impact: Organizations and users directly relying on the affected service.</description>
+    </item>
+    <item>
       <title>#AIRisk | CERT-In Issues Warning Over AI-Powered Phishing Threats in India</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html</guid>

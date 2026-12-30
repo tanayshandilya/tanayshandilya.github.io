@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#ScamAlert | Bank of India Cyber Fraud Drains Over Rs 5 Crore</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:55:28 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>Fraudsters siphoned Rs 5.22 crore from 67 Bank of India accounts, bypassing standard one-time password verification mechanisms. Impact: Bank of India account holders in India could face unexpected financial losses through unauthorized account drainage.</description>
+    </item>
+    <item>
       <title>#CyberAttack | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Mon, 28 Dec 2026 02:12:49 +0000</pubDate>
       <category>#ScamAlert</category>
       <description>Fraudsters pretended to be officials and claimed a digital arrest, tricking senior citizens in Tiruchirappalli into paying Rs 7.6 crore. Impact: Senior citizens and other residents in Tamil Nadu who may receive similar fake arrest calls could be targeted.</description>
-    </item>
-    <item>
-      <title>#TechAdvisory | Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html</guid>
-      <pubDate>Sun, 27 Dec 2026 13:28:36 +0000</pubDate>
-      <category>#TechAdvisory</category>
-      <description>A Nagpur-based tech company announced NEXIVAULT, a tool designed to stop Aadhaar, PAN and UPI data leaks. Impact: Indian individuals and businesses handling Aadhaar, PAN or UPI details could benefit.</description>
     </item>
   </channel>
 </rss>

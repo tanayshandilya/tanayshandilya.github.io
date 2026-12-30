@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:42:48 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. Impact: Organizations and users directly relying on the affected service.</description>
+    </item>
+    <item>
       <title>#DataBreach | Music marketplace Leaked.cx shuts down permanently following massive data breach</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html</guid>

@@ -71,8 +71,8 @@
           
         </section>
 
-        <section class="callout" aria-label="What you should do">
-          <h2>What You Should Do</h2>
+        <section class="callout" aria-label="Guidance">
+          <h2>What Should You Do?</h2>
           <ul>
             <li>Check your GitHub account for unauthorized OAuth app access</li>
 <li>Revoke unknown or suspicious third-party access tokens</li>
@@ -82,9 +82,11 @@
         </section>
 
         <section class="prose">
-  <h2>Detailed Breakdown</h2>
-  <p>Attackers successfully compromised Ansible Galaxy, the public registry utilized by development teams to download shared automation code. They uploaded malicious collections designed to execute on servers and harvest credentials. Specifically, the final wave of uploads queried the Galaxy database to steal GitHub OAuth tokens, which are access keys generated when users sign into the platform using their GitHub accounts.</p>
-<p>This incident poses a serious risk to software supply chains globally, including development teams in India. If attackers successfully capture GitHub OAuth tokens, they can gain unauthorized access to private repositories and corporate codebases. Developers must immediately audit their GitHub account settings, revoke suspicious third-party tokens, and carefully verify any recently downloaded Ansible collections.</p>
+  <h2>What Happened?</h2>
+  <p>Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users&#x27; GitHub OAuth tokens.</p>
+<p>Attackers successfully compromised Ansible Galaxy, the public registry utilized by development teams to download shared automation code. They uploaded malicious collections designed to execute on servers and harvest credentials. Specifically, the final wave of uploads queried the Galaxy database to steal GitHub OAuth tokens, which are access keys generated when users sign into the platform using their GitHub accounts. This incident poses a serious risk to software supply chains globally, including development teams in India. If attackers successfully capture GitHub OAuth tokens, they can gain unauthorized access to private repositories and corporate codebases. Developers must immediately audit their GitHub account settings, revoke suspicious third-party tokens, and carefully verify any recently downloaded Ansible collections.</p>
+  <h2>Who Could Be Affected?</h2>
+  <p>Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.</p>
 </section>
         
         

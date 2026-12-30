@@ -118,6 +118,14 @@
       <description>Peradaban.id Impact: Everyday smartphone, banking, and UPI users in India.</description>
     </item>
     <item>
+      <title>#CyberAttack | Backdoor in Debian Linux</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-28-backdoor-in-debian-linux.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-backdoor-in-debian-linux.html</guid>
+      <pubDate>Mon, 28 Dec 2026 12:03:41 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows. Impact: Organizations and users directly relying on the affected service.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | Is India Quantum Ready? What CERT-In and RBI's New Deadlines Mean...</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-is-india-quantum-ready-what-cert-in-and-rbis.html</guid>

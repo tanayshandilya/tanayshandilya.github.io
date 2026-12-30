@@ -102,6 +102,14 @@
       <description>Hackers breached Google's cloud testing environment on Christmas and stole source code for the Gemini 4 Hydrogen and Carbon AI models using an employee credential flaw. Impact: Global users and developers relying on Google AI tools could face security risks from exposed AI model code.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Linux Kernel Flaw Bypasses IPv6 Firewall, Exposes SSH</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:46:39 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>Researchers found a kernel bug that lets IPv6 traffic bypass firewall rules and reach an SSH service that should be blocked. Impact: Linux servers in India that rely on IPv6 firewall rules for SSH could be exposed.</description>
+    </item>
+    <item>
       <title>#CyberAttack | SBI Digital Services Outage Lasts Over 5 Hours</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Mon, 28 Dec 2026 06:35:43 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Major Indian financial institutions including Axis Bank and SBI faced cyber attacks in December, raising digital security concerns. Impact: Bank customers across India using digital banking services could be affected by security breaches.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Bank of India Halts Online Banking After Cyber Attack</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-28-bank-of-india-halts-online-banking-after-cyber.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-bank-of-india-halts-online-banking-after-cyber.html</guid>
-      <pubDate>Mon, 28 Dec 2026 06:13:51 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>A cyber attack forced Bank of India to shut down its digital banking platforms, suspending retail and corporate online services. Impact: All Bank of India online account holders in India are unable to use internet banking.</description>
     </item>
   </channel>
 </rss>

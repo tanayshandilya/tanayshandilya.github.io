@@ -23,7 +23,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-30-thousands-of-iphones-infected-with-malware-that-slide-6.png"
   ],
   "whatsapp_caption": "⚠️ *#CyberAttack | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones.\n\n👥 *Who should care:* Organizations and users directly relying on the affected service.\n\n🔎 *Why this matters:* Defense-in-depth limits blast radius: isolating affected systems quickly and separating confirmed facts from unverified claims keeps customer response proportional.\n\n🛡 *What to do now:*\n- Check official organization advisories for affected services\n- Stay alert for follow-up phishing using incident headlines\n- Ensure critical systems and backups stay isolated and updated\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-thousands-of-iphones-infected-with-malware-that.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-30T13:16:55.833166+00:00",
+  "generated_at": "2026-12-30T14:36:30.635836+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 28,

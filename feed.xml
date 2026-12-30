@@ -70,6 +70,14 @@
       <description>Claude Desktop includes a hidden device‑check that silently gathers system information without clear user consent. Impact: Indian users running Claude Desktop on Windows or macOS could have their device details collected unnoticed.</description>
     </item>
     <item>
+      <title>#AIRisk | CERT-In Issues Warning Over AI-Powered Phishing Threats in India</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html</guid>
+      <pubDate>Mon, 28 Dec 2026 14:38:26 +0000</pubDate>
+      <category>#AIRisk</category>
+      <description>CERT-In issued an advisory warning Indian users about rising AI-powered phishing campaigns utilizing generative tools to create convincing scams. Impact: Internet users across India could face highly personalized phishing messages that mimic trusted organizations.</description>
+    </item>
+    <item>
       <title>#ScamAlert | CERT-In Warns Indians About AI-Powered Phishing Scams</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</guid>

@@ -23,7 +23,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-6.png"
   ],
   "whatsapp_caption": "🛠️ *#TechAdvisory | Linux Kernel Flaw Bypasses IPv6 Firewall, Exposes SSH*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: SOON · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Researchers found a kernel bug that lets IPv6 traffic bypass firewall rules and reach an SSH service that should be blocked.\n\n👥 *Who should care:* Linux servers in India that rely on IPv6 firewall rules for SSH could be exposed.\n\n🔎 *Why this matters:* This matters because many administrators rely on netfilter (iptables/nftables) to enforce IPv6 firewall policies. The flaw undermines that trust, creating a blind…\n\n⚡ *What this actually means:* Only systems running the vulnerable kernel version with IPv6 enabled can be bypassed; patching restores proper firewall enforcement.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-30T20:48:31.507246+00:00",
+  "generated_at": "2026-12-30T23:36:38.187019+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,

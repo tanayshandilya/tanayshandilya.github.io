@@ -1,37 +1,10 @@
 {
-  "generated_at": "2026-12-30T05:08:12.911369+00:00",
+  "generated_at": "2026-12-30T05:09:08.158270+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 17,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2026-12-29-analyzing-indias-data-empowerment-architecture",
-      "headline": "Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training",
-      "category": "policy_update",
-      "hashtag": "#PolicyUpdate",
-      "severity": "info",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T08:31:03+00:00",
-      "published_at_iso": "2026-12-30T03:58:28+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "Legal 500",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-6.png"
-      ],
-      "whatsapp_caption": "📜 *#PolicyUpdate | Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Legal experts published an examination of India's Data Empowerment and Protection Architecture (DEPA) and its compliance implications under the Digital Personal Data Protection (DPDP) Act when applied to artificial intelligence training.\n\n👥 *Who should care:* Organizations and developers training AI models using Indian consumer data must navigate compliance with DPDP provisions.\n\n🔎 *Why this matters:* Navigating AI training datasets requires more than just technical collection capabilities; it demands strict adherence to lawful consent and purpose limitation. As…\n\n⚡ *What this actually means:* This is a legal and regulatory analysis focusing on compliance frameworks, not a technical security incident or data leak.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume that publicly accessible data is automatically legal for AI training without checking consent scopes.\n\n📖 *Full breakdown & verified sources (Legal 500):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-28-bank-of-india-halts-online-banking-after-cyber",
@@ -95,8 +68,8 @@
       "reported_date": "Dec 29, 2026",
       "published_iso": "2026-12-29T08:31:03+00:00",
       "published_at_iso": "2026-12-30T03:58:28+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2026-12-30T05:09:03.117138+00:00",
       "source_name": "Legal 500",
       "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html",
       "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture.png",

@@ -54,6 +54,14 @@
       <description>CERT-In issued a high-severity alert warning Apple device users about critical security flaws that could allow hackers to gain control. Impact: Users of iPhones, iPads, and Apple Watches in India could be affected by these vulnerabilities.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Vim Text Editor Flaw Allows Arbitrary Command Execution</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:54:14 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>A flaw in Vim prior to version 9.2.1608 allows a crafted file to turn terminal responses into key presses and execute commands when opened. Impact: Developers and system administrators using vulnerable Vim installations across Linux, Unix, macOS, and Windows.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</guid>

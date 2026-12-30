@@ -23,11 +23,11 @@
     "https://tanayshandilya.github.io/cards/2026-12-28-backdoor-in-debian-linux-slide-6.png"
   ],
   "whatsapp_caption": "⚠️ *#CyberAttack | Backdoor in Debian Linux*\n_🗓 Dec 28, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows.\n\n👥 *Who should care:* Organizations and users directly relying on the affected service.\n\n🔎 *Why this matters:* Defense-in-depth limits blast radius: isolating affected systems quickly and separating confirmed facts from unverified claims keeps customer response proportional.\n\n🛡 *What to do now:*\n- Check official organization advisories for affected services\n- Stay alert for follow-up phishing using incident headlines\n- Ensure critical systems and backups stay isolated and updated\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-backdoor-in-debian-linux.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-30T06:44:16.568637+00:00",
+  "generated_at": "2026-12-30T06:44:33.595614+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
-  "count": 21,
-  "unposted_count": 4,
+  "count": 22,
+  "unposted_count": 5,
   "unposted_items": [
     {
       "slug": "2026-12-28-backdoor-in-debian-linux",
@@ -106,6 +106,32 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-dpdp-readiness-how-vars-and-oems-put-privacy-slide-6.png"
       ],
       "whatsapp_caption": "📜 *#PolicyUpdate | DPDP Readiness: How VARs and OEMs Put Privacy into Practice*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Value-Added Resellers and OEMs are recalibrating their operations to align with India's Digital Personal Data Protection (DPDP) regulations.\n\n👥 *Who should care:* Technology vendors, channel partners, and enterprise customers in India handling digital personal data.\n\n🔎 *Why this matters:* Compliance is frequently mistaken as a purely legal checkbox rather than an engineering and operational discipline. When VARs and OEMs integrate third-party tools or…\n\n⚡ *What this actually means:* DPDP readiness requires active technical controls, data mapping, and verifiable operational changes across the supply chain.\n\n🛡 *What to do now:*\n- Map all personal data flows across your supply chain.\n- Update vendor contracts to clarify data responsibilities.\n- Implement strict access controls for customer telemetry.\n\n⛔ *Avoid:* Avoid treating data privacy as a one-time legal paperwork exercise.\n\n📖 *Full breakdown & verified sources (varindia):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-dpdp-readiness-how-vars-and-oems-put-privacy.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar",
+      "headline": "Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 27, 2026",
+      "published_iso": "2026-12-27T13:28:36+00:00",
+      "published_at_iso": "2026-12-30T06:43:20.910825+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The 420.in",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data*\n_🗓 Dec 27, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A Nagpur-based tech company announced NEXIVAULT, a tool designed to stop Aadhaar, PAN and UPI data leaks.\n\n👥 *Who should care:* Indian individuals and businesses handling Aadhaar, PAN or UPI details could benefit.\n\n🔎 *Why this matters:* While a dedicated tool can strengthen defenses, it does not replace the need for comprehensive security hygiene; over‑reliance on a single product can create a false…\n\n⚡ *What this actually means:* It adds protection layers, but leaks can still occur if other security gaps remain.\n\n🛡 *What to do now:*\n- Evaluate NEXIVAULT for your data protection needs\n- Ensure encryption of ID data in transit and at rest\n- Train staff on secure handling of Aadhaar, PAN, UPI\n\n⛔ *Avoid:* Don’t assume any single tool eliminates all data‑leak risks\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925",
@@ -212,6 +238,32 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-dpdp-readiness-how-vars-and-oems-put-privacy-slide-6.png"
       ],
       "whatsapp_caption": "📜 *#PolicyUpdate | DPDP Readiness: How VARs and OEMs Put Privacy into Practice*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Value-Added Resellers and OEMs are recalibrating their operations to align with India's Digital Personal Data Protection (DPDP) regulations.\n\n👥 *Who should care:* Technology vendors, channel partners, and enterprise customers in India handling digital personal data.\n\n🔎 *Why this matters:* Compliance is frequently mistaken as a purely legal checkbox rather than an engineering and operational discipline. When VARs and OEMs integrate third-party tools or…\n\n⚡ *What this actually means:* DPDP readiness requires active technical controls, data mapping, and verifiable operational changes across the supply chain.\n\n🛡 *What to do now:*\n- Map all personal data flows across your supply chain.\n- Update vendor contracts to clarify data responsibilities.\n- Implement strict access controls for customer telemetry.\n\n⛔ *Avoid:* Avoid treating data privacy as a one-time legal paperwork exercise.\n\n📖 *Full breakdown & verified sources (varindia):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-dpdp-readiness-how-vars-and-oems-put-privacy.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar",
+      "headline": "Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 27, 2026",
+      "published_iso": "2026-12-27T13:28:36+00:00",
+      "published_at_iso": "2026-12-30T06:43:20.910825+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The 420.in",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data*\n_🗓 Dec 27, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A Nagpur-based tech company announced NEXIVAULT, a tool designed to stop Aadhaar, PAN and UPI data leaks.\n\n👥 *Who should care:* Indian individuals and businesses handling Aadhaar, PAN or UPI details could benefit.\n\n🔎 *Why this matters:* While a dedicated tool can strengthen defenses, it does not replace the need for comprehensive security hygiene; over‑reliance on a single product can create a false…\n\n⚡ *What this actually means:* It adds protection layers, but leaks can still occur if other security gaps remain.\n\n🛡 *What to do now:*\n- Evaluate NEXIVAULT for your data protection needs\n- Ensure encryption of ID data in transit and at rest\n- Train staff on secure handling of Aadhaar, PAN, UPI\n\n⛔ *Avoid:* Don’t assume any single tool eliminates all data‑leak risks\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925",

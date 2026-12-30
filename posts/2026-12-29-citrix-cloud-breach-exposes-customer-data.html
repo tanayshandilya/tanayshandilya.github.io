@@ -28,19 +28,47 @@
       <div class="article-main">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center">
           <span class="badge" style="background:#ffedd5;color:#9a3412;">DATA BREACH</span>
-          <span class="eyebrow" style="margin:0">HIGH · India</span>
+          
+          <span class="eyebrow" style="margin:0">India · Corroborated</span>
         </div>
         <h1>Citrix Cloud Breach Exposes Customer Data, Rotate Credentials</h1>
+        
         <div class="article-byline">
           <span>Reported: <strong>Dec 29, 2026</strong></span>
           <span>Source: <a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" rel="noopener noreferrer">The Hacker News</a></span>
           <span>Tag: <code>#DataBreach</code></span>
         </div>
 
+        
+        <div class="risk-grid" aria-label="Risk dimensions">
+  <div class="risk-card">
+    <div class="risk-k">Incident Severity</div>
+    <div class="risk-v">HIGH</div>
+    <div class="risk-r"></div>
+  </div>
+  <div class="risk-card">
+    <div class="risk-k">Reader Relevance</div>
+    <div class="risk-v">CONDITIONAL</div>
+    <div class="risk-r"></div>
+  </div>
+  <div class="risk-card">
+    <div class="risk-k">Action Urgency</div>
+    <div class="risk-v">ROUTINE</div>
+    <div class="risk-r"></div>
+  </div>
+  <div class="risk-card">
+    <div class="risk-k">Source Verification</div>
+    <div class="risk-v">Corroborated</div>
+    <div class="risk-r">4 min read</div>
+  </div>
+</div>
+        
+
         <section class="callout" aria-label="At a glance">
           <h2>Quick Summary</h2>
           <p><strong>What happened:</strong> A hacker broke into Citrix Endpoint Management’s cloud service and copied customer data, including stored secrets such as passwords and API keys.</p>
           <p><strong>Who is affected:</strong> Indian companies using Citrix Endpoint Management may have their device credentials exposed.</p>
+          
         </section>
 
         <section class="callout" aria-label="What you should do">
@@ -50,22 +78,28 @@
 <li>Update all device management tokens and API keys.</li>
 <li>Notify your security team and monitor for suspicious logins.</li>
           </ul>
+          
         </section>
 
         <section class="prose">
-          <h2>Detailed Breakdown</h2>
-          <p>Citrix disclosed that an attacker infiltrated its Endpoint Management (CEM) cloud platform, copying customer data that includes stored secrets such as passwords and API keys. The intrusion was discovered last Thursday and affected an undisclosed number of clients worldwide.
+  <h2>Detailed Breakdown</h2>
+  <p>Citrix disclosed that an attacker infiltrated its Endpoint Management (CEM) cloud platform, copying customer data that includes stored secrets such as passwords and API keys. The intrusion was discovered last Thursday and affected an undisclosed number of clients worldwide.
 Because many Indian enterprises rely on CEM to control employee devices, the stolen credentials could be used to gain unauthorized access to corporate networks. Citrix urges every customer to rotate all credentials immediately and to monitor for unusual activity.</p>
-        </section>
-
+</section>
+        
+        
         
 
-        <p><a class="btn" href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" rel="noopener noreferrer">Read Original Report (The Hacker News) ↗</a></p>
+        <section class="sources-box" aria-label="Sources and verification">
+          <h2>Sources &amp; Verification</h2>
+          <ul><li><a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" rel="noopener noreferrer">The Hacker News</a> <span style="color:var(--muted)">(reporting)</span></li></ul>
+          <p><a class="btn" href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" rel="noopener noreferrer">Read Primary Report (The Hacker News) ↗</a></p>
+        </section>
 
         <aside class="author-box" aria-label="About the author">
           <div>
             <strong>Tanay Shandilya</strong>
-            <p>Cybersecurity Expert · AI Security — plain-English cybersecurity guidance.</p>
+            <p>Cybersecurity Expert · AI Security — plain-English cybersecurity intelligence.</p>
           </div>
           <div class="hero-actions"><a class="btn btn-primary" href="https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q" rel="noopener">Join WhatsApp Channel</a><a class="btn" href="https://t.me/imtanayshandilya" rel="noopener">Join Telegram Channel</a></div>
         </aside>
@@ -92,5 +126,6 @@ Because many Indian enterprises rely on CEM to control employee devices, the sto
     thumbs.forEach((t) => t.addEventListener('click', () => show(Number(t.dataset.slideIdx))));
   })();
 </script>
+  
 </body>
 </html>

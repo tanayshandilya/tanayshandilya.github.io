@@ -28,19 +28,47 @@
       <div class="article-main">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center">
           <span class="badge" style="background:#ede9fe;color:#5b21b6;">CYBER ATTACK</span>
-          <span class="eyebrow" style="margin:0">HIGH · India</span>
+          
+          <span class="eyebrow" style="margin:0">India · Corroborated</span>
         </div>
         <h1>Ansible Galaxy Breached to Steal GitHub Tokens</h1>
+        
         <div class="article-byline">
           <span>Reported: <strong>Dec 29, 2026</strong></span>
           <span>Source: <a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener noreferrer">The Hacker News</a></span>
           <span>Tag: <code>#CyberAttack</code></span>
         </div>
 
+        
+        <div class="risk-grid" aria-label="Risk dimensions">
+  <div class="risk-card">
+    <div class="risk-k">Incident Severity</div>
+    <div class="risk-v">HIGH</div>
+    <div class="risk-r"></div>
+  </div>
+  <div class="risk-card">
+    <div class="risk-k">Reader Relevance</div>
+    <div class="risk-v">CONDITIONAL</div>
+    <div class="risk-r"></div>
+  </div>
+  <div class="risk-card">
+    <div class="risk-k">Action Urgency</div>
+    <div class="risk-v">ROUTINE</div>
+    <div class="risk-r"></div>
+  </div>
+  <div class="risk-card">
+    <div class="risk-k">Source Verification</div>
+    <div class="risk-v">Corroborated</div>
+    <div class="risk-r">4 min read</div>
+  </div>
+</div>
+        
+
         <section class="callout" aria-label="At a glance">
           <h2>Quick Summary</h2>
           <p><strong>What happened:</strong> Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users&#x27; GitHub OAuth tokens.</p>
           <p><strong>Who is affected:</strong> Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.</p>
+          
         </section>
 
         <section class="callout" aria-label="What you should do">
@@ -50,24 +78,30 @@
 <li>Revoke unknown or suspicious third-party access tokens</li>
 <li>Audit downloaded Ansible collections for malicious code</li>
           </ul>
+          
         </section>
 
         <section class="prose">
-          <h2>Detailed Breakdown</h2>
-          <p>Attackers successfully compromised Ansible Galaxy, the public registry utilized by development teams to download shared automation code. They uploaded malicious collections designed to execute on servers and harvest credentials. Specifically, the final wave of uploads queried the Galaxy database to steal GitHub OAuth tokens, which are access keys generated when users sign into the platform using their GitHub accounts.</p>
+  <h2>Detailed Breakdown</h2>
+  <p>Attackers successfully compromised Ansible Galaxy, the public registry utilized by development teams to download shared automation code. They uploaded malicious collections designed to execute on servers and harvest credentials. Specifically, the final wave of uploads queried the Galaxy database to steal GitHub OAuth tokens, which are access keys generated when users sign into the platform using their GitHub accounts.</p>
 <p>This incident poses a serious risk to software supply chains globally, including development teams in India. If attackers successfully capture GitHub OAuth tokens, they can gain unauthorized access to private repositories and corporate codebases. Developers must immediately audit their GitHub account settings, revoke suspicious third-party tokens, and carefully verify any recently downloaded Ansible collections.</p>
-        </section>
-
-        <details class="tech-details"><summary>Technical Details (For IT & Security Professionals)</summary><ul><li>Targeted platform: Ansible Galaxy public registry</li>
+</section>
+        
+        
+        <details class="tech-details"><summary>Technical Details &amp; Control Notes (For IT &amp; Security Teams)</summary><ul><li>Targeted platform: Ansible Galaxy public registry</li>
 <li>Compromised data: GitHub OAuth access tokens</li>
 <li>Attack mechanism: Malicious server-side collection execution</li></ul></details>
 
-        <p><a class="btn" href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener noreferrer">Read Original Report (The Hacker News) ↗</a></p>
+        <section class="sources-box" aria-label="Sources and verification">
+          <h2>Sources &amp; Verification</h2>
+          <ul><li><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener noreferrer">The Hacker News</a> <span style="color:var(--muted)">(reporting)</span></li></ul>
+          <p><a class="btn" href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" rel="noopener noreferrer">Read Primary Report (The Hacker News) ↗</a></p>
+        </section>
 
         <aside class="author-box" aria-label="About the author">
           <div>
             <strong>Tanay Shandilya</strong>
-            <p>Cybersecurity Expert · AI Security — plain-English cybersecurity guidance.</p>
+            <p>Cybersecurity Expert · AI Security — plain-English cybersecurity intelligence.</p>
           </div>
           <div class="hero-actions"><a class="btn btn-primary" href="https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q" rel="noopener">Join WhatsApp Channel</a><a class="btn" href="https://t.me/imtanayshandilya" rel="noopener">Join Telegram Channel</a></div>
         </aside>
@@ -94,5 +128,6 @@
     thumbs.forEach((t) => t.addEventListener('click', () => show(Number(t.dataset.slideIdx))));
   })();
 </script>
+  
 </body>
 </html>

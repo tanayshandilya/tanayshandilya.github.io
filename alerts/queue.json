@@ -1,37 +1,10 @@
 {
-  "generated_at": "2026-12-30T03:58:57.758207+00:00",
+  "generated_at": "2026-12-30T04:02:04.401822+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 15,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2026-12-28-cert-in-issues-warning-over-ai-powered-phishing",
-      "headline": "CERT-In Issues Warning Over AI-Powered Phishing Threats in India",
-      "category": "ai_risk",
-      "hashtag": "#AIRisk",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 28, 2026",
-      "published_iso": "2026-12-28T14:38:26+00:00",
-      "published_at_iso": "2026-12-30T03:58:46.995327+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "Limapagi",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing-slide-6.png"
-      ],
-      "whatsapp_caption": "🤖 *#AIRisk | CERT-In Issues Warning Over AI-Powered Phishing Threats in India*\n_🗓 Dec 28, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* CERT-In issued an advisory warning Indian users about rising AI-powered phishing campaigns utilizing generative tools to create convincing scams.\n\n👥 *Who should care:* Internet users across India could face highly personalized phishing messages that mimic trusted organizations.\n\n🔎 *Why this matters:* The transition toward AI-assisted social engineering shifts the primary defense challenge from spotting technical anomalies to recognizing psychological manipulation.…\n\n⚡ *What this actually means:* While AI enhances scam realism, standard security principles like independent verification remain entirely effective.\n\n🛡 *What to do now:*\n- Verify requests via official apps or websites\n- Ignore urgent links in unsolicited messages\n- Report cyber fraud to cybercrime.gov.in or `1930`\n\n⛔ *Avoid:* Do not click links in unexpected messages claiming urgency\n\n📖 *Full breakdown & verified sources (Limapagi):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-28-cert-in-issues-warning-over-ai-powered-phishing",
@@ -43,8 +16,8 @@
       "reported_date": "Dec 28, 2026",
       "published_iso": "2026-12-28T14:38:26+00:00",
       "published_at_iso": "2026-12-30T03:58:46.995327+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2026-12-30T04:01:57.618551+00:00",
       "source_name": "Limapagi",
       "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html",
       "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.png",

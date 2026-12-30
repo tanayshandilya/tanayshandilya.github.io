@@ -1,0 +1,307 @@
+{
+  "schema_version": "2.0",
+  "categories": [
+    {
+      "id": "cyber-attacks-incidents",
+      "label": "Cyber Attacks & Incidents",
+      "short_label": "Attacks & Incidents",
+      "description": "Ransomware, intrusions, account takeovers, DDoS attacks, and business-disrupting incidents.",
+      "accent": "#7c3aed",
+      "badge_bg": "#ede9fe",
+      "badge_fg": "#5b21b6",
+      "default_hashtag": "#CyberAttack"
+    },
+    {
+      "id": "scams-digital-fraud",
+      "label": "Scams & Digital Fraud",
+      "short_label": "Scams & Fraud",
+      "description": "Phishing, impersonation, social engineering, payment fraud, digital arrest, and investment scams.",
+      "accent": "#dc2626",
+      "badge_bg": "#fee2e2",
+      "badge_fg": "#991b1b",
+      "default_hashtag": "#ScamAlert"
+    },
+    {
+      "id": "vulnerabilities-exploits",
+      "label": "Vulnerabilities & Exploits",
+      "short_label": "Vulnerabilities",
+      "description": "CVEs, zero-days, actively exploited flaws, exploitability analysis, and patching guidance.",
+      "accent": "#0284c7",
+      "badge_bg": "#e0f2fe",
+      "badge_fg": "#075985",
+      "default_hashtag": "#Vulnerabilities"
+    },
+    {
+      "id": "ai-emerging-threats",
+      "label": "AI & Emerging Threats",
+      "short_label": "AI Threats",
+      "description": "AI-enabled attacks, agent security, model vulnerabilities, prompt injection, and deepfakes.",
+      "accent": "#047857",
+      "badge_bg": "#d1fae5",
+      "badge_fg": "#064e3b",
+      "default_hashtag": "#AISecurity"
+    },
+    {
+      "id": "privacy-data-protection",
+      "label": "Privacy & Data Protection",
+      "short_label": "Privacy & Data",
+      "description": "Data exposure, tracking, surveillance, consent, retention, and privacy regulation impacts.",
+      "accent": "#ea580c",
+      "badge_bg": "#ffedd5",
+      "badge_fg": "#9a3412",
+      "default_hashtag": "#Privacy"
+    },
+    {
+      "id": "consumer-cybersecurity",
+      "label": "Consumer Cybersecurity",
+      "short_label": "Consumer Safety",
+      "description": "Account security, phones, everyday apps, home devices, and practical online safety.",
+      "accent": "#0d9488",
+      "badge_bg": "#ccfbf1",
+      "badge_fg": "#115e59",
+      "default_hashtag": "#OnlineSafety"
+    },
+    {
+      "id": "business-enterprise-security",
+      "label": "Business & Enterprise Security",
+      "short_label": "Enterprise Security",
+      "description": "Cloud platforms, supply chain, enterprise software, identity, resilience, and organizational risk.",
+      "accent": "#1d4ed8",
+      "badge_bg": "#dbeafe",
+      "badge_fg": "#1e40af",
+      "default_hashtag": "#EnterpriseSecurity"
+    },
+    {
+      "id": "security-research-intelligence",
+      "label": "Security Research & Intelligence",
+      "short_label": "Research & Intel",
+      "description": "Threat research, technical investigations, attack techniques, malware analysis, and discoveries.",
+      "accent": "#4338ca",
+      "badge_bg": "#e0e7ff",
+      "badge_fg": "#3730a3",
+      "default_hashtag": "#ThreatResearch"
+    },
+    {
+      "id": "technology-product-security",
+      "label": "Technology & Product Security",
+      "short_label": "Product Security",
+      "description": "Security features, platform architecture changes, product updates, and security trade-offs.",
+      "accent": "#0369a1",
+      "badge_bg": "#e0f2fe",
+      "badge_fg": "#0c4a6e",
+      "default_hashtag": "#ProductSecurity"
+    },
+    {
+      "id": "governance-risk-compliance",
+      "label": "Governance, Risk & Compliance",
+      "short_label": "GRC & Policy",
+      "description": "Standards, regulations, assurance, audit, compliance frameworks, and governance guidance.",
+      "accent": "#059669",
+      "badge_bg": "#d1fae5",
+      "badge_fg": "#065f46",
+      "default_hashtag": "#CyberPolicy"
+    },
+    {
+      "id": "critical-infrastructure-national-security",
+      "label": "Critical Infrastructure & National Security",
+      "short_label": "Critical Infra",
+      "description": "Energy, banking rails, telecom, government, transport, and public-service resilience.",
+      "accent": "#b91c1c",
+      "badge_bg": "#fee2e2",
+      "badge_fg": "#7f1d1d",
+      "default_hashtag": "#CriticalInfrastructure"
+    },
+    {
+      "id": "security-guides-explainers",
+      "label": "Security Guides & Explainers",
+      "short_label": "Guides & Explainers",
+      "description": "Evergreen education, practical checklists, and plain-English cybersecurity fundamentals.",
+      "accent": "#0f766e",
+      "badge_bg": "#ccfbf1",
+      "badge_fg": "#134e4a",
+      "default_hashtag": "#CyberBasics"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ransomware",
+      "label": "Ransomware"
+    },
+    {
+      "id": "phishing",
+      "label": "Phishing"
+    },
+    {
+      "id": "social-engineering",
+      "label": "Social Engineering"
+    },
+    {
+      "id": "account-takeover",
+      "label": "Account Takeover"
+    },
+    {
+      "id": "digital-arrest",
+      "label": "Digital Arrest Scams"
+    },
+    {
+      "id": "upi",
+      "label": "UPI & Payments"
+    },
+    {
+      "id": "banking",
+      "label": "Banking Security"
+    },
+    {
+      "id": "iam",
+      "label": "Identity & Access (IAM)"
+    },
+    {
+      "id": "cloud-security",
+      "label": "Cloud Security"
+    },
+    {
+      "id": "api-security",
+      "label": "API Security"
+    },
+    {
+      "id": "supply-chain-security",
+      "label": "Supply Chain Security"
+    },
+    {
+      "id": "zero-days",
+      "label": "Zero-Days & CVEs"
+    },
+    {
+      "id": "android",
+      "label": "Android"
+    },
+    {
+      "id": "ios",
+      "label": "iOS & Apple"
+    },
+    {
+      "id": "linux",
+      "label": "Linux & Open Source"
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram"
+    },
+    {
+      "id": "microsoft-365",
+      "label": "Microsoft 365"
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes"
+    },
+    {
+      "id": "generative-ai",
+      "label": "Generative AI"
+    },
+    {
+      "id": "ai-agents",
+      "label": "AI Agents"
+    },
+    {
+      "id": "deepfakes",
+      "label": "Deepfakes & Voice Clones"
+    },
+    {
+      "id": "data-exposure",
+      "label": "Data Exposure & Leaks"
+    },
+    {
+      "id": "dpdp",
+      "label": "DPDP & Privacy Law"
+    },
+    {
+      "id": "industrial-ot",
+      "label": "Industrial & OT Security"
+    },
+    {
+      "id": "quantum-security",
+      "label": "Quantum Security"
+    },
+    {
+      "id": "crypto-fraud",
+      "label": "Crypto & Mule Accounts"
+    },
+    {
+      "id": "service-outage",
+      "label": "Outages & Resilience"
+    }
+  ],
+  "tags": [
+    {
+      "id": "india",
+      "label": "India"
+    },
+    {
+      "id": "global",
+      "label": "Global"
+    },
+    {
+      "id": "critical",
+      "label": "Critical"
+    },
+    {
+      "id": "actively-exploited",
+      "label": "Actively exploited"
+    },
+    {
+      "id": "consumer-impact",
+      "label": "Consumer impact"
+    },
+    {
+      "id": "business-impact",
+      "label": "Business impact"
+    },
+    {
+      "id": "explainer",
+      "label": "Explainer"
+    },
+    {
+      "id": "advisory",
+      "label": "Advisory"
+    },
+    {
+      "id": "research",
+      "label": "Research"
+    },
+    {
+      "id": "action-required",
+      "label": "Action required"
+    },
+    {
+      "id": "update",
+      "label": "Update"
+    },
+    {
+      "id": "privacy",
+      "label": "Privacy"
+    }
+  ],
+  "content_formats": [
+    {
+      "id": "incident_explained",
+      "label": "Incident Explained"
+    },
+    {
+      "id": "everyday_life",
+      "label": "Security in Everyday Life"
+    },
+    {
+      "id": "technology_explained",
+      "label": "Technology Explained"
+    },
+    {
+      "id": "action_guide",
+      "label": "Security Action Guide"
+    }
+  ]
+}

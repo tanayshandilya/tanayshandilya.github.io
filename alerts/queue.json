@@ -1,10 +1,36 @@
 {
-  "generated_at": "2026-12-31T03:33:32.401825+00:00",
+  "generated_at": "2026-12-31T03:33:38.431448+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 5,
+  "unposted_count": 6,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-hackers-shift-focus-from-user-otps-to-bank",
+      "headline": "Hackers shift focus from user OTPs to bank infrastructure targets",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T12:08:00+00:00",
+      "published_at_iso": "2026-12-31T03:33:16.948586+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Times of India",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Hackers shift focus from user OTPs to bank infrastructure targets*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security observations indicate that attackers are increasingly looking past user-level OTP interception to target institutional banking infrastructure directly.\n\n👥 *Who should care:* Digital banking users across India could face broader institutional security challenges as threat actor tactics evolve.\n\n🔎 *Why this matters:* This shift underscores a vital reality in digital security: attackers always seek the path of least resistance. When endpoint protections and user awareness improve,…\n\n⚡ *What this actually means:* This report highlights a strategic trend in attacker focus toward institutional systems, not a confirmed breach of any specific bank or user account.\n\n🛡 *What to do now:*\n- Enable real-time transaction alerts for all accounts\n- Review monthly bank statements for unknown activity\n\n⛔ *Avoid:* Do not panic or close accounts based solely on broad threat trends\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from",
       "headline": "Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts",
@@ -138,6 +164,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-hackers-shift-focus-from-user-otps-to-bank",
+      "headline": "Hackers shift focus from user OTPs to bank infrastructure targets",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T12:08:00+00:00",
+      "published_at_iso": "2026-12-31T03:33:16.948586+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Times of India",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Hackers shift focus from user OTPs to bank infrastructure targets*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security observations indicate that attackers are increasingly looking past user-level OTP interception to target institutional banking infrastructure directly.\n\n👥 *Who should care:* Digital banking users across India could face broader institutional security challenges as threat actor tactics evolve.\n\n🔎 *Why this matters:* This shift underscores a vital reality in digital security: attackers always seek the path of least resistance. When endpoint protections and user awareness improve,…\n\n⚡ *What this actually means:* This report highlights a strategic trend in attacker focus toward institutional systems, not a confirmed breach of any specific bank or user account.\n\n🛡 *What to do now:*\n- Enable real-time transaction alerts for all accounts\n- Review monthly bank statements for unknown activity\n\n⛔ *Avoid:* Do not panic or close accounts based solely on broad threat trends\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from",
       "headline": "Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts",
@@ -891,31 +943,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data-slide-5.png"
       ],
       "whatsapp_caption": "🔓 *#DataBreach | Citrix Cloud Breach Exposes Customer Data, Rotate Credentials*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* A hacker broke into Citrix Endpoint Management’s cloud service and copied customer data, including stored secrets such as passwords and API keys.\n\n👥 *Who should care:* Indian companies using Citrix Endpoint Management may have their device credentials exposed.\n\n🛡 *What to do now:*\n- Log into Citrix admin console and change every stored password.\n- Update all device management tokens and API keys.\n- Notify your security team and monitor for suspicious logins.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-sbi-digital-services-outage-lasts-over-5-hours",
-      "headline": "SBI Digital Services Outage Lasts Over 5 Hours",
-      "category": "cyber_attack",
-      "hashtag": "#CyberAttack",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T11:41:50+00:00",
-      "published_at_iso": "2026-12-29T16:50:08.717324+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T16:54:01.190062+00:00",
-      "source_name": "Outlook India",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours-slide-5.png"
-      ],
-      "whatsapp_caption": "⚠️ *#CyberAttack | SBI Digital Services Outage Lasts Over 5 Hours*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* SBI’s online banking and mobile apps were unavailable for more than five hours after a cyber incident disrupted its digital services.\n\n👥 *Who should care:* All SBI customers using internet banking, mobile app or UPI in India could be affected.\n\n🛡 *What to do now:*\n- Log in to the official SBI app or website to verify your account\n- Do not share OTPs or passwords with anyone\n- Contact SBI customer care if you notice unauthorized activity\n\n📖 *Full breakdown & verified sources (Outlook India):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html\n_— Tanay Shandilya_"
     }
   ]
 }

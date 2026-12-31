@@ -14,6 +14,14 @@
       <description>A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported. Impact: Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Ubiquiti Issues Critical Patch for UniFi Router Authentication Flaw</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html</guid>
+      <pubDate>Wed, 30 Dec 2026 15:07:26 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>Ubiquiti released updates fixing ten UniFi OS flaws, including a critical CVE‑2026‑162355 that could bypass authentication and expose data. Impact: Owners of UniFi routers, gateways, or firewalls in India may be exposed until they apply the update.</description>
+    </item>
+    <item>
       <title>#ScamAlert | Bank of India Cyber Fraud Drains Over Rs 5 Crore</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Mon, 28 Dec 2026 14:38:26 +0000</pubDate>
       <category>#AIRisk</category>
       <description>CERT-In issued an advisory warning Indian users about rising AI-powered phishing campaigns utilizing generative tools to create convincing scams. Impact: Internet users across India could face highly personalized phishing messages that mimic trusted organizations.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | CERT-In Warns Indians About AI-Powered Phishing Scams</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cert-in-warns-indians-about-ai-powered-phishing.html</guid>
-      <pubDate>Mon, 28 Dec 2026 14:35:38 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>Peradaban.id Impact: Everyday smartphone, banking, and UPI users in India.</description>
     </item>
   </channel>
 </rss>

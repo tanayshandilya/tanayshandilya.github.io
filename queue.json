@@ -1,10 +1,36 @@
 {
-  "generated_at": "2026-12-31T03:32:46.268501+00:00",
+  "generated_at": "2026-12-31T03:32:59.163760+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 3,
+  "unposted_count": 4,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router",
+      "headline": "Ubiquiti Issues Critical Patch for UniFi Router Authentication Flaw",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T15:07:26+00:00",
+      "published_at_iso": "2026-12-31T03:32:34.245308+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Hacker News",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Ubiquiti Issues Critical Patch for UniFi Router Authentication Flaw*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Ubiquiti released updates fixing ten UniFi OS flaws, including a critical CVE‑2026‑162355 that could bypass authentication and expose data.\n\n👥 *Who should care:* Owners of UniFi routers, gateways, or firewalls in India may be exposed until they apply the update.\n\n🔎 *Why this matters:* Because the flaw relies on improper validation of file paths, any device exposing management interfaces without strict network segmentation becomes a viable target.…\n\n⚡ *What this actually means:* Only devices lacking the new patch are vulnerable; there is no evidence of active exploitation in the wild.\n\n🛡 *What to do now:*\n- Update UniFi OS to the latest version released by Ubiquiti\n- Verify the device firmware version after upgrade\n- Enable automatic updates for future releases\n\n⛔ *Avoid:* Do not ignore the update assuming the device is safe\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-cisa-flags-eight-actively-exploited-flaws-urges",
       "headline": "CISA flags eight actively exploited flaws, urges immediate patches",
@@ -86,6 +112,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router",
+      "headline": "Ubiquiti Issues Critical Patch for UniFi Router Authentication Flaw",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T15:07:26+00:00",
+      "published_at_iso": "2026-12-31T03:32:34.245308+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Hacker News",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Ubiquiti Issues Critical Patch for UniFi Router Authentication Flaw*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Ubiquiti released updates fixing ten UniFi OS flaws, including a critical CVE‑2026‑162355 that could bypass authentication and expose data.\n\n👥 *Who should care:* Owners of UniFi routers, gateways, or firewalls in India may be exposed until they apply the update.\n\n🔎 *Why this matters:* Because the flaw relies on improper validation of file paths, any device exposing management interfaces without strict network segmentation becomes a viable target.…\n\n⚡ *What this actually means:* Only devices lacking the new patch are vulnerable; there is no evidence of active exploitation in the wild.\n\n🛡 *What to do now:*\n- Update UniFi OS to the latest version released by Ubiquiti\n- Verify the device firmware version after upgrade\n- Enable automatic updates for future releases\n\n⛔ *Avoid:* Do not ignore the update assuming the device is safe\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-cisa-flags-eight-actively-exploited-flaws-urges",
       "headline": "CISA flags eight actively exploited flaws, urges immediate patches",
@@ -837,31 +889,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-28-claude-desktop-may-be-secretly-checking-your-slide-5.png"
       ],
       "whatsapp_caption": "🤖 *#AIRisk | Claude Desktop may be secretly checking your device*\n_🗓 Dec 28, 2026 · Severity: INFO · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Claude Desktop includes a hidden device‑check that silently gathers system information without clear user consent.\n\n👥 *Who should care:* Indian users running Claude Desktop on Windows or macOS could have their device details collected unnoticed.\n\n🛡 *What to do now:*\n- Run the GitHub script to detect the hidden check.\n- If detected, disable or uninstall Claude Desktop.\n- Keep your OS and security software up to date.\n\n📖 *Full breakdown & verified sources (Hacker News (1070 pts)):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-claude-desktop-may-be-secretly-checking-your.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-removing-a-fraud-prevention-test-from-claude",
-      "headline": "Removing a fraud prevention test from Claude",
-      "category": "scam_alert",
-      "hashtag": "#ScamAlert",
-      "severity": "info",
-      "india_relevant": false,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T01:18:53+00:00",
-      "published_at_iso": "2026-12-29T15:38:45.335671+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T16:55:14.542487+00:00",
-      "source_name": "Hacker News (938 pts)",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-removing-a-fraud-prevention-test-from-claude.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-removing-a-fraud-prevention-test-from-claude-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-removing-a-fraud-prevention-test-from-claude-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-removing-a-fraud-prevention-test-from-claude-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-removing-a-fraud-prevention-test-from-claude-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-removing-a-fraud-prevention-test-from-claude-slide-5.png"
-      ],
-      "whatsapp_caption": "🚨 *#ScamAlert | Removing a fraud prevention test from Claude*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: ROUTINE · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Trending security/privacy discussion on Hacker News (938 points, 663 comments). Review the linked primary report for verified details.\n\n👥 *Who should care:* Everyday smartphone, banking, and UPI users in India.\n\n🛡 *What to do now:*\n- Ignore unexpected links, APKs, or urgent threats\n- Verify directly in the official app or website\n- Report cyber fraud: call `1930` or cybercrime.gov.in\n\n📖 *Full breakdown & verified sources (Hacker News (938 pts)):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html\n_— Tanay Shandilya_"
     }
   ]
 }

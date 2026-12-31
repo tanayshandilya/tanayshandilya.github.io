@@ -30,6 +30,14 @@
       <description>The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector. Impact: Banks, payment processors, fintech companies and their customers could feel the impact.</description>
     </item>
     <item>
+      <title>#TechAdvisory | CISA flags eight actively exploited flaws, urges immediate patches</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-cisa-flags-eight-actively-exploited-flaws-urges.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-cisa-flags-eight-actively-exploited-flaws-urges.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>CISA added eight vulnerabilities to its KEV catalog on Dec 30, confirming they are being actively exploited. Impact: Indian firms using Trellix HX Console, PaperCut NG/MF, or VMware vCenter may face remote compromise if unpatched.</description>
+    </item>
+    <item>
       <title>#CyberAttack | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Mon, 28 Dec 2026 14:35:38 +0000</pubDate>
       <category>#ScamAlert</category>
       <description>Peradaban.id Impact: Everyday smartphone, banking, and UPI users in India.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Backdoor in Debian Linux</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-28-backdoor-in-debian-linux.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-backdoor-in-debian-linux.html</guid>
-      <pubDate>Mon, 28 Dec 2026 12:03:41 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows. Impact: Organizations and users directly relying on the affected service.</description>
     </item>
   </channel>
 </rss>

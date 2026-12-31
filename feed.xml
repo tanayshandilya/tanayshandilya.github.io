@@ -142,6 +142,14 @@
       <description>Authorities say a coordinated cyber attack stole about Rs 92.5 crore from Bank of Maharashtra, leading to ten arrests. Impact: Bank of Maharashtra account holders across India may be exposed to unauthorized transactions.</description>
     </item>
     <item>
+      <title>#CyberAttack | Cyber incidents at RBI-regulated entities double with losses rising sharply</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html</guid>
+      <pubDate>Tue, 29 Dec 2026 21:32:45 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Cyber incidents affecting RBI-regulated entities doubled to 384, resulting in financial losses jumping to Rs 419 crore. Impact: Customers and institutions utilizing Indian banking and financial services face increased exposure to digital fraud.</description>
+    </item>
+    <item>
       <title>#AIRisk | How India's service workers are quietly training the next wave of AI</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens. Impact: Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | Removing a fraud prevention test from Claude</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html</guid>
-      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>Trending security/privacy discussion on Hacker News (938 points, 663 comments). Review the linked primary report for verified details. Impact: Everyday smartphone, banking, and UPI users in India.</description>
     </item>
   </channel>
 </rss>

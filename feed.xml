@@ -134,6 +134,14 @@
       <description>A flaw in Vim prior to version 9.2.1608 allows a crafted file to turn terminal responses into key presses and execute commands when opened. Impact: Developers and system administrators using vulnerable Vim installations across Linux, Unix, macOS, and Windows.</description>
     </item>
     <item>
+      <title>#ScamAlert | Watch out for New Year WhatsApp APK holiday scams</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:54:13 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>Security researchers identified a malicious Android application file titled 'NewYear.apk' circulating via WhatsApp, carrying multiple reported security risks. Impact: Android smartphone users receiving unverified holiday files or APK links via messaging platforms could face device compromise.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Mon, 28 Dec 2026 07:27:00 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>The Crypto Times Impact: Indian organizations, digital platforms, and regulated sectors.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Major Indian Banks Face Cyber Attacks in December</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-28-major-indian-banks-face-cyber-attacks-in.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-major-indian-banks-face-cyber-attacks-in.html</guid>
-      <pubDate>Mon, 28 Dec 2026 06:35:43 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Major Indian financial institutions including Axis Bank and SBI faced cyber attacks in December, raising digital security concerns. Impact: Bank customers across India using digital banking services could be affected by security breaches.</description>
     </item>
   </channel>
 </rss>

@@ -22,6 +22,14 @@
       <description>Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack. Impact: ICICI Bank mobile application users in India attempting to access online banking services during the disruption.</description>
     </item>
     <item>
+      <title>#ScamAlert | Over five crore rupees siphoned from bank customers in cyber fraud</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-over-five-crore-rupees-siphoned-from-bank.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-over-five-crore-rupees-siphoned-from-bank.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:56:35 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>Fraudsters siphoned ₹5.22 crore from 67 Bank of India customers, prompting an active investigation into the large-scale digital financial scam. Impact: Bank customers and account holders in India dealing with unauthorized fund transfers could be directly affected.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India’s DPDP Law Means Major Changes for Companies</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 08:54:13 +0000</pubDate>
       <category>#ScamAlert</category>
       <description>Security researchers identified a malicious Android application file titled 'NewYear.apk' circulating via WhatsApp, carrying multiple reported security risks. Impact: Android smartphone users receiving unverified holiday files or APK links via messaging platforms could face device compromise.</description>
-    </item>
-    <item>
-      <title>#PolicyUpdate | Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html</guid>
-      <pubDate>Tue, 29 Dec 2026 08:31:03 +0000</pubDate>
-      <category>#PolicyUpdate</category>
-      <description>Legal experts published an examination of India's Data Empowerment and Protection Architecture (DEPA) and its compliance implications under the Digital Personal Data Protection (DPDP) Act when applied to artificial intelligence training. Impact: Organizations and developers training AI models using Indian consumer data must navigate compliance with DPDP provisions.</description>
     </item>
   </channel>
 </rss>

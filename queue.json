@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T03:32:12.862090+00:00",
+  "generated_at": "2026-12-31T03:32:19.650564+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
+  "unposted_count": 2,
   "unposted_items": [
     {
       "slug": "2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday",
@@ -30,6 +30,32 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday-slide-6.png"
       ],
       "whatsapp_caption": "🚨 *#ScamAlert | Watch out for New Year WhatsApp APK holiday scams*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security researchers identified a malicious Android application file titled 'NewYear.apk' circulating via WhatsApp, carrying multiple reported security risks.\n\n👥 *Who should care:* Android smartphone users receiving unverified holiday files or APK links via messaging platforms could face device compromise.\n\n🔎 *Why this matters:* Holiday themes lower user skepticism, making people far more likely to tap on unfamiliar links or open unexpected files sent by contacts. The underlying vulnerability…\n\n⚡ *What this actually means:* The app is simply a delivery channel; simply receiving or viewing the message does not compromise your device unless you manually download and install the APK.\n\n🛡 *What to do now:*\n- Delete unsolicited APK files from chats immediately\n- Keep unknown app installation blocked in settings\n- Report financial fraud to cybercrime.gov.in or `1930`\n\n⛔ *Avoid:* Do not install APK files received via messaging apps\n\n📖 *Full breakdown & verified sources (shattered.io):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-30-rbi-survey-reveals-70-percent-of-financial",
+      "headline": "RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks",
+      "category": "ai_risk",
+      "hashtag": "#AIRisk",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T18:28:13+00:00",
+      "published_at_iso": "2026-12-31T03:31:33.564938+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "theopenpress.in",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-6.png"
+      ],
+      "whatsapp_caption": "🤖 *#AIRisk | RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported.\n\n👥 *Who should care:* Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.\n\n🔎 *Why this matters:* This development marks a critical shift from theoretical AI risks to tangible financial harm within regulated industries. The fact that 70 percent of surveyed…\n\n⚡ *What this actually means:* The findings point to AI-driven social engineering and deepfake impersonation targeting human decision-makers, not a technical compromise of banking software.\n\n🛡 *What to do now:*\n- Implement mandatory out-of-band verification for fund transfers\n- Establish strict multi-person sign-off rules for large payouts\n- Train staff to recognize signs of real-time deepfake impersonation\n\n⛔ *Avoid:* Do not rely solely on video or audio calls to verify high-stakes financial requests.\n\n📖 *Full breakdown & verified sources (theopenpress.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html\n_— Tanay Shandilya_"
     }
   ],
   "items": [
@@ -58,6 +84,32 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday-slide-6.png"
       ],
       "whatsapp_caption": "🚨 *#ScamAlert | Watch out for New Year WhatsApp APK holiday scams*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security researchers identified a malicious Android application file titled 'NewYear.apk' circulating via WhatsApp, carrying multiple reported security risks.\n\n👥 *Who should care:* Android smartphone users receiving unverified holiday files or APK links via messaging platforms could face device compromise.\n\n🔎 *Why this matters:* Holiday themes lower user skepticism, making people far more likely to tap on unfamiliar links or open unexpected files sent by contacts. The underlying vulnerability…\n\n⚡ *What this actually means:* The app is simply a delivery channel; simply receiving or viewing the message does not compromise your device unless you manually download and install the APK.\n\n🛡 *What to do now:*\n- Delete unsolicited APK files from chats immediately\n- Keep unknown app installation blocked in settings\n- Report financial fraud to cybercrime.gov.in or `1930`\n\n⛔ *Avoid:* Do not install APK files received via messaging apps\n\n📖 *Full breakdown & verified sources (shattered.io):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-watch-out-for-new-year-whatsapp-apk-holiday.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-30-rbi-survey-reveals-70-percent-of-financial",
+      "headline": "RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks",
+      "category": "ai_risk",
+      "hashtag": "#AIRisk",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T18:28:13+00:00",
+      "published_at_iso": "2026-12-31T03:31:33.564938+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "theopenpress.in",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-6.png"
+      ],
+      "whatsapp_caption": "🤖 *#AIRisk | RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported.\n\n👥 *Who should care:* Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.\n\n🔎 *Why this matters:* This development marks a critical shift from theoretical AI risks to tangible financial harm within regulated industries. The fact that 70 percent of surveyed…\n\n⚡ *What this actually means:* The findings point to AI-driven social engineering and deepfake impersonation targeting human decision-makers, not a technical compromise of banking software.\n\n🛡 *What to do now:*\n- Implement mandatory out-of-band verification for fund transfers\n- Establish strict multi-person sign-off rules for large payouts\n- Train staff to recognize signs of real-time deepfake impersonation\n\n⛔ *Avoid:* Do not rely solely on video or audio calls to verify high-stakes financial requests.\n\n📖 *Full breakdown & verified sources (theopenpress.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall",
@@ -782,31 +834,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Ansible Galaxy Breached to Steal GitHub Tokens*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens.\n\n👥 *Who should care:* Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.\n\n🛡 *What to do now:*\n- Check your GitHub account for unauthorized OAuth app access\n- Revoke unknown or suspicious third-party access tokens\n- Audit downloaded Ansible collections for malicious code\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-28-major-indian-banks-face-cyber-attacks-in",
-      "headline": "Major Indian Banks Face Cyber Attacks in December",
-      "category": "cyber_attack",
-      "hashtag": "#CyberAttack",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 28, 2026",
-      "published_iso": "2026-12-28T06:35:43+00:00",
-      "published_at_iso": "2026-12-29T09:47:00+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T14:43:57.948154+00:00",
-      "source_name": "Deccan Herald",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-major-indian-banks-face-cyber-attacks-in.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-major-indian-banks-face-cyber-attacks-in-slide-5.png"
-      ],
-      "whatsapp_caption": "⚠️ *#CyberAttack | Major Indian Banks Face Cyber Attacks in December*\n_🗓 Dec 28, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Major Indian financial institutions including Axis Bank and SBI faced cyber attacks in December, raising digital security concerns.\n\n👥 *Who should care:* Bank customers across India using digital banking services could be affected by security breaches.\n\n🛡 *What to do now:*\n- Monitor your bank accounts regularly for unauthorized transactions\n- Change your net banking passwords and enable multi-factor auth\n- Report financial fraud immediately to cybercrime.gov.in or `1930`\n\n📖 *Full breakdown & verified sources (Deccan Herald):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-major-indian-banks-face-cyber-attacks-in.html\n_— Tanay Shandilya_"
     }
   ]
 }

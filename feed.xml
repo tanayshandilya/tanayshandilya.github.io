@@ -14,6 +14,14 @@
       <description>The Reserve Bank of India has flagged emerging cyberattack risks that are putting the nation's banking system on edge. Impact: Bank customers and financial institutions across India could face evolving digital security challenges.</description>
     </item>
     <item>
+      <title>#ScamAlert | How a 5.9-crore digital arrest scam exposed a Chinese cyber gang</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-how-a-59-crore-digital-arrest-scam-exposed-a.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-how-a-59-crore-digital-arrest-scam-exposed-a.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:59:28 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>Fraudsters placed a 90-year-old individual under digital arrest and extorted Rs 5.9 crore, leading Gujarat Police to uncover a Chinese cyber syndicate. Impact: Families and elderly citizens across India face high exposure to sophisticated digital arrest extortion tactics.</description>
+    </item>
+    <item>
       <title>#ScamAlert | Court Confirms Life Sentence in Rs 1 Crore Digital Arrest Scam</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 12:46:39 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>Researchers found a kernel bug that lets IPv6 traffic bypass firewall rules and reach an SSH service that should be blocked. Impact: Linux servers in India that rely on IPv6 firewall rules for SSH could be exposed.</description>
-    </item>
-    <item>
-      <title>#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:04:28 +0000</pubDate>
-      <category>#AIRisk</category>
-      <description>Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures. Impact: Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.</description>
     </item>
   </channel>
 </rss>

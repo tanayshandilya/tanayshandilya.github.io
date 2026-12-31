@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-31-european-banks-restrict-online-services-amid",
-  "headline": "European Banks Restrict Online Services Amid Surge in Cyberattacks",
-  "category": "cyber_attack",
-  "hashtag": "#CyberAttack",
-  "severity": "high",
-  "india_relevant": false,
+  "slug": "2026-12-31-major-indian-banks-face-disruptions-in-digital",
+  "headline": "Major Indian Banks Face Disruptions in Digital Banking Services",
+  "category": "tech_advisory",
+  "hashtag": "#TechAdvisory",
+  "severity": "medium",
+  "india_relevant": true,
   "reported_date": "Dec 31, 2026",
-  "published_iso": "2026-12-31T11:00:00+00:00",
-  "published_at_iso": "2026-12-31T15:02:19.050352+00:00",
+  "published_iso": "2026-12-31T11:19:07+00:00",
+  "published_at_iso": "2026-12-31T18:22:11.521281+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The Record",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid.png",
+  "source_name": "Rediff.com",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-6.png"
   ],
-  "whatsapp_caption": "⚠️ *#CyberAttack | European Banks Restrict Online Services Amid Surge in Cyberattacks*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* At least 18 banks in six European countries restricted online services over two weeks due to security breaches and AI-driven disruption concerns.\n\n👥 *Who should care:* International customers and global travelers relying on European financial portals may experience temporary online banking access issues.\n\n🔎 *Why this matters:* These widespread shutdowns highlight a fundamental tension in modern digital banking: the trade-off between continuous availability and aggressive risk containment.…\n\n⚡ *What this actually means:* These are localized precautionary shutdowns and breach responses implemented by specific European financial institutions to harden their defenses.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume all global banking systems are compromised.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-31T17:59:00.705844+00:00",
+  "whatsapp_caption": "🛠️ *#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers.\n\n👥 *Who should care:* Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.\n\n🔎 *Why this matters:* Service outages highlight the operational dependency on digital-first banking systems and the friction consumers face when backup channels are unavailable. While…\n\n⚡ *What this actually means:* Outages are typically technical glitches or infrastructure failures rather than data breaches or unauthorized access to customer funds.\n\n🛡 *What to do now:*\n- Wait for service restoration before retrying failed payments.\n- Verify account statements before initiating duplicate transfers.\n- Monitor official bank channels for operational status updates.\n\n⛔ *Avoid:* Do not repeatedly click pay or retry failed transactions immediately.\n\n📖 *Full breakdown & verified sources (Rediff.com):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html\n_— Tanay Shandilya_",
+  "generated_at": "2026-12-31T18:22:56.243299+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 4,
+  "unposted_count": 5,
   "unposted_items": [
+    {
+      "slug": "2026-12-31-major-indian-banks-face-disruptions-in-digital",
+      "headline": "Major Indian Banks Face Disruptions in Digital Banking Services",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T11:19:07+00:00",
+      "published_at_iso": "2026-12-31T18:22:11.521281+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Rediff.com",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers.\n\n👥 *Who should care:* Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.\n\n🔎 *Why this matters:* Service outages highlight the operational dependency on digital-first banking systems and the friction consumers face when backup channels are unavailable. While…\n\n⚡ *What this actually means:* Outages are typically technical glitches or infrastructure failures rather than data breaches or unauthorized access to customer funds.\n\n🛡 *What to do now:*\n- Wait for service restoration before retrying failed payments.\n- Verify account statements before initiating duplicate transfers.\n- Monitor official bank channels for operational status updates.\n\n⛔ *Avoid:* Do not repeatedly click pay or retry failed transactions immediately.\n\n📖 *Full breakdown & verified sources (Rediff.com):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-european-banks-restrict-online-services-amid",
       "headline": "European Banks Restrict Online Services Amid Surge in Cyberattacks",
@@ -135,6 +161,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-31-major-indian-banks-face-disruptions-in-digital",
+      "headline": "Major Indian Banks Face Disruptions in Digital Banking Services",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T11:19:07+00:00",
+      "published_at_iso": "2026-12-31T18:22:11.521281+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Rediff.com",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers.\n\n👥 *Who should care:* Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.\n\n🔎 *Why this matters:* Service outages highlight the operational dependency on digital-first banking systems and the friction consumers face when backup channels are unavailable. While…\n\n⚡ *What this actually means:* Outages are typically technical glitches or infrastructure failures rather than data breaches or unauthorized access to customer funds.\n\n🛡 *What to do now:*\n- Wait for service restoration before retrying failed payments.\n- Verify account statements before initiating duplicate transfers.\n- Monitor official bank channels for operational status updates.\n\n⛔ *Avoid:* Do not repeatedly click pay or retry failed transactions immediately.\n\n📖 *Full breakdown & verified sources (Rediff.com):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-european-banks-restrict-online-services-amid",
       "headline": "European Banks Restrict Online Services Amid Surge in Cyberattacks",
@@ -890,32 +942,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-7.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | Vim Text Editor Flaw Allows Arbitrary Command Execution*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* A flaw in Vim prior to version 9.2.1608 allows a crafted file to turn terminal responses into key presses and execute commands when opened.\n\n👥 *Who should care:* Developers and system administrators using vulnerable Vim installations across Linux, Unix, macOS, and Windows.\n\n🔎 *Why this matters:* Text editors are often implicitly trusted when viewing logs, configuration files, or source code. When parsing untrusted files breaks the boundary between reading…\n\n⚡ *What this actually means:* The flaw requires opening a specially crafted file in an unpatched version of Vim where specific terminal interaction occurs.\n\n🛡 *What to do now:*\n- Check your installed Vim version using your package manager.\n- Update Vim to version 9.2.1608 or later immediately.\n- Avoid opening untrusted text files on unpatched systems.\n\n⛔ *Avoid:* Do not open untrusted text files with outdated editor versions.\n\n🧑‍💻 *Technical note:* `CVE-2026-160591`\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-30-update-to-ios-2731-to-avoid-data-breach-says",
-      "headline": "Update to iOS 27.3.1 to Avoid Data Breach, Says CERT‑In",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T07:39:24+00:00",
-      "published_at_iso": "2026-12-30T09:34:57.124138+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T09:44:52.020871+00:00",
-      "source_name": "Deccan Herald",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Update to iOS 27.3.1 to Avoid Data Breach, Says CERT‑In*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: IMMEDIATE · Relevance: DIRECT · India_\n\n> *Quick summary:* CERT‑In warned that iPhones running iOS 27.3.0 could be vulnerable to data exposure if not updated.\n\n👥 *Who should care:* Indian iPhone users on iOS 27.3.0 or earlier may face data leakage.\n\n🔎 *Why this matters:* Many iPhone owners delay software updates, assuming the OS is already secure; this creates a window for attackers to exploit any unpatched flaw, turning a simple…\n\n⚡ *What this actually means:* The warning flags a potential vulnerability; no breach has been confirmed, and updating removes the risk.\n\n🛡 *What to do now:*\n- Open Settings → General → Software Update and install iOS 27.3.1.\n- Verify the installed version in Settings → About.\n- Avoid downloading iOS firmware from unofficial sources.\n\n⛔ *Avoid:* Do not ignore the update notification.\n\n📖 *Full breakdown & verified sources (Deccan Herald):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-update-to-ios-2731-to-avoid-data-breach-says.html\n_— Tanay Shandilya_"
     }
   ]
 }

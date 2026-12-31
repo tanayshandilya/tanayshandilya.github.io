@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T03:33:38.431448+00:00",
+  "generated_at": "2026-12-31T03:33:50.666519+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 6,
+  "unposted_count": 7,
   "unposted_items": [
     {
       "slug": "2026-12-30-hackers-shift-focus-from-user-otps-to-bank",
@@ -56,6 +56,32 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A massive cyber fraud resulted in Rs 5.22 crore being siphoned off from 67 bank accounts.\n\n👥 *Who should care:* Bank customers and account holders in India face potential risks from unauthorized financial transactions.\n\n🔎 *Why this matters:* Incidents of this scale highlight the ongoing challenge financial institutions face in balancing seamless digital banking access with robust fraud detection. When…\n\n⚡ *What this actually means:* This incident affected specific accounts tied to a particular fraud event; general accounts remain secure if strong credentials and two-factor authentication are maintained.\n\n🛡 *What to do now:*\n- Review your bank statements for unfamiliar transactions.\n- Enable SMS and email alerts for all account activities.\n- Report suspicious transactions to cybercrime.gov.in or call `1930`.\n\n⛔ *Avoid:* Do not share your banking credentials or OTPs with anyone.\n\n📖 *Full breakdown & verified sources (The Hans India):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-28-government-issues-six-safety-rules-to-guard",
+      "headline": "Government Issues Six Safety Rules to Guard Bank Accounts Against AI Scams",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 28, 2026",
+      "published_iso": "2026-12-28T13:31:46+00:00",
+      "published_at_iso": "2026-12-31T03:32:45.513032+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Wocult",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-government-issues-six-safety-rules-to-guard.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Government Issues Six Safety Rules to Guard Bank Accounts Against AI Scams*\n_🗓 Dec 28, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released six preventive guidelines instructing citizens on dos and don'ts to safeguard bank accounts from AI-driven scams.\n\n👥 *Who should care:* Bank customers and digital payment users across India should review their digital habits to avoid falling prey to advanced fraud.\n\n🔎 *Why this matters:* Public advisories highlighting dos and don'ts underscore the shifting landscape of cyber fraud, where human psychology is exploited using accessible generative…\n\n⚡ *What this actually means:* The advisory addresses social engineering and fraud techniques using AI, not a breach of underlying banking infrastructure.\n\n🛡 *What to do now:*\n- Verify unexpected financial requests via independent channels\n- Never share banking credentials or OTPs with unknown callers\n- Report financial fraud via cybercrime.gov.in or call `1930`\n\n⛔ *Avoid:* Do not panic or rush into money transfers based on urgent calls\n\n📖 *Full breakdown & verified sources (Wocult):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-government-issues-six-safety-rules-to-guard.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router",
@@ -215,6 +241,32 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A massive cyber fraud resulted in Rs 5.22 crore being siphoned off from 67 bank accounts.\n\n👥 *Who should care:* Bank customers and account holders in India face potential risks from unauthorized financial transactions.\n\n🔎 *Why this matters:* Incidents of this scale highlight the ongoing challenge financial institutions face in balancing seamless digital banking access with robust fraud detection. When…\n\n⚡ *What this actually means:* This incident affected specific accounts tied to a particular fraud event; general accounts remain secure if strong credentials and two-factor authentication are maintained.\n\n🛡 *What to do now:*\n- Review your bank statements for unfamiliar transactions.\n- Enable SMS and email alerts for all account activities.\n- Report suspicious transactions to cybercrime.gov.in or call `1930`.\n\n⛔ *Avoid:* Do not share your banking credentials or OTPs with anyone.\n\n📖 *Full breakdown & verified sources (The Hans India):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-28-government-issues-six-safety-rules-to-guard",
+      "headline": "Government Issues Six Safety Rules to Guard Bank Accounts Against AI Scams",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 28, 2026",
+      "published_iso": "2026-12-28T13:31:46+00:00",
+      "published_at_iso": "2026-12-31T03:32:45.513032+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Wocult",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-government-issues-six-safety-rules-to-guard.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Government Issues Six Safety Rules to Guard Bank Accounts Against AI Scams*\n_🗓 Dec 28, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released six preventive guidelines instructing citizens on dos and don'ts to safeguard bank accounts from AI-driven scams.\n\n👥 *Who should care:* Bank customers and digital payment users across India should review their digital habits to avoid falling prey to advanced fraud.\n\n🔎 *Why this matters:* Public advisories highlighting dos and don'ts underscore the shifting landscape of cyber fraud, where human psychology is exploited using accessible generative…\n\n⚡ *What this actually means:* The advisory addresses social engineering and fraud techniques using AI, not a breach of underlying banking infrastructure.\n\n🛡 *What to do now:*\n- Verify unexpected financial requests via independent channels\n- Never share banking credentials or OTPs with unknown callers\n- Report financial fraud via cybercrime.gov.in or call `1930`\n\n⛔ *Avoid:* Do not panic or rush into money transfers based on urgent calls\n\n📖 *Full breakdown & verified sources (Wocult):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-government-issues-six-safety-rules-to-guard.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router",
@@ -918,31 +970,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-6.png"
       ],
       "whatsapp_caption": "🤖 *#AIRisk | Hackers Steal Google Gemini 4 AI Code in Breach*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Hackers breached Google's cloud testing environment on Christmas and stole source code for the Gemini 4 Hydrogen and Carbon AI models using an employee credential flaw.\n\n👥 *Who should care:* Global users and developers relying on Google AI tools could face security risks from exposed AI model code.\n\n🛡 *What to do now:*\n- Keep personal accounts secure with strong passwords\n- Enable multi-factor authentication everywhere\n- Monitor official updates from Google regarding AI safety\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-citrix-cloud-breach-exposes-customer-data",
-      "headline": "Citrix Cloud Breach Exposes Customer Data, Rotate Credentials",
-      "category": "data_breach",
-      "hashtag": "#DataBreach",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T03:48:40+00:00",
-      "published_at_iso": "2026-12-29T18:53:02.318856+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T19:00:24.028362+00:00",
-      "source_name": "The Hacker News",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-citrix-cloud-breach-exposes-customer-data-slide-5.png"
-      ],
-      "whatsapp_caption": "🔓 *#DataBreach | Citrix Cloud Breach Exposes Customer Data, Rotate Credentials*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* A hacker broke into Citrix Endpoint Management’s cloud service and copied customer data, including stored secrets such as passwords and API keys.\n\n👥 *Who should care:* Indian companies using Citrix Endpoint Management may have their device credentials exposed.\n\n🛡 *What to do now:*\n- Log into Citrix admin console and change every stored password.\n- Update all device management tokens and API keys.\n- Notify your security team and monitor for suspicious logins.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html\n_— Tanay Shandilya_"
     }
   ]
 }

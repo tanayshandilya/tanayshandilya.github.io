@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
-  "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
-  "category": "tech_advisory",
-  "hashtag": "#TechAdvisory",
+  "slug": "2026-12-29-why-traditional-software-security-matters-more",
+  "headline": "Why Traditional Software Security Matters More Than AI Cryptography Fears",
+  "category": "ai_risk",
+  "hashtag": "#AIRisk",
   "severity": "medium",
   "india_relevant": true,
-  "reported_date": "Dec 31, 2026",
-  "published_iso": "2026-12-31T07:53:00+00:00",
-  "published_at_iso": "2026-12-31T09:36:06.757192+00:00",
+  "reported_date": "Dec 29, 2026",
+  "published_iso": "2026-12-29T12:04:28+00:00",
+  "published_at_iso": "2026-12-31T09:36:52.025037+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The Times of India",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.png",
+  "source_name": "Schneier on Security",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-6.png"
   ],
-  "whatsapp_caption": "🛠️ *#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack.\n\n👥 *Who should care:* ICICI Bank mobile application users in India attempting to access online banking services during the disruption.\n\n🔎 *Why this matters:* Error messages mentioning specific attack vectors like DDoS appearing on client-facing screens often cause unnecessary panic among users. Financial institutions…\n\n⚡ *What this actually means:* Error text displayed during an outage often reflects raw server gateway responses or internal testing tags rather than targeted account compromise.\n\n🛡 *What to do now:*\n- Wait patiently for ICICI Bank to restore server stability.\n- Check official bank channels for service restoration status.\n\n⛔ *Avoid:* Do not panic or assume your bank account has been compromised.\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-31T09:37:03.766079+00:00",
+  "whatsapp_caption": "🤖 *#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures.\n\n👥 *Who should care:* Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.\n\n🔎 *Why this matters:* The fixation on futuristic AI capabilities often distracts from mundane, easily fixable security hygiene issues. When organizations fail to maintain basic…\n\n⚡ *What this actually means:* Cryptographic algorithms remain secure against AI; the real danger is that organizations still use weak, outdated keys.\n\n🛡 *What to do now:*\n- Audit current DKIM and cryptographic key lengths across domains.\n- Ensure all RSA keys meet or exceed modern recommended minimum standards.\n- Verify that private signing keys are securely stored and never exposed in DNS.\n\n⛔ *Avoid:* Do not panic over futuristic AI encryption collapse headlines.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html\n_— Tanay Shandilya_",
+  "generated_at": "2026-12-31T09:37:10.534665+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
+  "unposted_count": 2,
   "unposted_items": [
+    {
+      "slug": "2026-12-29-why-traditional-software-security-matters-more",
+      "headline": "Why Traditional Software Security Matters More Than AI Cryptography Fears",
+      "category": "ai_risk",
+      "hashtag": "#AIRisk",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 29, 2026",
+      "published_iso": "2026-12-29T12:04:28+00:00",
+      "published_at_iso": "2026-12-31T09:36:52.025037+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Schneier on Security",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-6.png"
+      ],
+      "whatsapp_caption": "🤖 *#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures.\n\n👥 *Who should care:* Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.\n\n🔎 *Why this matters:* The fixation on futuristic AI capabilities often distracts from mundane, easily fixable security hygiene issues. When organizations fail to maintain basic…\n\n⚡ *What this actually means:* Cryptographic algorithms remain secure against AI; the real danger is that organizations still use weak, outdated keys.\n\n🛡 *What to do now:*\n- Audit current DKIM and cryptographic key lengths across domains.\n- Ensure all RSA keys meet or exceed modern recommended minimum standards.\n- Verify that private signing keys are securely stored and never exposed in DNS.\n\n⛔ *Avoid:* Do not panic over futuristic AI encryption collapse headlines.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
       "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
@@ -57,6 +83,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-29-why-traditional-software-security-matters-more",
+      "headline": "Why Traditional Software Security Matters More Than AI Cryptography Fears",
+      "category": "ai_risk",
+      "hashtag": "#AIRisk",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 29, 2026",
+      "published_iso": "2026-12-29T12:04:28+00:00",
+      "published_at_iso": "2026-12-31T09:36:52.025037+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Schneier on Security",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-6.png"
+      ],
+      "whatsapp_caption": "🤖 *#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures.\n\n👥 *Who should care:* Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.\n\n🔎 *Why this matters:* The fixation on futuristic AI capabilities often distracts from mundane, easily fixable security hygiene issues. When organizations fail to maintain basic…\n\n⚡ *What this actually means:* Cryptographic algorithms remain secure against AI; the real danger is that organizations still use weak, outdated keys.\n\n🛡 *What to do now:*\n- Audit current DKIM and cryptographic key lengths across domains.\n- Ensure all RSA keys meet or exceed modern recommended minimum standards.\n- Verify that private signing keys are securely stored and never exposed in DNS.\n\n⛔ *Avoid:* Do not panic over futuristic AI encryption collapse headlines.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
       "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
@@ -812,32 +864,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-dpdp-readiness-how-vars-and-oems-put-privacy-slide-6.png"
       ],
       "whatsapp_caption": "📜 *#PolicyUpdate | DPDP Readiness: How VARs and OEMs Put Privacy into Practice*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Value-Added Resellers and OEMs are recalibrating their operations to align with India's Digital Personal Data Protection (DPDP) regulations.\n\n👥 *Who should care:* Technology vendors, channel partners, and enterprise customers in India handling digital personal data.\n\n🔎 *Why this matters:* Compliance is frequently mistaken as a purely legal checkbox rather than an engineering and operational discipline. When VARs and OEMs integrate third-party tools or…\n\n⚡ *What this actually means:* DPDP readiness requires active technical controls, data mapping, and verifiable operational changes across the supply chain.\n\n🛡 *What to do now:*\n- Map all personal data flows across your supply chain.\n- Update vendor contracts to clarify data responsibilities.\n- Implement strict access controls for customer telemetry.\n\n⛔ *Avoid:* Avoid treating data privacy as a one-time legal paperwork exercise.\n\n📖 *Full breakdown & verified sources (varindia):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-dpdp-readiness-how-vars-and-oems-put-privacy.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar",
-      "headline": "Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "info",
-      "india_relevant": true,
-      "reported_date": "Dec 27, 2026",
-      "published_iso": "2026-12-27T13:28:36+00:00",
-      "published_at_iso": "2026-12-30T06:43:20.910825+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T06:49:08.293260+00:00",
-      "source_name": "The 420.in",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data*\n_🗓 Dec 27, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A Nagpur-based tech company announced NEXIVAULT, a tool designed to stop Aadhaar, PAN and UPI data leaks.\n\n👥 *Who should care:* Indian individuals and businesses handling Aadhaar, PAN or UPI details could benefit.\n\n🔎 *Why this matters:* While a dedicated tool can strengthen defenses, it does not replace the need for comprehensive security hygiene; over‑reliance on a single product can create a false…\n\n⚡ *What this actually means:* It adds protection layers, but leaks can still occur if other security gaps remain.\n\n🛡 *What to do now:*\n- Evaluate NEXIVAULT for your data protection needs\n- Ensure encryption of ID data in transit and at rest\n- Train staff on secure handling of Aadhaar, PAN, UPI\n\n⛔ *Avoid:* Don’t assume any single tool eliminates all data‑leak risks\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html\n_— Tanay Shandilya_"
     }
   ]
 }

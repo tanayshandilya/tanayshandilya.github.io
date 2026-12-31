@@ -190,6 +190,14 @@
       <description>Researchers found a kernel bug that lets IPv6 traffic bypass firewall rules and reach an SSH service that should be blocked. Impact: Linux servers in India that rely on IPv6 firewall rules for SSH could be exposed.</description>
     </item>
     <item>
+      <title>#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:04:28 +0000</pubDate>
+      <category>#AIRisk</category>
+      <description>Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures. Impact: Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.</description>
+    </item>
+    <item>
       <title>#CyberAttack | SBI Digital Services Outage Lasts Over 5 Hours</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-sbi-digital-services-outage-lasts-over-5-hours.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 08:22:46 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact. Impact: Organizations and users directly relying on the affected service.</description>
-    </item>
-    <item>
-      <title>#DataBreach | Citrix Cloud Breach Exposes Customer Data, Rotate Credentials</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-citrix-cloud-breach-exposes-customer-data.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
-      <category>#DataBreach</category>
-      <description>A hacker broke into Citrix Endpoint Management’s cloud service and copied customer data, including stored secrets such as passwords and API keys. Impact: Indian companies using Citrix Endpoint Management may have their device credentials exposed.</description>
     </item>
   </channel>
 </rss>

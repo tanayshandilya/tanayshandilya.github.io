@@ -1,37 +1,10 @@
 {
-  "generated_at": "2026-12-31T09:47:50.569462+00:00",
+  "generated_at": "2026-12-31T09:48:43.187455+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
-      "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 31, 2026",
-      "published_iso": "2026-12-31T07:53:00+00:00",
-      "published_at_iso": "2026-12-31T09:36:06.757192+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "The Times of India",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack.\n\n👥 *Who should care:* ICICI Bank mobile application users in India attempting to access online banking services during the disruption.\n\n🔎 *Why this matters:* Error messages mentioning specific attack vectors like DDoS appearing on client-facing screens often cause unnecessary panic among users. Financial institutions…\n\n⚡ *What this actually means:* Error text displayed during an outage often reflects raw server gateway responses or internal testing tags rather than targeted account compromise.\n\n🛡 *What to do now:*\n- Wait patiently for ICICI Bank to restore server stability.\n- Check official bank channels for service restoration status.\n\n⛔ *Avoid:* Do not panic or assume your bank account has been compromised.\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-29-why-traditional-software-security-matters-more",
@@ -69,8 +42,8 @@
       "reported_date": "Dec 31, 2026",
       "published_iso": "2026-12-31T07:53:00+00:00",
       "published_at_iso": "2026-12-31T09:36:06.757192+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2026-12-31T09:48:34.792407+00:00",
       "source_name": "The Times of India",
       "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html",
       "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.png",

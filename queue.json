@@ -1,37 +1,10 @@
 {
-  "generated_at": "2026-12-31T06:45:05.956332+00:00",
+  "generated_at": "2026-12-31T06:45:34.105405+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2026-12-28-blackboard-confirms-security-breach-behind",
-      "headline": "Blackboard confirms security breach behind global LMS outage",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 28, 2026",
-      "published_iso": "2026-12-28T21:37:41+00:00",
-      "published_at_iso": "2026-12-31T06:38:10.964634+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "BleepingComputer",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-blackboard-confirms-security-breach-behind.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Blackboard confirms security breach behind global LMS outage*\n_🗓 Dec 28, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Blackboard confirmed that a security breach is the underlying cause of a widespread, global outage affecting its learning management systems.\n\n👥 *Who should care:* Students, teachers, and educational institutions worldwide relying on Blackboard for coursework are currently facing platform downtime.\n\n🔎 *Why this matters:* Global educational platforms represent high-value targets due to the sheer volume of personal and institutional data they handle. The reliance on centralized cloud…\n\n⚡ *What this actually means:* The disruption stems from a confirmed corporate security breach and server-side isolation, not local network or browser issues.\n\n🛡 *What to do now:*\n- Monitor official school announcements for status updates\n- Avoid unverified links claiming to restore LMS access\n\n⛔ *Avoid:* Do not enter credentials into unofficial portal login links\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-blackboard-confirms-security-breach-behind.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-29-cyber-incidents-at-rbi-regulated-entities",
@@ -95,8 +68,8 @@
       "reported_date": "Dec 28, 2026",
       "published_iso": "2026-12-28T21:37:41+00:00",
       "published_at_iso": "2026-12-31T06:38:10.964634+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2026-12-31T06:45:26.904767+00:00",
       "source_name": "BleepingComputer",
       "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-blackboard-confirms-security-breach-behind.html",
       "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind.png",

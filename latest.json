@@ -23,7 +23,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-6.png"
   ],
   "whatsapp_caption": "🤖 *#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures.\n\n👥 *Who should care:* Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.\n\n🔎 *Why this matters:* The fixation on futuristic AI capabilities often distracts from mundane, easily fixable security hygiene issues. When organizations fail to maintain basic…\n\n⚡ *What this actually means:* Cryptographic algorithms remain secure against AI; the real danger is that organizations still use weak, outdated keys.\n\n🛡 *What to do now:*\n- Audit current DKIM and cryptographic key lengths across domains.\n- Ensure all RSA keys meet or exceed modern recommended minimum standards.\n- Verify that private signing keys are securely stored and never exposed in DNS.\n\n⛔ *Avoid:* Do not panic over futuristic AI encryption collapse headlines.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-31T09:48:43.187455+00:00",
+  "generated_at": "2026-12-31T14:54:31.393257+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,

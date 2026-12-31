@@ -1,11 +1,64 @@
 {
-  "generated_at": "2026-12-31T09:35:23.954389+00:00",
+  "generated_at": "2026-12-31T09:37:03.766079+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 0,
-  "unposted_items": [],
+  "unposted_count": 1,
+  "unposted_items": [
+    {
+      "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
+      "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T07:53:00+00:00",
+      "published_at_iso": "2026-12-31T09:36:06.757192+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Times of India",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack.\n\n👥 *Who should care:* ICICI Bank mobile application users in India attempting to access online banking services during the disruption.\n\n🔎 *Why this matters:* Error messages mentioning specific attack vectors like DDoS appearing on client-facing screens often cause unnecessary panic among users. Financial institutions…\n\n⚡ *What this actually means:* Error text displayed during an outage often reflects raw server gateway responses or internal testing tags rather than targeted account compromise.\n\n🛡 *What to do now:*\n- Wait patiently for ICICI Bank to restore server stability.\n- Check official bank channels for service restoration status.\n\n⛔ *Avoid:* Do not panic or assume your bank account has been compromised.\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html\n_— Tanay Shandilya_"
+    }
+  ],
   "items": [
+    {
+      "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
+      "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T07:53:00+00:00",
+      "published_at_iso": "2026-12-31T09:36:06.757192+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Times of India",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack.\n\n👥 *Who should care:* ICICI Bank mobile application users in India attempting to access online banking services during the disruption.\n\n🔎 *Why this matters:* Error messages mentioning specific attack vectors like DDoS appearing on client-facing screens often cause unnecessary panic among users. Financial institutions…\n\n⚡ *What this actually means:* Error text displayed during an outage often reflects raw server gateway responses or internal testing tags rather than targeted account compromise.\n\n🛡 *What to do now:*\n- Wait patiently for ICICI Bank to restore server stability.\n- Check official bank channels for service restoration status.\n\n⛔ *Avoid:* Do not panic or assume your bank account has been compromised.\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-29-cyber-incidents-at-rbi-regulated-entities",
       "headline": "Cyber incidents at RBI-regulated entities double with losses rising sharply",
@@ -761,32 +814,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar-slide-6.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | Nagpur Firm Unveils NEXIVAULT to Guard Aadhaar, PAN, UPI Data*\n_🗓 Dec 27, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A Nagpur-based tech company announced NEXIVAULT, a tool designed to stop Aadhaar, PAN and UPI data leaks.\n\n👥 *Who should care:* Indian individuals and businesses handling Aadhaar, PAN or UPI details could benefit.\n\n🔎 *Why this matters:* While a dedicated tool can strengthen defenses, it does not replace the need for comprehensive security hygiene; over‑reliance on a single product can create a false…\n\n⚡ *What this actually means:* It adds protection layers, but leaks can still occur if other security gaps remain.\n\n🛡 *What to do now:*\n- Evaluate NEXIVAULT for your data protection needs\n- Ensure encryption of ID data in transit and at rest\n- Train staff on secure handling of Aadhaar, PAN, UPI\n\n⛔ *Avoid:* Don’t assume any single tool eliminates all data‑leak risks\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-27-nagpur-firm-unveils-nexivault-to-guard-aadhaar.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925",
-      "headline": "Bank of Maharashtra Heist: 10 Arrested in Rs 92.5 Crore Cyber Theft",
-      "category": "cyber_attack",
-      "hashtag": "#CyberAttack",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T05:59:49+00:00",
-      "published_at_iso": "2026-12-30T06:42:40.642883+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T06:49:41.265774+00:00",
-      "source_name": "The Indian Express",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925-slide-6.png"
-      ],
-      "whatsapp_caption": "⚠️ *#CyberAttack | Bank of Maharashtra Heist: 10 Arrested in Rs 92.5 Crore Cyber Theft*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Authorities say a coordinated cyber attack stole about Rs 92.5 crore from Bank of Maharashtra, leading to ten arrests.\n\n👥 *Who should care:* Bank of Maharashtra account holders across India may be exposed to unauthorized transactions.\n\n🔎 *Why this matters:* A loss of this magnitude reveals gaps in the bank’s security controls, especially around credential protection and transaction monitoring. Many organizations assume…\n\n⚡ *What this actually means:* Banks can often reverse fraudulent transfers and authorities are actively investigating, so prompt reporting can protect your funds.\n\n🛡 *What to do now:*\n- Log into your bank account and verify recent transactions.\n- Enable real‑time transaction alerts if available.\n- Report any unauthorized activity to the bank’s fraud desk immediately.\n\n⛔ *Avoid:* Do not share personal banking details in response to unsolicited messages.\n\n📖 *Full breakdown & verified sources (The Indian Express):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925.html\n_— Tanay Shandilya_"
     }
   ]
 }

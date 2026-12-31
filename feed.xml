@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</guid>
+      <pubDate>Thu, 31 Dec 2026 07:53:00 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack. Impact: ICICI Bank mobile application users in India attempting to access online banking services during the disruption.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India’s DPDP Law Means Major Changes for Companies</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
       <category>#DataBreach</category>
       <description>A hacker broke into Citrix Endpoint Management’s cloud service and copied customer data, including stored secrets such as passwords and API keys. Impact: Indian companies using Citrix Endpoint Management may have their device credentials exposed.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Ansible Galaxy Breached to Steal GitHub Tokens</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-ansible-galaxy-breached-to-steal-github-tokens.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Hackers compromised the Ansible Galaxy public code registry and uploaded malicious collections designed to steal users' GitHub OAuth tokens. Impact: Developers and organizations in India using Ansible automation code or logging into Galaxy via GitHub could be affected.</description>
     </item>
   </channel>
 </rss>

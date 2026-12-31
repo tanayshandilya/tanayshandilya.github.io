@@ -22,6 +22,14 @@
       <description>Fraudsters placed a 90-year-old individual under digital arrest and extorted Rs 5.9 crore, leading Gujarat Police to uncover a Chinese cyber syndicate. Impact: Families and elderly citizens across India face high exposure to sophisticated digital arrest extortion tactics.</description>
     </item>
     <item>
+      <title>#DataBreach | ZeroTier Discloses Security Breach Linked to Suspected Zero-Day Exploit</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-zerotier-discloses-security-breach-linked-to.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-zerotier-discloses-security-breach-linked-to.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:17:26 +0000</pubDate>
+      <category>#DataBreach</category>
+      <description>ZeroTier disclosed an unauthorized intrusion into its Legacy Central platform between December 18 and 22, 2026, leveraging a suspected zero-day flaw. Impact: Administrators and users managing virtual private networks through ZeroTier's Legacy Central platform could be affected.</description>
+    </item>
+    <item>
       <title>#ScamAlert | Court Confirms Life Sentence in Rs 1 Crore Digital Arrest Scam</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 17:10:36 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>Value-Added Resellers and OEMs are recalibrating their operations to align with India's Digital Personal Data Protection (DPDP) regulations. Impact: Technology vendors, channel partners, and enterprise customers in India handling digital personal data.</description>
-    </item>
-    <item>
-      <title>#AIRisk | Hackers Steal Google Gemini 4 AI Code in Breach</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:11:48 +0000</pubDate>
-      <category>#AIRisk</category>
-      <description>Hackers breached Google's cloud testing environment on Christmas and stole source code for the Gemini 4 Hydrogen and Carbon AI models using an employee credential flaw. Impact: Global users and developers relying on Google AI tools could face security risks from exposed AI model code.</description>
     </item>
   </channel>
 </rss>

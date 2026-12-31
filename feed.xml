@@ -14,6 +14,14 @@
       <description>A digital arrest scam that demanded a Rs 1 crore payment was exposed; the Calcutta High Court upheld the perpetrator’s life sentence. Impact: Anyone in India who received fake arrest notices or payment demands could be targeted.</description>
     </item>
     <item>
+      <title>#CyberAttack | European Banks Restrict Online Services Amid Surge in Cyberattacks</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html</guid>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>At least 18 banks in six European countries restricted online services over two weeks due to security breaches and AI-driven disruption concerns. Impact: International customers and global travelers relying on European financial portals may experience temporary online banking access issues.</description>
+    </item>
+    <item>
       <title>#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 10:19:14 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>CERT-In issued a high-severity alert warning Apple device users about critical security flaws that could allow hackers to gain control. Impact: Users of iPhones, iPads, and Apple Watches in India could be affected by these vulnerabilities.</description>
-    </item>
-    <item>
-      <title>#TechAdvisory | Vim Text Editor Flaw Allows Arbitrary Command Execution</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:54:14 +0000</pubDate>
-      <category>#TechAdvisory</category>
-      <description>A flaw in Vim prior to version 9.2.1608 allows a crafted file to turn terminal responses into key presses and execute commands when opened. Impact: Developers and system administrators using vulnerable Vim installations across Linux, Unix, macOS, and Windows.</description>
     </item>
   </channel>
 </rss>

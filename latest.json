@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-30-singapore-hiv-treatment-provider-faces-ransom",
-  "headline": "Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave",
-  "category": "cyber_attack",
-  "hashtag": "#CyberAttack",
-  "severity": "high",
-  "india_relevant": false,
-  "reported_date": "Dec 30, 2026",
-  "published_iso": "2026-12-30T18:30:00+00:00",
-  "published_at_iso": "2026-12-31T03:34:28.580959+00:00",
+  "slug": "2026-12-31-indias-dpdp-law-means-major-changes-for",
+  "headline": "India’s DPDP Law Means Major Changes for Companies",
+  "category": "policy_update",
+  "hashtag": "#PolicyUpdate",
+  "severity": "info",
+  "india_relevant": true,
+  "reported_date": "Dec 31, 2026",
+  "published_iso": "2026-12-31T01:27:11+00:00",
+  "published_at_iso": "2026-12-31T03:37:49.633730+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The Record",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.png",
+  "source_name": "BW Businessworld",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-6.png"
   ],
-  "whatsapp_caption": "⚠️ *#CyberAttack | Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* A Singapore nonprofit offering HIV prevention and treatment received a ransom demand from hackers claiming access to its testing registration system.\n\n👥 *Who should care:* Clients and registered users of the Singapore HIV testing registration system could face sensitive data exposure.\n\n🔎 *Why this matters:* Medical nonprofits often operate with fewer dedicated cybersecurity resources compared to large commercial hospitals, making them attractive stepping stones or…\n\n⚡ *What this actually means:* A ransom demand indicates an extortion attempt, but the actual extent of data theft often requires formal forensic confirmation.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume personal data is compromised without official notification.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-31T03:35:34.319743+00:00",
+  "whatsapp_caption": "📜 *#PolicyUpdate | India’s DPDP Law Means Major Changes for Companies*\n_🗓 Dec 31, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* BW Businessworld reports that the DPDP law will force Indian businesses to adjust data practices.\n\n👥 *Who should care:* All Indian companies that collect, store or process personal data of residents may be affected.\n\n🔎 *Why this matters:* This matters because many Indian firms currently operate with legacy data practices that lack documented consent, robust breach response or clear data‑localisation…\n\n🛡 *What to do now:*\n- Conduct a comprehensive data inventory\n- Update consent collection mechanisms\n- Establish a 72‑hour breach‑response plan\n\n⛔ *Avoid:* Don’t assume existing policies meet DPDP without review\n\n📖 *Full breakdown & verified sources (BW Businessworld):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html\n_— Tanay Shandilya_",
+  "generated_at": "2026-12-31T03:38:17.747009+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 8,
+  "unposted_count": 9,
   "unposted_items": [
+    {
+      "slug": "2026-12-31-indias-dpdp-law-means-major-changes-for",
+      "headline": "India’s DPDP Law Means Major Changes for Companies",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T01:27:11+00:00",
+      "published_at_iso": "2026-12-31T03:37:49.633730+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "BW Businessworld",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | India’s DPDP Law Means Major Changes for Companies*\n_🗓 Dec 31, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* BW Businessworld reports that the DPDP law will force Indian businesses to adjust data practices.\n\n👥 *Who should care:* All Indian companies that collect, store or process personal data of residents may be affected.\n\n🔎 *Why this matters:* This matters because many Indian firms currently operate with legacy data practices that lack documented consent, robust breach response or clear data‑localisation…\n\n🛡 *What to do now:*\n- Conduct a comprehensive data inventory\n- Update consent collection mechanisms\n- Establish a 72‑hour breach‑response plan\n\n⛔ *Avoid:* Don’t assume existing policies meet DPDP without review\n\n📖 *Full breakdown & verified sources (BW Businessworld):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-singapore-hiv-treatment-provider-faces-ransom",
       "headline": "Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave",
@@ -240,6 +266,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-31-indias-dpdp-law-means-major-changes-for",
+      "headline": "India’s DPDP Law Means Major Changes for Companies",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T01:27:11+00:00",
+      "published_at_iso": "2026-12-31T03:37:49.633730+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "BW Businessworld",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-indias-dpdp-law-means-major-changes-for-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | India’s DPDP Law Means Major Changes for Companies*\n_🗓 Dec 31, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* BW Businessworld reports that the DPDP law will force Indian businesses to adjust data practices.\n\n👥 *Who should care:* All Indian companies that collect, store or process personal data of residents may be affected.\n\n🔎 *Why this matters:* This matters because many Indian firms currently operate with legacy data practices that lack documented consent, robust breach response or clear data‑localisation…\n\n🛡 *What to do now:*\n- Conduct a comprehensive data inventory\n- Update consent collection mechanisms\n- Establish a 72‑hour breach‑response plan\n\n⛔ *Avoid:* Don’t assume existing policies meet DPDP without review\n\n📖 *Full breakdown & verified sources (BW Businessworld):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-indias-dpdp-law-means-major-changes-for.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-singapore-hiv-treatment-provider-faces-ransom",
       "headline": "Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave",
@@ -995,31 +1047,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-analyzing-indias-data-empowerment-architecture-slide-6.png"
       ],
       "whatsapp_caption": "📜 *#PolicyUpdate | Analyzing India's Data Empowerment Architecture and DPDP Act for AI Training*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Legal experts published an examination of India's Data Empowerment and Protection Architecture (DEPA) and its compliance implications under the Digital Personal Data Protection (DPDP) Act when applied to artificial intelligence training.\n\n👥 *Who should care:* Organizations and developers training AI models using Indian consumer data must navigate compliance with DPDP provisions.\n\n🔎 *Why this matters:* Navigating AI training datasets requires more than just technical collection capabilities; it demands strict adherence to lawful consent and purpose limitation. As…\n\n⚡ *What this actually means:* This is a legal and regulatory analysis focusing on compliance frameworks, not a technical security incident or data leak.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume that publicly accessible data is automatically legal for AI training without checking consent scopes.\n\n📖 *Full breakdown & verified sources (Legal 500):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-analyzing-indias-data-empowerment-architecture.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-cert-in-issues-high-severity-security-warning",
-      "headline": "CERT-In issues high-severity security warning for Apple devices",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T10:19:14+00:00",
-      "published_at_iso": "2026-12-29T18:55:19.562015+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T18:56:43.337243+00:00",
-      "source_name": "DNA India",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-cert-in-issues-high-severity-security-warning.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning.png",
-      "slide_count": 5,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-5.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | CERT-In issues high-severity security warning for Apple devices*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* CERT-In issued a high-severity alert warning Apple device users about critical security flaws that could allow hackers to gain control.\n\n👥 *Who should care:* Users of iPhones, iPads, and Apple Watches in India could be affected by these vulnerabilities.\n\n🛡 *What to do now:*\n- Update your iPhone, iPad, and Apple Watch to the latest software version\n- Enable automatic software updates in your Apple device settings\n- Report any suspicious device behavior to cybercrime.gov.in\n\n📖 *Full breakdown & verified sources (DNA India):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-cert-in-issues-high-severity-security-warning.html\n_— Tanay Shandilya_"
     }
   ]
 }

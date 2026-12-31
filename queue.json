@@ -1,37 +1,10 @@
 {
-  "generated_at": "2026-12-31T03:53:25.620339+00:00",
+  "generated_at": "2026-12-31T03:54:00.871812+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2026-12-30-rbi-survey-reveals-70-percent-of-financial",
-      "headline": "RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks",
-      "category": "ai_risk",
-      "hashtag": "#AIRisk",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T18:28:13+00:00",
-      "published_at_iso": "2026-12-31T03:31:33.564938+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "theopenpress.in",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-6.png"
-      ],
-      "whatsapp_caption": "🤖 *#AIRisk | RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported.\n\n👥 *Who should care:* Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.\n\n🔎 *Why this matters:* This development marks a critical shift from theoretical AI risks to tangible financial harm within regulated industries. The fact that 70 percent of surveyed…\n\n⚡ *What this actually means:* The findings point to AI-driven social engineering and deepfake impersonation targeting human decision-makers, not a technical compromise of banking software.\n\n🛡 *What to do now:*\n- Implement mandatory out-of-band verification for fund transfers\n- Establish strict multi-person sign-off rules for large payouts\n- Train staff to recognize signs of real-time deepfake impersonation\n\n⛔ *Avoid:* Do not rely solely on video or audio calls to verify high-stakes financial requests.\n\n📖 *Full breakdown & verified sources (theopenpress.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-31-indias-dpdp-law-means-major-changes-for",
@@ -252,8 +225,8 @@
       "reported_date": "Dec 30, 2026",
       "published_iso": "2026-12-30T18:28:13+00:00",
       "published_at_iso": "2026-12-31T03:31:33.564938+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2026-12-31T03:53:51.978696+00:00",
       "source_name": "theopenpress.in",
       "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html",
       "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial.png",

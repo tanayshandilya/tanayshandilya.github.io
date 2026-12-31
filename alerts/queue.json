@@ -1,10 +1,36 @@
 {
-  "generated_at": "2026-12-31T18:24:14.885443+00:00",
+  "generated_at": "2026-12-31T18:24:53.497068+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 7,
+  "unposted_count": 8,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-india-releases-new-cybersecurity-guidelines-for",
+      "headline": "India Releases New Cybersecurity Guidelines for the Space Sector",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T18:22:04+00:00",
+      "published_at_iso": "2026-12-31T18:24:24.450271+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "DD News",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-india-releases-new-cybersecurity-guidelines-for.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | India Releases New Cybersecurity Guidelines for the Space Sector*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* CERT-In and SIA-India have released joint cybersecurity guidelines aimed at strengthening the defense mechanisms of India's growing space sector.\n\n👥 *Who should care:* Space agencies, private aerospace contractors, and satellite operators in India will need to adopt these security standards.\n\n🔎 *Why this matters:* Protecting space assets goes beyond traditional corporate IT security. Because satellite communication and aerospace supply chains involve complex third-party vendor…\n\n⚡ *What this actually means:* This policy update is an institutional framework for aerospace organizations and does not indicate any active threat to consumer devices.\n\n🛡 *What to do now:*\n- Review the joint CERT-In and SIA-India guidelines\n- Assess internal aerospace security controls against the framework\n\n⛔ *Avoid:* Do not panic or assume consumer satellite services are currently compromised\n\n📖 *Full breakdown & verified sources (DD News):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-india-releases-new-cybersecurity-guidelines-for.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-how-a-59-crore-digital-arrest-scam-exposed-a",
       "headline": "How a 5.9-crore digital arrest scam exposed a Chinese cyber gang",
@@ -189,6 +215,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-india-releases-new-cybersecurity-guidelines-for",
+      "headline": "India Releases New Cybersecurity Guidelines for the Space Sector",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T18:22:04+00:00",
+      "published_at_iso": "2026-12-31T18:24:24.450271+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "DD News",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-india-releases-new-cybersecurity-guidelines-for.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-india-releases-new-cybersecurity-guidelines-for-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | India Releases New Cybersecurity Guidelines for the Space Sector*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* CERT-In and SIA-India have released joint cybersecurity guidelines aimed at strengthening the defense mechanisms of India's growing space sector.\n\n👥 *Who should care:* Space agencies, private aerospace contractors, and satellite operators in India will need to adopt these security standards.\n\n🔎 *Why this matters:* Protecting space assets goes beyond traditional corporate IT security. Because satellite communication and aerospace supply chains involve complex third-party vendor…\n\n⚡ *What this actually means:* This policy update is an institutional framework for aerospace organizations and does not indicate any active threat to consumer devices.\n\n🛡 *What to do now:*\n- Review the joint CERT-In and SIA-India guidelines\n- Assess internal aerospace security controls against the framework\n\n⛔ *Avoid:* Do not panic or assume consumer satellite services are currently compromised\n\n📖 *Full breakdown & verified sources (DD News):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-india-releases-new-cybersecurity-guidelines-for.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-how-a-59-crore-digital-arrest-scam-exposed-a",
       "headline": "How a 5.9-crore digital arrest scam exposed a Chinese cyber gang",
@@ -943,32 +995,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-thousands-of-iphones-infected-with-malware-that-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones.\n\n👥 *Who should care:* Organizations and users directly relying on the affected service.\n\n🔎 *Why this matters:* Defense-in-depth limits blast radius: isolating affected systems quickly and separating confirmed facts from unverified claims keeps customer response proportional.\n\n🛡 *What to do now:*\n- Check official organization advisories for affected services\n- Stay alert for follow-up phishing using incident headlines\n- Ensure critical systems and backups stay isolated and updated\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-thousands-of-iphones-infected-with-malware-that.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-30-hyderabad-police-bust-131-crore-digital-arrest",
-      "headline": "Hyderabad Police Bust ₹1.31 Crore Digital Arrest Scam",
-      "category": "scam_alert",
-      "hashtag": "#ScamAlert",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T07:01:49+00:00",
-      "published_at_iso": "2026-12-30T10:51:23.453102+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T10:56:25.371786+00:00",
-      "source_name": "The 420.in",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest-slide-6.png"
-      ],
-      "whatsapp_caption": "🚨 *#ScamAlert | Hyderabad Police Bust ₹1.31 Crore Digital Arrest Scam*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Hyderabad police arrested three individuals accused of running a digital arrest scam that extorted ₹1.31 crore by threatening victims with false arrest claims.\n\n👥 *Who should care:* Anyone in India receiving unsolicited calls or messages claiming police will arrest them unless a payment is made.\n\n🔎 *Why this matters:* This matter matters because the fraud leverages authority cues to bypass normal skepticism, leading ordinary people to hand over large sums. The lack of verification…\n\n⚡ *What this actually means:* It is a fraud; real police never ask for money to avoid arrest. Verify through official channels.\n\n🛡 *What to do now:*\n- Verify any police request on the official station number.\n- Report the incident to `1930` (cybercrime helpline).\n- Delete the fraudulent message and do not share personal data.\n\n⛔ *Avoid:* Do not send money to unknown callers claiming to be police.\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest.html\n_— Tanay Shandilya_"
     }
   ]
 }

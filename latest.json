@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-30-hackers-shift-focus-from-user-otps-to-bank",
-  "headline": "Hackers shift focus from user OTPs to bank infrastructure targets",
+  "slug": "2026-12-30-singapore-hiv-treatment-provider-faces-ransom",
+  "headline": "Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave",
   "category": "cyber_attack",
   "hashtag": "#CyberAttack",
-  "severity": "medium",
-  "india_relevant": true,
+  "severity": "high",
+  "india_relevant": false,
   "reported_date": "Dec 30, 2026",
-  "published_iso": "2026-12-30T12:08:00+00:00",
-  "published_at_iso": "2026-12-31T03:33:16.948586+00:00",
+  "published_iso": "2026-12-30T18:30:00+00:00",
+  "published_at_iso": "2026-12-31T03:34:28.580959+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The Times of India",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.png",
+  "source_name": "The Record",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-hackers-shift-focus-from-user-otps-to-bank-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-6.png"
   ],
-  "whatsapp_caption": "⚠️ *#CyberAttack | Hackers shift focus from user OTPs to bank infrastructure targets*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security observations indicate that attackers are increasingly looking past user-level OTP interception to target institutional banking infrastructure directly.\n\n👥 *Who should care:* Digital banking users across India could face broader institutional security challenges as threat actor tactics evolve.\n\n🔎 *Why this matters:* This shift underscores a vital reality in digital security: attackers always seek the path of least resistance. When endpoint protections and user awareness improve,…\n\n⚡ *What this actually means:* This report highlights a strategic trend in attacker focus toward institutional systems, not a confirmed breach of any specific bank or user account.\n\n🛡 *What to do now:*\n- Enable real-time transaction alerts for all accounts\n- Review monthly bank statements for unknown activity\n\n⛔ *Avoid:* Do not panic or close accounts based solely on broad threat trends\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-31T03:33:50.666519+00:00",
+  "whatsapp_caption": "⚠️ *#CyberAttack | Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* A Singapore nonprofit offering HIV prevention and treatment received a ransom demand from hackers claiming access to its testing registration system.\n\n👥 *Who should care:* Clients and registered users of the Singapore HIV testing registration system could face sensitive data exposure.\n\n🔎 *Why this matters:* Medical nonprofits often operate with fewer dedicated cybersecurity resources compared to large commercial hospitals, making them attractive stepping stones or…\n\n⚡ *What this actually means:* A ransom demand indicates an extortion attempt, but the actual extent of data theft often requires formal forensic confirmation.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume personal data is compromised without official notification.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html\n_— Tanay Shandilya_",
+  "generated_at": "2026-12-31T03:35:34.319743+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 7,
+  "unposted_count": 8,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-singapore-hiv-treatment-provider-faces-ransom",
+      "headline": "Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T18:30:00+00:00",
+      "published_at_iso": "2026-12-31T03:34:28.580959+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Record",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* A Singapore nonprofit offering HIV prevention and treatment received a ransom demand from hackers claiming access to its testing registration system.\n\n👥 *Who should care:* Clients and registered users of the Singapore HIV testing registration system could face sensitive data exposure.\n\n🔎 *Why this matters:* Medical nonprofits often operate with fewer dedicated cybersecurity resources compared to large commercial hospitals, making them attractive stepping stones or…\n\n⚡ *What this actually means:* A ransom demand indicates an extortion attempt, but the actual extent of data theft often requires formal forensic confirmation.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume personal data is compromised without official notification.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-hackers-shift-focus-from-user-otps-to-bank",
       "headline": "Hackers shift focus from user OTPs to bank infrastructure targets",
@@ -214,6 +240,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-singapore-hiv-treatment-provider-faces-ransom",
+      "headline": "Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T18:30:00+00:00",
+      "published_at_iso": "2026-12-31T03:34:28.580959+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Record",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-singapore-hiv-treatment-provider-faces-ransom-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Singapore HIV Treatment Provider Faces Ransom Demand Amid Cyber Wave*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* A Singapore nonprofit offering HIV prevention and treatment received a ransom demand from hackers claiming access to its testing registration system.\n\n👥 *Who should care:* Clients and registered users of the Singapore HIV testing registration system could face sensitive data exposure.\n\n🔎 *Why this matters:* Medical nonprofits often operate with fewer dedicated cybersecurity resources compared to large commercial hospitals, making them attractive stepping stones or…\n\n⚡ *What this actually means:* A ransom demand indicates an extortion attempt, but the actual extent of data theft often requires formal forensic confirmation.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume personal data is compromised without official notification.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-singapore-hiv-treatment-provider-faces-ransom.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-hackers-shift-focus-from-user-otps-to-bank",
       "headline": "Hackers shift focus from user OTPs to bank infrastructure targets",
@@ -968,32 +1020,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-cert-in-issues-high-severity-security-warning-slide-5.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | CERT-In issues high-severity security warning for Apple devices*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* CERT-In issued a high-severity alert warning Apple device users about critical security flaws that could allow hackers to gain control.\n\n👥 *Who should care:* Users of iPhones, iPads, and Apple Watches in India could be affected by these vulnerabilities.\n\n🛡 *What to do now:*\n- Update your iPhone, iPad, and Apple Watch to the latest software version\n- Enable automatic software updates in your Apple device settings\n- Report any suspicious device behavior to cybercrime.gov.in\n\n📖 *Full breakdown & verified sources (DNA India):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-cert-in-issues-high-severity-security-warning.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach",
-      "headline": "Hackers Steal Google Gemini 4 AI Code in Breach",
-      "category": "ai_risk",
-      "hashtag": "#AIRisk",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T16:11:48+00:00",
-      "published_at_iso": "2026-12-29T18:54:39.555782+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-29T18:59:01.347855+00:00",
-      "source_name": "The Hacker News",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach-slide-6.png"
-      ],
-      "whatsapp_caption": "🤖 *#AIRisk | Hackers Steal Google Gemini 4 AI Code in Breach*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Hackers breached Google's cloud testing environment on Christmas and stole source code for the Gemini 4 Hydrogen and Carbon AI models using an employee credential flaw.\n\n👥 *Who should care:* Global users and developers relying on Google AI tools could face security risks from exposed AI model code.\n\n🛡 *What to do now:*\n- Keep personal accounts secure with strong passwords\n- Enable multi-factor authentication everywhere\n- Monitor official updates from Google regarding AI safety\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-hackers-steal-google-gemini-4-ai-code-in-breach.html\n_— Tanay Shandilya_"
     }
   ]
 }

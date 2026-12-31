@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:52 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>A massive cyber fraud resulted in Rs 5.22 crore being siphoned off from 67 bank accounts. Impact: Bank customers and account holders in India face potential risks from unauthorized financial transactions.</description>
+    </item>
+    <item>
       <title>#AIRisk | RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Mon, 28 Dec 2026 16:04:50 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). Impact: Organizations and users directly relying on the affected service.</description>
-    </item>
-    <item>
-      <title>#AIRisk | CERT-In Issues Warning Over AI-Powered Phishing Threats in India</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-28-cert-in-issues-warning-over-ai-powered-phishing.html</guid>
-      <pubDate>Mon, 28 Dec 2026 14:38:26 +0000</pubDate>
-      <category>#AIRisk</category>
-      <description>CERT-In issued an advisory warning Indian users about rising AI-powered phishing campaigns utilizing generative tools to create convincing scams. Impact: Internet users across India could face highly personalized phishing messages that mimic trusted organizations.</description>
     </item>
   </channel>
 </rss>

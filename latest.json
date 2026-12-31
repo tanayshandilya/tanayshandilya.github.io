@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-31-major-indian-banks-face-disruptions-in-digital",
-  "headline": "Major Indian Banks Face Disruptions in Digital Banking Services",
-  "category": "tech_advisory",
-  "hashtag": "#TechAdvisory",
+  "slug": "2026-12-31-rbi-flags-emerging-cyberattack-risks-facing",
+  "headline": "RBI Flags Emerging Cyberattack Risks Facing India's Banking System",
+  "category": "cyber_attack",
+  "hashtag": "#CyberAttack",
   "severity": "medium",
   "india_relevant": true,
   "reported_date": "Dec 31, 2026",
-  "published_iso": "2026-12-31T11:19:07+00:00",
-  "published_at_iso": "2026-12-31T18:22:11.521281+00:00",
+  "published_iso": "2026-12-31T16:22:22+00:00",
+  "published_at_iso": "2026-12-31T18:23:40.626422+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "Rediff.com",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital.png",
+  "source_name": "The Indian Express",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-6.png"
   ],
-  "whatsapp_caption": "🛠️ *#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers.\n\n👥 *Who should care:* Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.\n\n🔎 *Why this matters:* Service outages highlight the operational dependency on digital-first banking systems and the friction consumers face when backup channels are unavailable. While…\n\n⚡ *What this actually means:* Outages are typically technical glitches or infrastructure failures rather than data breaches or unauthorized access to customer funds.\n\n🛡 *What to do now:*\n- Wait for service restoration before retrying failed payments.\n- Verify account statements before initiating duplicate transfers.\n- Monitor official bank channels for operational status updates.\n\n⛔ *Avoid:* Do not repeatedly click pay or retry failed transactions immediately.\n\n📖 *Full breakdown & verified sources (Rediff.com):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html\n_— Tanay Shandilya_",
-  "generated_at": "2026-12-31T18:22:56.243299+00:00",
+  "whatsapp_caption": "⚠️ *#CyberAttack | RBI Flags Emerging Cyberattack Risks Facing India's Banking System*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The Reserve Bank of India has flagged emerging cyberattack risks that are putting the nation's banking system on edge.\n\n👥 *Who should care:* Bank customers and financial institutions across India could face evolving digital security challenges.\n\n🔎 *Why this matters:* Regulatory warnings serve as vital bellwethers for the financial sector, shifting attention from isolated incidents to systemic resilience. They remind organizations…\n\n⚡ *What this actually means:* Regulatory alerts highlight potential and emerging risks to guide institutional defense, not an active breach of personal accounts.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or rush to withdraw all funds from your bank accounts based on regulatory warnings.\n\n📖 *Full breakdown & verified sources (The Indian Express):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html\n_— Tanay Shandilya_",
+  "generated_at": "2026-12-31T18:24:01.913471+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 5,
+  "unposted_count": 6,
   "unposted_items": [
+    {
+      "slug": "2026-12-31-rbi-flags-emerging-cyberattack-risks-facing",
+      "headline": "RBI Flags Emerging Cyberattack Risks Facing India's Banking System",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T16:22:22+00:00",
+      "published_at_iso": "2026-12-31T18:23:40.626422+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Indian Express",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | RBI Flags Emerging Cyberattack Risks Facing India's Banking System*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The Reserve Bank of India has flagged emerging cyberattack risks that are putting the nation's banking system on edge.\n\n👥 *Who should care:* Bank customers and financial institutions across India could face evolving digital security challenges.\n\n🔎 *Why this matters:* Regulatory warnings serve as vital bellwethers for the financial sector, shifting attention from isolated incidents to systemic resilience. They remind organizations…\n\n⚡ *What this actually means:* Regulatory alerts highlight potential and emerging risks to guide institutional defense, not an active breach of personal accounts.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or rush to withdraw all funds from your bank accounts based on regulatory warnings.\n\n📖 *Full breakdown & verified sources (The Indian Express):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-major-indian-banks-face-disruptions-in-digital",
       "headline": "Major Indian Banks Face Disruptions in Digital Banking Services",
@@ -161,6 +187,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-31-rbi-flags-emerging-cyberattack-risks-facing",
+      "headline": "RBI Flags Emerging Cyberattack Risks Facing India's Banking System",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T16:22:22+00:00",
+      "published_at_iso": "2026-12-31T18:23:40.626422+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Indian Express",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | RBI Flags Emerging Cyberattack Risks Facing India's Banking System*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The Reserve Bank of India has flagged emerging cyberattack risks that are putting the nation's banking system on edge.\n\n👥 *Who should care:* Bank customers and financial institutions across India could face evolving digital security challenges.\n\n🔎 *Why this matters:* Regulatory warnings serve as vital bellwethers for the financial sector, shifting attention from isolated incidents to systemic resilience. They remind organizations…\n\n⚡ *What this actually means:* Regulatory alerts highlight potential and emerging risks to guide institutional defense, not an active breach of personal accounts.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or rush to withdraw all funds from your bank accounts based on regulatory warnings.\n\n📖 *Full breakdown & verified sources (The Indian Express):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-major-indian-banks-face-disruptions-in-digital",
       "headline": "Major Indian Banks Face Disruptions in Digital Banking Services",
@@ -915,33 +967,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-music-marketplace-leakedcx-shuts-down-slide-6.png"
       ],
       "whatsapp_caption": "🔓 *#DataBreach | Music marketplace Leaked.cx shuts down permanently following massive data breach*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Leaked.cx forum and marketplace permanently shut down after hackers stole its entire database, exposing 325,000 user accounts.\n\n👥 *Who should care:* Users who registered on the Leaked.cx platform may have had their account credentials, messages, and crypto payments exposed.\n\n🔎 *Why this matters:* This incident highlights the inherent vulnerabilities of niche file-sharing and community platforms that store sensitive user interactions and payment histories. Even…\n\n⚡ *What this actually means:* The breach is strictly limited to the niche Leaked.cx community platform and its 325,000 registered accounts.\n\n🛡 *What to do now:*\n- Change reused passwords immediately if you had a Leaked.cx account\n- Monitor personal email and financial accounts for suspicious activity\n\n⛔ *Avoid:* Do not panic or reset passwords on unrelated, secure services where you did not reuse credentials\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-vim-text-editor-flaw-allows-arbitrary-command",
-      "headline": "Vim Text Editor Flaw Allows Arbitrary Command Execution",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T09:54:14+00:00",
-      "published_at_iso": "2026-12-30T09:35:33.962769+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T09:39:41.544882+00:00",
-      "source_name": "Security Affairs",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.png",
-      "slide_count": 7,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-6.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command-slide-7.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Vim Text Editor Flaw Allows Arbitrary Command Execution*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* A flaw in Vim prior to version 9.2.1608 allows a crafted file to turn terminal responses into key presses and execute commands when opened.\n\n👥 *Who should care:* Developers and system administrators using vulnerable Vim installations across Linux, Unix, macOS, and Windows.\n\n🔎 *Why this matters:* Text editors are often implicitly trusted when viewing logs, configuration files, or source code. When parsing untrusted files breaks the boundary between reading…\n\n⚡ *What this actually means:* The flaw requires opening a specially crafted file in an unpatched version of Vim where specific terminal interaction occurs.\n\n🛡 *What to do now:*\n- Check your installed Vim version using your package manager.\n- Update Vim to version 9.2.1608 or later immediately.\n- Avoid opening untrusted text files on unpatched systems.\n\n⛔ *Avoid:* Do not open untrusted text files with outdated editor versions.\n\n🧑‍💻 *Technical note:* `CVE-2026-160591`\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-vim-text-editor-flaw-allows-arbitrary-command.html\n_— Tanay Shandilya_"
     }
   ]
 }

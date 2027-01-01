@@ -1,37 +1,10 @@
 {
-  "generated_at": "2027-01-01T11:28:26.855894+00:00",
+  "generated_at": "2027-01-01T11:29:03.188224+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2027-01-01-rbi-updates-fraud-protection-norms-with-zero",
-      "headline": "RBI Updates Fraud Protection Norms With Zero Liability Rules",
-      "category": "policy_update",
-      "hashtag": "#PolicyUpdate",
-      "severity": "info",
-      "india_relevant": true,
-      "reported_date": "Jan 1, 2027",
-      "published_iso": "2027-01-01T04:31:57+00:00",
-      "published_at_iso": "2027-01-01T11:23:14.111814+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "Kotak Neo",
-      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero-slide-6.png"
-      ],
-      "whatsapp_caption": "📜 *#PolicyUpdate | RBI Updates Fraud Protection Norms With Zero Liability Rules*\n_🗓 Jan 1, 2027 · Severity: INFO · Action: ROUTINE · Relevance: DIRECT · India_\n\n> *Quick summary:* The Reserve Bank of India updated its fraud protection norms, establishing zero liability policies and up to twenty-five thousand rupees in compensation.\n\n👥 *Who should care:* Bank customers and digital financial users in India gain clearer recourse and compensation structures for unauthorized transactions.\n\n🔎 *Why this matters:* Regulatory updates of this nature highlight the ongoing shift toward shared accountability in digital banking ecosystems. While zero liability provisions offer robust…\n\n⚡ *What this actually means:* Compensation and liability limits depend heavily on reporting unauthorized transactions within strict regulatory timeframes.\n\n🛡 *What to do now:*\n- Verify bank contact details for instant transaction alerts\n- Report unauthorized transactions immediately to your bank\n- File fraud complaints via cybercrime.gov.in or call `1930`\n\n⛔ *Avoid:* Do not delay reporting suspicious account activity\n\n📖 *Full breakdown & verified sources (Kotak Neo):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-29-papercut-patches-seven-zero-day-vulnerabilities",
@@ -96,8 +69,8 @@
       "reported_date": "Jan 1, 2027",
       "published_iso": "2027-01-01T04:31:57+00:00",
       "published_at_iso": "2027-01-01T11:23:14.111814+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2027-01-01T11:28:56.573350+00:00",
       "source_name": "Kotak Neo",
       "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html",
       "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.png",

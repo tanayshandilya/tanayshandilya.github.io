@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#DataBreach | Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html</guid>
+      <pubDate>Fri, 01 Jan 2027 13:31:05 +0000</pubDate>
+      <category>#DataBreach</category>
+      <description>Maharashtra Cyber officials arrested a Madhya Pradesh student in connection with an alleged State Bank of India data breach. Impact: Bank customers in India could be affected if compromised financial data leads to unauthorized account access.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 11:42:48 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. Impact: Organizations and users directly relying on the affected service.</description>
-    </item>
-    <item>
-      <title>#PolicyUpdate | Navigating FAST-DS 2026 for Foreign Asset Reporting in India</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-navigating-fast-ds-2026-for-foreign-asset.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-navigating-fast-ds-2026-for-foreign-asset.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:04:27 +0000</pubDate>
-      <category>#PolicyUpdate</category>
-      <description>India Briefing published guidelines regarding FAST-DS 2026, detailing rules for disclosing foreign assets to Indian tax authorities. Impact: Taxpayers in India holding foreign financial interests, accounts, or assets must adhere to these reporting standards.</description>
     </item>
   </channel>
 </rss>

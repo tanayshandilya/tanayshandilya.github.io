@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#PolicyUpdate | RBI Updates Fraud Protection Norms With Zero Liability Rules</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html</guid>
+      <pubDate>Fri, 01 Jan 2027 04:31:57 +0000</pubDate>
+      <category>#PolicyUpdate</category>
+      <description>The Reserve Bank of India updated its fraud protection norms, establishing zero liability policies and up to twenty-five thousand rupees in compensation. Impact: Bank customers and digital financial users in India gain clearer recourse and compensation structures for unauthorized transactions.</description>
+    </item>
+    <item>
       <title>#CyberAttack | FBI Data Breach, OpenSSH Fixes, and AI Ransomware Lead Week's Threats</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-fbi-data-breach-openssh-fixes-and-ai-ransomware.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-fbi-data-breach-openssh-fixes-and-ai-ransomware.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 10:31:30 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>The government has released a list of Indian AI models that departments are permitted to host for official document processing and related workloads. Impact: Government departments and administrative personnel in India are affected by these new hosting standards.</description>
-    </item>
-    <item>
-      <title>#DataBreach | Music marketplace Leaked.cx shuts down permanently following massive data breach</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-music-marketplace-leakedcx-shuts-down.html</guid>
-      <pubDate>Wed, 30 Dec 2026 08:36:09 +0000</pubDate>
-      <category>#DataBreach</category>
-      <description>The Leaked.cx forum and marketplace permanently shut down after hackers stole its entire database, exposing 325,000 user accounts. Impact: Users who registered on the Leaked.cx platform may have had their account credentials, messages, and crypto payments exposed.</description>
     </item>
   </channel>
 </rss>

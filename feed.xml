@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#PolicyUpdate | India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:18:58 +0000</pubDate>
+      <category>#PolicyUpdate</category>
+      <description>Union Minister Ashwini Vaishnaw announced that a new IT law will soon be introduced in India to mandate rapid platform action against deepfakes and digital arrest scams. Impact: Digital platforms, intermediaries, and internet users across India will soon see stricter compliance timelines for handling cyber fraud content.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | RBI Updates Fraud Protection Norms With Zero Liability Rules</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-rbi-updates-fraud-protection-norms-with-zero.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 11:04:27 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>India Briefing published guidelines regarding FAST-DS 2026, detailing rules for disclosing foreign assets to Indian tax authorities. Impact: Taxpayers in India holding foreign financial interests, accounts, or assets must adhere to these reporting standards.</description>
-    </item>
-    <item>
-      <title>#PolicyUpdate | Government Outlines Approved Indian AI Models for Official Document Work</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html</guid>
-      <pubDate>Wed, 30 Dec 2026 10:31:30 +0000</pubDate>
-      <category>#PolicyUpdate</category>
-      <description>The government has released a list of Indian AI models that departments are permitted to host for official document processing and related workloads. Impact: Government departments and administrative personnel in India are affected by these new hosting standards.</description>
     </item>
   </channel>
 </rss>

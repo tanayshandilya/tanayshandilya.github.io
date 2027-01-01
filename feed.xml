@@ -230,20 +230,20 @@
       <description>Authorities say a coordinated cyber attack stole about Rs 92.5 crore from Bank of Maharashtra, leading to ten arrests. Impact: Bank of Maharashtra account holders across India may be exposed to unauthorized transactions.</description>
     </item>
     <item>
+      <title>#DataBreach | SBI Data Leak Exposes Details of 4,280 Customers</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-29-sbi-data-leak-exposes-details-of-4280-customers.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-sbi-data-leak-exposes-details-of-4280-customers.html</guid>
+      <pubDate>Tue, 29 Dec 2026 22:02:38 +0000</pubDate>
+      <category>#DataBreach</category>
+      <description>A reported data leak at State Bank of India has impacted 4,280 customers, exposing their information. Impact: SBI customers in India whose records were part of the leak could face targeted fraud or unauthorized account access.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Cyber incidents at RBI-regulated entities double with losses rising sharply</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html</guid>
       <pubDate>Tue, 29 Dec 2026 21:32:45 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Cyber incidents affecting RBI-regulated entities doubled to 384, resulting in financial losses jumping to Rs 419 crore. Impact: Customers and institutions utilizing Indian banking and financial services face increased exposure to digital fraud.</description>
-    </item>
-    <item>
-      <title>#AIRisk | How India's service workers are quietly training the next wave of AI</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:10:57 +0000</pubDate>
-      <category>#AIRisk</category>
-      <description>Reports indicate that Indian service workers are entering the data annotation industry to train AI robots and models. Impact: This trend highlights the expanding role of human labor in India's digital economy, affecting local workers involved in AI training.</description>
     </item>
   </channel>
 </rss>

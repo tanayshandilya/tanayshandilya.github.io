@@ -1,10 +1,36 @@
 {
-  "generated_at": "2027-01-01T06:41:27.269548+00:00",
+  "generated_at": "2027-01-01T06:42:09.994885+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 20,
+  "unposted_count": 21,
   "unposted_items": [
+    {
+      "slug": "2026-12-29-google-confirms-theft-of-gemini-4-ai-model",
+      "headline": "Google Confirms Theft of Gemini 4 AI Model Source Code",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 29, 2026",
+      "published_iso": "2026-12-29T15:00:16+00:00",
+      "published_at_iso": "2027-01-01T06:41:38.330175+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "BleepingComputer",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-google-confirms-theft-of-gemini-4-ai-model.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-6.png"
+      ],
+      "whatsapp_caption": "🔄 *UPDATE* · 🔓 *#DataBreach | Google Confirms Theft of Gemini 4 AI Model Source Code*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* Google has officially confirmed the breach and the theft of Gemini 4 AI model source code.\n\n👥 *Who should care:* Technology professionals, developers, and industry stakeholders tracking AI supply chain security face broader awareness needs.\n\n🔎 *Why this matters:* Official confirmation underscores the persistent challenge organizations face in securing high-value intellectual property within cloud testing infrastructures. While…\n\n⚡ *What this actually means:* The breach is strictly limited to corporate AI model source code within a testing environment and does not involve consumer account data.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or attempt to reset personal Google account passwords unless specifically prompted by official security alerts.\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-google-confirms-theft-of-gemini-4-ai-model.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-microsoft-details-new-defense-tools-against",
       "headline": "Microsoft details new defense tools against emerging AI-powered cyber attacks",
@@ -530,6 +556,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-29-google-confirms-theft-of-gemini-4-ai-model",
+      "headline": "Google Confirms Theft of Gemini 4 AI Model Source Code",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "high",
+      "india_relevant": false,
+      "reported_date": "Dec 29, 2026",
+      "published_iso": "2026-12-29T15:00:16+00:00",
+      "published_at_iso": "2027-01-01T06:41:38.330175+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "BleepingComputer",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-google-confirms-theft-of-gemini-4-ai-model.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-29-google-confirms-theft-of-gemini-4-ai-model-slide-6.png"
+      ],
+      "whatsapp_caption": "🔄 *UPDATE* · 🔓 *#DataBreach | Google Confirms Theft of Gemini 4 AI Model Source Code*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* Google has officially confirmed the breach and the theft of Gemini 4 AI model source code.\n\n👥 *Who should care:* Technology professionals, developers, and industry stakeholders tracking AI supply chain security face broader awareness needs.\n\n🔎 *Why this matters:* Official confirmation underscores the persistent challenge organizations face in securing high-value intellectual property within cloud testing infrastructures. While…\n\n⚡ *What this actually means:* The breach is strictly limited to corporate AI model source code within a testing environment and does not involve consumer account data.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or attempt to reset personal Google account passwords unless specifically prompted by official security alerts.\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-google-confirms-theft-of-gemini-4-ai-model.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-microsoft-details-new-defense-tools-against",
       "headline": "Microsoft details new defense tools against emerging AI-powered cyber attacks",
@@ -1286,32 +1338,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A massive cyber fraud resulted in Rs 5.22 crore being siphoned off from 67 bank accounts.\n\n👥 *Who should care:* Bank customers and account holders in India face potential risks from unauthorized financial transactions.\n\n🔎 *Why this matters:* Incidents of this scale highlight the ongoing challenge financial institutions face in balancing seamless digital banking access with robust fraud detection. When…\n\n⚡ *What this actually means:* This incident affected specific accounts tied to a particular fraud event; general accounts remain secure if strong credentials and two-factor authentication are maintained.\n\n🛡 *What to do now:*\n- Review your bank statements for unfamiliar transactions.\n- Enable SMS and email alerts for all account activities.\n- Report suspicious transactions to cybercrime.gov.in or call `1930`.\n\n⛔ *Avoid:* Do not share your banking credentials or OTPs with anyone.\n\n📖 *Full breakdown & verified sources (The Hans India):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-28-government-issues-six-safety-rules-to-guard",
-      "headline": "Government Issues Six Safety Rules to Guard Bank Accounts Against AI Scams",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "info",
-      "india_relevant": true,
-      "reported_date": "Dec 28, 2026",
-      "published_iso": "2026-12-28T13:31:46+00:00",
-      "published_at_iso": "2026-12-31T03:32:45.513032+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-31T03:51:54.005584+00:00",
-      "source_name": "Wocult",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-government-issues-six-safety-rules-to-guard.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-government-issues-six-safety-rules-to-guard-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Government Issues Six Safety Rules to Guard Bank Accounts Against AI Scams*\n_🗓 Dec 28, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released six preventive guidelines instructing citizens on dos and don'ts to safeguard bank accounts from AI-driven scams.\n\n👥 *Who should care:* Bank customers and digital payment users across India should review their digital habits to avoid falling prey to advanced fraud.\n\n🔎 *Why this matters:* Public advisories highlighting dos and don'ts underscore the shifting landscape of cyber fraud, where human psychology is exploited using accessible generative…\n\n⚡ *What this actually means:* The advisory addresses social engineering and fraud techniques using AI, not a breach of underlying banking infrastructure.\n\n🛡 *What to do now:*\n- Verify unexpected financial requests via independent channels\n- Never share banking credentials or OTPs with unknown callers\n- Report financial fraud via cybercrime.gov.in or call `1930`\n\n⛔ *Avoid:* Do not panic or rush into money transfers based on urgent calls\n\n📖 *Full breakdown & verified sources (Wocult):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-government-issues-six-safety-rules-to-guard.html\n_— Tanay Shandilya_"
     }
   ]
 }

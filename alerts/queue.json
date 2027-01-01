@@ -1,10 +1,36 @@
 {
-  "generated_at": "2027-01-01T15:34:26.306942+00:00",
+  "generated_at": "2027-01-01T15:34:41.904930+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
+  "unposted_count": 2,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-indian-banks-see-rising-wave-of-cyber-threats",
+      "headline": "Indian banks see rising wave of cyber threats",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T07:59:48+00:00",
+      "published_at_iso": "2027-01-01T15:34:19.137512+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The 420.in",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Indian banks see rising wave of cyber threats*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Recent reports say Indian banks are facing a surge in cyber threat activity, though no concrete breach has been confirmed.\n\n👥 *Who should care:* Bank customers and financial institutions across India could be indirectly affected.\n\n🔎 *Why this matters:* The reported surge matters because it signals that threat actors are actively probing banks and their customers, exploiting gaps in authentication and user vigilance.…\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all banking apps\n- Verify URLs before logging in\n- Report suspicious messages to your bank\n\n⛔ *Avoid:* Do not share OTPs or passwords with anyone\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-maharashtra-cyber-arrests-student-over-alleged",
       "headline": "Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach",
@@ -33,6 +59,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-indian-banks-see-rising-wave-of-cyber-threats",
+      "headline": "Indian banks see rising wave of cyber threats",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T07:59:48+00:00",
+      "published_at_iso": "2027-01-01T15:34:19.137512+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The 420.in",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Indian banks see rising wave of cyber threats*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Recent reports say Indian banks are facing a surge in cyber threat activity, though no concrete breach has been confirmed.\n\n👥 *Who should care:* Bank customers and financial institutions across India could be indirectly affected.\n\n🔎 *Why this matters:* The reported surge matters because it signals that threat actors are actively probing banks and their customers, exploiting gaps in authentication and user vigilance.…\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all banking apps\n- Verify URLs before logging in\n- Report suspicious messages to your bank\n\n⛔ *Avoid:* Do not share OTPs or passwords with anyone\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-maharashtra-cyber-arrests-student-over-alleged",
       "headline": "Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach",
@@ -790,32 +842,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-6.png"
       ],
       "whatsapp_caption": "🤖 *#AIRisk | How India's service workers are quietly training the next wave of AI*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Reports indicate that Indian service workers are entering the data annotation industry to train AI robots and models.\n\n👥 *Who should care:* This trend highlights the expanding role of human labor in India's digital economy, affecting local workers involved in AI training.\n\n🔎 *Why this matters:* The integration of everyday service workers into AI training pipelines underscores a broader economic shift in how technology companies source localized expertise.…\n\n⚡ *What this actually means:* Human workers remain vital for labeling, reviewing, and training AI models to ensure real-world accuracy.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume automated AI systems function entirely without human oversight or error.\n\n📖 *Full breakdown & verified sources (The Economic Times):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-28-blackboard-confirms-security-breach-behind",
-      "headline": "Blackboard confirms security breach behind global LMS outage",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 28, 2026",
-      "published_iso": "2026-12-28T21:37:41+00:00",
-      "published_at_iso": "2026-12-31T06:38:10.964634+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-31T06:45:26.904767+00:00",
-      "source_name": "BleepingComputer",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-28-blackboard-confirms-security-breach-behind.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-28-blackboard-confirms-security-breach-behind-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Blackboard confirms security breach behind global LMS outage*\n_🗓 Dec 28, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Blackboard confirmed that a security breach is the underlying cause of a widespread, global outage affecting its learning management systems.\n\n👥 *Who should care:* Students, teachers, and educational institutions worldwide relying on Blackboard for coursework are currently facing platform downtime.\n\n🔎 *Why this matters:* Global educational platforms represent high-value targets due to the sheer volume of personal and institutional data they handle. The reliance on centralized cloud…\n\n⚡ *What this actually means:* The disruption stems from a confirmed corporate security breach and server-side isolation, not local network or browser issues.\n\n🛡 *What to do now:*\n- Monitor official school announcements for status updates\n- Avoid unverified links claiming to restore LMS access\n\n⛔ *Avoid:* Do not enter credentials into unofficial portal login links\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-28-blackboard-confirms-security-breach-behind.html\n_— Tanay Shandilya_"
     }
   ]
 }

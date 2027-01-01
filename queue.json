@@ -1,37 +1,10 @@
 {
-  "generated_at": "2027-01-01T15:57:14.472870+00:00",
+  "generated_at": "2027-01-01T15:57:40.711714+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2027-01-01-maharashtra-cyber-arrests-student-over-alleged",
-      "headline": "Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach",
-      "category": "data_breach",
-      "hashtag": "#DataBreach",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Jan 1, 2027",
-      "published_iso": "2027-01-01T13:31:05+00:00",
-      "published_at_iso": "2027-01-01T15:34:01.421654+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "The New Indian Express",
-      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-6.png"
-      ],
-      "whatsapp_caption": "🔓 *#DataBreach | Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach*\n_🗓 Jan 1, 2027 · Severity: HIGH · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Maharashtra Cyber officials arrested a Madhya Pradesh student in connection with an alleged State Bank of India data breach.\n\n👥 *Who should care:* Bank customers in India could be affected if compromised financial data leads to unauthorized account access.\n\n🔎 *Why this matters:* The rapid apprehension of a suspect highlights the growing coordination and tracking capabilities of specialized state cyber units in India. However, an arrest does…\n\n⚡ *What this actually means:* Apprehending a suspect is a major enforcement step, but exposed data may already persist elsewhere, requiring ongoing personal vigilance.\n\n🛡 *What to do now:*\n- Review online banking statements for unauthorized transactions\n- Enable instant transaction alerts on all bank accounts\n- Report suspicious financial activity to cybercrime.gov.in\n\n⛔ *Avoid:* Do not click on unverified SMS links claiming to offer breach compensation\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2027-01-01-projectdiscovery-ai-agents-accidentally-push",
@@ -122,8 +95,8 @@
       "reported_date": "Jan 1, 2027",
       "published_iso": "2027-01-01T13:31:05+00:00",
       "published_at_iso": "2027-01-01T15:34:01.421654+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2027-01-01T15:57:34.002902+00:00",
       "source_name": "The New Indian Express",
       "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html",
       "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.png",

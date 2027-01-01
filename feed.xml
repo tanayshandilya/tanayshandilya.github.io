@@ -206,6 +206,14 @@
       <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. Impact: Organizations and users directly relying on the affected service.</description>
     </item>
     <item>
+      <title>#PolicyUpdate | Navigating FAST-DS 2026 for Foreign Asset Reporting in India</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-navigating-fast-ds-2026-for-foreign-asset.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-navigating-fast-ds-2026-for-foreign-asset.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:04:27 +0000</pubDate>
+      <category>#PolicyUpdate</category>
+      <description>India Briefing published guidelines regarding FAST-DS 2026, detailing rules for disclosing foreign assets to Indian tax authorities. Impact: Taxpayers in India holding foreign financial interests, accounts, or assets must adhere to these reporting standards.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | Government Outlines Approved Indian AI Models for Official Document Work</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 07:39:24 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>CERT‑In warned that iPhones running iOS 27.3.0 could be vulnerable to data exposure if not updated. Impact: Indian iPhone users on iOS 27.3.0 or earlier may face data leakage.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | Hyderabad Police Bust ₹1.31 Crore Digital Arrest Scam</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-hyderabad-police-bust-131-crore-digital-arrest.html</guid>
-      <pubDate>Wed, 30 Dec 2026 07:01:49 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>Hyderabad police arrested three individuals accused of running a digital arrest scam that extorted ₹1.31 crore by threatening victims with false arrest claims. Impact: Anyone in India receiving unsolicited calls or messages claiming police will arrest them unless a payment is made.</description>
     </item>
   </channel>
 </rss>

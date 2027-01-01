@@ -38,6 +38,14 @@
       <description>ZeroTier disclosed an unauthorized intrusion into its Legacy Central platform between December 18 and 22, 2026, leveraging a suspected zero-day flaw. Impact: Administrators and users managing virtual private networks through ZeroTier's Legacy Central platform could be affected.</description>
     </item>
     <item>
+      <title>#TechAdvisory | ICICI Bank Rules Out Cyber Breach After Sudden App Outage</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-rules-out-cyber-breach-after-sudden.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-rules-out-cyber-breach-after-sudden.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:47:54 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>Following widespread login issues, ICICI Bank confirmed that the disruption was caused by an internal technical glitch rather than a cyber attack. Impact: ICICI Bank mobile application users in India who faced sudden login disruptions are affected by this clarification.</description>
+    </item>
+    <item>
       <title>#ScamAlert | Court Confirms Life Sentence in Rs 1 Crore Digital Arrest Scam</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Tue, 29 Dec 2026 22:02:38 +0000</pubDate>
       <category>#DataBreach</category>
       <description>A reported data leak at State Bank of India has impacted 4,280 customers, exposing their information. Impact: SBI customers in India whose records were part of the leak could face targeted fraud or unauthorized account access.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Cyber incidents at RBI-regulated entities double with losses rising sharply</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html</guid>
-      <pubDate>Tue, 29 Dec 2026 21:32:45 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Cyber incidents affecting RBI-regulated entities doubled to 384, resulting in financial losses jumping to Rs 419 crore. Impact: Customers and institutions utilizing Indian banking and financial services face increased exposure to digital fraud.</description>
     </item>
   </channel>
 </rss>

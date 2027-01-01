@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-30-government-outlines-approved-indian-ai-models",
-  "headline": "Government Outlines Approved Indian AI Models for Official Document Work",
-  "category": "policy_update",
-  "hashtag": "#PolicyUpdate",
-  "severity": "info",
-  "india_relevant": true,
-  "reported_date": "Dec 30, 2026",
-  "published_iso": "2026-12-30T10:31:30+00:00",
-  "published_at_iso": "2027-01-01T06:38:45.875326+00:00",
+  "slug": "2026-12-31-italian-luxury-brand-brunello-cucinelli",
+  "headline": "Italian Luxury Brand Brunello Cucinelli Confirms Data Theft",
+  "category": "data_breach",
+  "hashtag": "#DataBreach",
+  "severity": "medium",
+  "india_relevant": false,
+  "reported_date": "Dec 31, 2026",
+  "published_iso": "2026-12-31T14:37:00+00:00",
+  "published_at_iso": "2027-01-01T06:39:12.690414+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The Policy Edge",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models.png",
+  "source_name": "The Record",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-6.png"
   ],
-  "whatsapp_caption": "📜 *#PolicyUpdate | Government Outlines Approved Indian AI Models for Official Document Work*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released a list of Indian AI models that departments are permitted to host for official document processing and related workloads.\n\n👥 *Who should care:* Government departments and administrative personnel in India are affected by these new hosting standards.\n\n🔎 *Why this matters:* Standardizing AI model selection across public sector departments addresses long-standing concerns regarding data sovereignty and vendor lock-in. Rather than allowing…\n\n⚡ *What this actually means:* This is an internal administrative policy directing government departments on AI infrastructure choices, not a citizen-facing mandate.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not assume citizen-facing government services require any user-side changes.\n\n📖 *Full breakdown & verified sources (The Policy Edge):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-01T06:39:16.088935+00:00",
+  "whatsapp_caption": "🔓 *#DataBreach | Italian Luxury Brand Brunello Cucinelli Confirms Data Theft*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* Luxury fashion house Brunello Cucinelli confirmed data theft and a ransom demand on December 30, following an earlier industry-wide claim.\n\n👥 *Who should care:* Global customers and retail partners of the luxury brand may be impacted if personal or business data was compromised.\n\n🔎 *Why this matters:* High-end retail brands hold significant volumes of valuable corporate, supplier, and sometimes high-net-worth client data, making them lucrative targets for…\n\n⚡ *What this actually means:* A ransom demand indicates corporate data theft, but specific impacts on consumer payment methods require formal investigation and verification.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or reset accounts prematurely without official guidance.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-01T06:39:35.334809+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 15,
+  "unposted_count": 16,
   "unposted_items": [
+    {
+      "slug": "2026-12-31-italian-luxury-brand-brunello-cucinelli",
+      "headline": "Italian Luxury Brand Brunello Cucinelli Confirms Data Theft",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "medium",
+      "india_relevant": false,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T14:37:00+00:00",
+      "published_at_iso": "2027-01-01T06:39:12.690414+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Record",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Italian Luxury Brand Brunello Cucinelli Confirms Data Theft*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* Luxury fashion house Brunello Cucinelli confirmed data theft and a ransom demand on December 30, following an earlier industry-wide claim.\n\n👥 *Who should care:* Global customers and retail partners of the luxury brand may be impacted if personal or business data was compromised.\n\n🔎 *Why this matters:* High-end retail brands hold significant volumes of valuable corporate, supplier, and sometimes high-net-worth client data, making them lucrative targets for…\n\n⚡ *What this actually means:* A ransom demand indicates corporate data theft, but specific impacts on consumer payment methods require formal investigation and verification.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or reset accounts prematurely without official guidance.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-government-outlines-approved-indian-ai-models",
       "headline": "Government Outlines Approved Indian AI Models for Official Document Work",
@@ -423,6 +449,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-31-italian-luxury-brand-brunello-cucinelli",
+      "headline": "Italian Luxury Brand Brunello Cucinelli Confirms Data Theft",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "medium",
+      "india_relevant": false,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T14:37:00+00:00",
+      "published_at_iso": "2027-01-01T06:39:12.690414+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Record",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-italian-luxury-brand-brunello-cucinelli-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Italian Luxury Brand Brunello Cucinelli Confirms Data Theft*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* Luxury fashion house Brunello Cucinelli confirmed data theft and a ransom demand on December 30, following an earlier industry-wide claim.\n\n👥 *Who should care:* Global customers and retail partners of the luxury brand may be impacted if personal or business data was compromised.\n\n🔎 *Why this matters:* High-end retail brands hold significant volumes of valuable corporate, supplier, and sometimes high-net-worth client data, making them lucrative targets for…\n\n⚡ *What this actually means:* A ransom demand indicates corporate data theft, but specific impacts on consumer payment methods require formal investigation and verification.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or reset accounts prematurely without official guidance.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-government-outlines-approved-indian-ai-models",
       "headline": "Government Outlines Approved Indian AI Models for Official Document Work",
@@ -1179,32 +1231,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-rbi-survey-reveals-70-percent-of-financial-slide-6.png"
       ],
       "whatsapp_caption": "🤖 *#AIRisk | RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported.\n\n👥 *Who should care:* Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.\n\n🔎 *Why this matters:* This development marks a critical shift from theoretical AI risks to tangible financial harm within regulated industries. The fact that 70 percent of surveyed…\n\n⚡ *What this actually means:* The findings point to AI-driven social engineering and deepfake impersonation targeting human decision-makers, not a technical compromise of banking software.\n\n🛡 *What to do now:*\n- Implement mandatory out-of-band verification for fund transfers\n- Establish strict multi-person sign-off rules for large payouts\n- Train staff to recognize signs of real-time deepfake impersonation\n\n⛔ *Avoid:* Do not rely solely on video or audio calls to verify high-stakes financial requests.\n\n📖 *Full breakdown & verified sources (theopenpress.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall",
-      "headline": "Linux Kernel Flaw Bypasses IPv6 Firewall, Exposes SSH",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "info",
-      "india_relevant": false,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T12:46:39+00:00",
-      "published_at_iso": "2026-12-30T15:11:05.109589+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T15:13:09.460092+00:00",
-      "source_name": "The Hacker News",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | Linux Kernel Flaw Bypasses IPv6 Firewall, Exposes SSH*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: SOON · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Researchers found a kernel bug that lets IPv6 traffic bypass firewall rules and reach an SSH service that should be blocked.\n\n👥 *Who should care:* Linux servers in India that rely on IPv6 firewall rules for SSH could be exposed.\n\n🔎 *Why this matters:* This matters because many administrators rely on netfilter (iptables/nftables) to enforce IPv6 firewall policies. The flaw undermines that trust, creating a blind…\n\n⚡ *What this actually means:* Only systems running the vulnerable kernel version with IPv6 enabled can be bypassed; patching restores proper firewall enforcement.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.html\n_— Tanay Shandilya_"
     }
   ]
 }

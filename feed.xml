@@ -38,6 +38,14 @@
       <description>ZeroTier disclosed an unauthorized intrusion into its Legacy Central platform between December 18 and 22, 2026, leveraging a suspected zero-day flaw. Impact: Administrators and users managing virtual private networks through ZeroTier's Legacy Central platform could be affected.</description>
     </item>
     <item>
+      <title>#DataBreach | Zoho Confirms Data Breach Following Employee Account Compromise</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:45:30 +0000</pubDate>
+      <category>#DataBreach</category>
+      <description>Zoho confirmed a data breach after attackers gained unauthorized access to internal employee accounts. Specific details regarding the scope of affected customer data remain under investigation. Impact: Global users and enterprise customers of Zoho services may face potential exposure depending on the extent of the internal compromise.</description>
+    </item>
+    <item>
       <title>#TechAdvisory | ICICI Bank Rules Out Cyber Breach After Sudden App Outage</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-rules-out-cyber-breach-after-sudden.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-rules-out-cyber-breach-after-sudden.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 05:59:49 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Authorities say a coordinated cyber attack stole about Rs 92.5 crore from Bank of Maharashtra, leading to ten arrests. Impact: Bank of Maharashtra account holders across India may be exposed to unauthorized transactions.</description>
-    </item>
-    <item>
-      <title>#DataBreach | SBI Data Leak Exposes Details of 4,280 Customers</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-29-sbi-data-leak-exposes-details-of-4280-customers.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-29-sbi-data-leak-exposes-details-of-4280-customers.html</guid>
-      <pubDate>Tue, 29 Dec 2026 22:02:38 +0000</pubDate>
-      <category>#DataBreach</category>
-      <description>A reported data leak at State Bank of India has impacted 4,280 customers, exposing their information. Impact: SBI customers in India whose records were part of the leak could face targeted fraud or unauthorized account access.</description>
     </item>
   </channel>
 </rss>

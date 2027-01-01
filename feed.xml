@@ -14,6 +14,14 @@
       <description>Maharashtra Cyber officials arrested a Madhya Pradesh student in connection with an alleged State Bank of India data breach. Impact: Bank customers in India could be affected if compromised financial data leads to unauthorized account access.</description>
     </item>
     <item>
+      <title>#DataBreach | Anthropic admits sharing Claude chat titles with a fraud vendor</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html</guid>
+      <pubDate>Fri, 01 Jan 2027 10:32:44 +0000</pubDate>
+      <category>#DataBreach</category>
+      <description>Anthropic confirmed that it unintentionally transmitted user chat, project, and artifact titles to third-party fraud platform Sift for over two years. Impact: Claude users worldwide who created chats, projects, or artifacts over a two-and-a-half-year period may have had their titles shared.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>CISA added eight vulnerabilities to its KEV catalog on Dec 30, confirming they are being actively exploited. Impact: Indian firms using Trellix HX Console, PaperCut NG/MF, or VMware vCenter may face remote compromise if unpatched.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:42:48 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. Impact: Organizations and users directly relying on the affected service.</description>
     </item>
   </channel>
 </rss>

@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-30-indian-banks-see-rising-wave-of-cyber-threats",
-  "headline": "Indian banks see rising wave of cyber threats",
-  "category": "tech_advisory",
-  "hashtag": "#TechAdvisory",
-  "severity": "info",
+  "slug": "2027-01-01-anthropic-admits-sharing-claude-chat-titles",
+  "headline": "Anthropic admits sharing Claude chat titles with a fraud vendor",
+  "category": "data_breach",
+  "hashtag": "#DataBreach",
+  "severity": "medium",
   "india_relevant": true,
-  "reported_date": "Dec 30, 2026",
-  "published_iso": "2026-12-30T07:59:48+00:00",
-  "published_at_iso": "2027-01-01T15:34:19.137512+00:00",
+  "reported_date": "Jan 1, 2027",
+  "published_iso": "2027-01-01T10:32:44+00:00",
+  "published_at_iso": "2027-01-01T15:35:47.348394+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The 420.in",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.png",
+  "source_name": "The Hacker News",
+  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-6.png"
   ],
-  "whatsapp_caption": "🛠️ *#TechAdvisory | Indian banks see rising wave of cyber threats*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Recent reports say Indian banks are facing a surge in cyber threat activity, though no concrete breach has been confirmed.\n\n👥 *Who should care:* Bank customers and financial institutions across India could be indirectly affected.\n\n🔎 *Why this matters:* The reported surge matters because it signals that threat actors are actively probing banks and their customers, exploiting gaps in authentication and user vigilance.…\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all banking apps\n- Verify URLs before logging in\n- Report suspicious messages to your bank\n\n⛔ *Avoid:* Do not share OTPs or passwords with anyone\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-01T15:34:41.904930+00:00",
+  "whatsapp_caption": "🔄 *UPDATE* · 🔓 *#DataBreach | Anthropic admits sharing Claude chat titles with a fraud vendor*\n_🗓 Jan 1, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Anthropic officially confirmed that chat, project, and artifact titles were unintentionally shared with fraud prevention firm Sift for over two years.\n\n👥 *Who should care:* Claude users worldwide who created chats, projects, or artifacts over a two-and-a-half-year period may have had their titles shared.\n\n🔎 *Why this matters:* This incident highlights how complex vendor supply chains and invisible background integrations often collect more metadata than intended. Even when core…\n\n⚡ *What this actually means:* Anthropic confirmed the unintended sharing was limited to chat, project, and artifact titles, not the full chat text.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume full conversation logs were exposed\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-01T15:36:10.041834+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 2,
+  "unposted_count": 3,
   "unposted_items": [
+    {
+      "slug": "2027-01-01-anthropic-admits-sharing-claude-chat-titles",
+      "headline": "Anthropic admits sharing Claude chat titles with a fraud vendor",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T10:32:44+00:00",
+      "published_at_iso": "2027-01-01T15:35:47.348394+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Hacker News",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-6.png"
+      ],
+      "whatsapp_caption": "🔄 *UPDATE* · 🔓 *#DataBreach | Anthropic admits sharing Claude chat titles with a fraud vendor*\n_🗓 Jan 1, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Anthropic officially confirmed that chat, project, and artifact titles were unintentionally shared with fraud prevention firm Sift for over two years.\n\n👥 *Who should care:* Claude users worldwide who created chats, projects, or artifacts over a two-and-a-half-year period may have had their titles shared.\n\n🔎 *Why this matters:* This incident highlights how complex vendor supply chains and invisible background integrations often collect more metadata than intended. Even when core…\n\n⚡ *What this actually means:* Anthropic confirmed the unintended sharing was limited to chat, project, and artifact titles, not the full chat text.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume full conversation logs were exposed\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-indian-banks-see-rising-wave-of-cyber-threats",
       "headline": "Indian banks see rising wave of cyber threats",
@@ -83,6 +109,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2027-01-01-anthropic-admits-sharing-claude-chat-titles",
+      "headline": "Anthropic admits sharing Claude chat titles with a fraud vendor",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T10:32:44+00:00",
+      "published_at_iso": "2027-01-01T15:35:47.348394+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Hacker News",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-anthropic-admits-sharing-claude-chat-titles-slide-6.png"
+      ],
+      "whatsapp_caption": "🔄 *UPDATE* · 🔓 *#DataBreach | Anthropic admits sharing Claude chat titles with a fraud vendor*\n_🗓 Jan 1, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Anthropic officially confirmed that chat, project, and artifact titles were unintentionally shared with fraud prevention firm Sift for over two years.\n\n👥 *Who should care:* Claude users worldwide who created chats, projects, or artifacts over a two-and-a-half-year period may have had their titles shared.\n\n🔎 *Why this matters:* This incident highlights how complex vendor supply chains and invisible background integrations often collect more metadata than intended. Even when core…\n\n⚡ *What this actually means:* Anthropic confirmed the unintended sharing was limited to chat, project, and artifact titles, not the full chat text.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume full conversation logs were exposed\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-indian-banks-see-rising-wave-of-cyber-threats",
       "headline": "Indian banks see rising wave of cyber threats",
@@ -840,32 +892,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-cyber-incidents-at-rbi-regulated-entities-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Cyber incidents at RBI-regulated entities double with losses rising sharply*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Cyber incidents affecting RBI-regulated entities doubled to 384, resulting in financial losses jumping to Rs 419 crore.\n\n👥 *Who should care:* Customers and institutions utilizing Indian banking and financial services face increased exposure to digital fraud.\n\n🔎 *Why this matters:* The sharp rise in both incident volume and financial losses underscores systemic challenges in safeguarding digital financial infrastructure. When incidents double…\n\n⚡ *What this actually means:* The figures represent aggregate incidents across all RBI-regulated entities, ranging from minor operational disruptions to major fraud events.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume your personal bank account has been compromised without checking official statements.\n\n📖 *Full breakdown & verified sources (bfsi.economictimes.indiatimes.com):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-cyber-incidents-at-rbi-regulated-entities.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-how-indias-service-workers-are-quietly-training",
-      "headline": "How India's service workers are quietly training the next wave of AI",
-      "category": "ai_risk",
-      "hashtag": "#AIRisk",
-      "severity": "info",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T20:10:57+00:00",
-      "published_at_iso": "2026-12-31T06:38:17.222430+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-31T06:44:58.757159+00:00",
-      "source_name": "The Economic Times",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-how-indias-service-workers-are-quietly-training-slide-6.png"
-      ],
-      "whatsapp_caption": "🤖 *#AIRisk | How India's service workers are quietly training the next wave of AI*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Reports indicate that Indian service workers are entering the data annotation industry to train AI robots and models.\n\n👥 *Who should care:* This trend highlights the expanding role of human labor in India's digital economy, affecting local workers involved in AI training.\n\n🔎 *Why this matters:* The integration of everyday service workers into AI training pipelines underscores a broader economic shift in how technology companies source localized expertise.…\n\n⚡ *What this actually means:* Human workers remain vital for labeling, reviewing, and training AI models to ensure real-world accuracy.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume automated AI systems function entirely without human oversight or error.\n\n📖 *Full breakdown & verified sources (The Economic Times):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-how-indias-service-workers-are-quietly-training.html\n_— Tanay Shandilya_"
     }
   ]
 }

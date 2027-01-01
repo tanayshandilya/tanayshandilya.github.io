@@ -24,7 +24,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-7.png"
   ],
   "whatsapp_caption": "🔓 *#DataBreach | ZeroTier Discloses Security Breach Linked to Suspected Zero-Day Exploit*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* ZeroTier disclosed an unauthorized intrusion into its Legacy Central platform between December 18 and 22, 2026, leveraging a suspected zero-day flaw.\n\n👥 *Who should care:* Administrators and users managing virtual private networks through ZeroTier's Legacy Central platform could be affected.\n\n🔎 *Why this matters:* Infrastructure-level incidents on networking platforms highlight the inherent risks of centralized management planes. Even when end-to-end traffic encryption remains…\n\n⚡ *What this actually means:* The breach impacted internal management databases and billing data, prompting network recreation as a precaution for administrative control integrity.\n\n🛡 *What to do now:*\n- Review ZeroTier account advisory guidelines\n- Recreate affected virtual networks\n- Rotate administrative credentials promptly\n\n⛔ *Avoid:* Avoid ignoring provider migration recommendations\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zerotier-discloses-security-breach-linked-to.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-01T03:36:27.652280+00:00",
+  "generated_at": "2027-01-01T06:36:06.572304+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,

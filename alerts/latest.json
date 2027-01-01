@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-31-zoho-confirms-data-breach-following-employee",
-  "headline": "Zoho Confirms Data Breach Following Employee Account Compromise",
-  "category": "data_breach",
-  "hashtag": "#DataBreach",
-  "severity": "high",
+  "slug": "2026-12-30-government-outlines-approved-indian-ai-models",
+  "headline": "Government Outlines Approved Indian AI Models for Official Document Work",
+  "category": "policy_update",
+  "hashtag": "#PolicyUpdate",
+  "severity": "info",
   "india_relevant": true,
-  "reported_date": "Dec 31, 2026",
-  "published_iso": "2026-12-31T14:45:30+00:00",
-  "published_at_iso": "2027-01-01T06:37:11.226695+00:00",
+  "reported_date": "Dec 30, 2026",
+  "published_iso": "2026-12-30T10:31:30+00:00",
+  "published_at_iso": "2027-01-01T06:38:45.875326+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "BleepingComputer",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee.png",
+  "source_name": "The Policy Edge",
+  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-6.png"
   ],
-  "whatsapp_caption": "🔓 *#DataBreach | Zoho Confirms Data Breach Following Employee Account Compromise*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Zoho confirmed a data breach after attackers gained unauthorized access to internal employee accounts. Specific details regarding the scope of affected customer data remain under investigation.\n\n👥 *Who should care:* Global users and enterprise customers of Zoho services may face potential exposure depending on the extent of the internal compromise.\n\n🔎 *Why this matters:* This incident underscores a persistent enterprise vulnerability where human identity remains the primary attack vector. Even heavily fortified software platforms can…\n\n⚡ *What this actually means:* Zoho confirmed an employee account compromise leading to a data breach, but the exact breadth of affected customer data is still being determined.\n\n🛡 *What to do now:*\n- {'label': 'Monitor official Zoho security advisory pages for updates'}\n- {'label': 'Ensure multi-factor authentication is active on all accounts'}\n\n⛔ *Avoid:* Do not panic-delete your Zoho accounts without official guidance\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-01T06:37:44.176330+00:00",
+  "whatsapp_caption": "📜 *#PolicyUpdate | Government Outlines Approved Indian AI Models for Official Document Work*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released a list of Indian AI models that departments are permitted to host for official document processing and related workloads.\n\n👥 *Who should care:* Government departments and administrative personnel in India are affected by these new hosting standards.\n\n🔎 *Why this matters:* Standardizing AI model selection across public sector departments addresses long-standing concerns regarding data sovereignty and vendor lock-in. Rather than allowing…\n\n⚡ *What this actually means:* This is an internal administrative policy directing government departments on AI infrastructure choices, not a citizen-facing mandate.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not assume citizen-facing government services require any user-side changes.\n\n📖 *Full breakdown & verified sources (The Policy Edge):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-01T06:39:16.088935+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 14,
+  "unposted_count": 15,
   "unposted_items": [
+    {
+      "slug": "2026-12-30-government-outlines-approved-indian-ai-models",
+      "headline": "Government Outlines Approved Indian AI Models for Official Document Work",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T10:31:30+00:00",
+      "published_at_iso": "2027-01-01T06:38:45.875326+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Policy Edge",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | Government Outlines Approved Indian AI Models for Official Document Work*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released a list of Indian AI models that departments are permitted to host for official document processing and related workloads.\n\n👥 *Who should care:* Government departments and administrative personnel in India are affected by these new hosting standards.\n\n🔎 *Why this matters:* Standardizing AI model selection across public sector departments addresses long-standing concerns regarding data sovereignty and vendor lock-in. Rather than allowing…\n\n⚡ *What this actually means:* This is an internal administrative policy directing government departments on AI infrastructure choices, not a citizen-facing mandate.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not assume citizen-facing government services require any user-side changes.\n\n📖 *Full breakdown & verified sources (The Policy Edge):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-zoho-confirms-data-breach-following-employee",
       "headline": "Zoho Confirms Data Breach Following Employee Account Compromise",
@@ -397,6 +423,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-30-government-outlines-approved-indian-ai-models",
+      "headline": "Government Outlines Approved Indian AI Models for Official Document Work",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Dec 30, 2026",
+      "published_iso": "2026-12-30T10:31:30+00:00",
+      "published_at_iso": "2027-01-01T06:38:45.875326+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The Policy Edge",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-30-government-outlines-approved-indian-ai-models-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | Government Outlines Approved Indian AI Models for Official Document Work*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* The government has released a list of Indian AI models that departments are permitted to host for official document processing and related workloads.\n\n👥 *Who should care:* Government departments and administrative personnel in India are affected by these new hosting standards.\n\n🔎 *Why this matters:* Standardizing AI model selection across public sector departments addresses long-standing concerns regarding data sovereignty and vendor lock-in. Rather than allowing…\n\n⚡ *What this actually means:* This is an internal administrative policy directing government departments on AI infrastructure choices, not a citizen-facing mandate.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not assume citizen-facing government services require any user-side changes.\n\n📖 *Full breakdown & verified sources (The Policy Edge):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-government-outlines-approved-indian-ai-models.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-zoho-confirms-data-breach-following-employee",
       "headline": "Zoho Confirms Data Breach Following Employee Account Compromise",
@@ -1153,32 +1205,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall-slide-6.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | Linux Kernel Flaw Bypasses IPv6 Firewall, Exposes SSH*\n_🗓 Dec 29, 2026 · Severity: INFO · Action: SOON · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* Researchers found a kernel bug that lets IPv6 traffic bypass firewall rules and reach an SSH service that should be blocked.\n\n👥 *Who should care:* Linux servers in India that rely on IPv6 firewall rules for SSH could be exposed.\n\n🔎 *Why this matters:* This matters because many administrators rely on netfilter (iptables/nftables) to enforce IPv6 firewall policies. The flaw undermines that trust, creating a blind…\n\n⚡ *What this actually means:* Only systems running the vulnerable kernel version with IPv6 enabled can be bypassed; patching restores proper firewall enforcement.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-linux-kernel-flaw-bypasses-ipv6-firewall.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-30-rbi-warns-ai-and-cyber-threats-could",
-      "headline": "RBI warns AI and cyber threats could destabilize Indian finance",
-      "category": "policy_update",
-      "hashtag": "#PolicyUpdate",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T12:35:30+00:00",
-      "published_at_iso": "2026-12-30T14:39:09.693067+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T14:41:02.075191+00:00",
-      "source_name": "Rediff Money",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-6.png"
-      ],
-      "whatsapp_caption": "📜 *#PolicyUpdate | RBI warns AI and cyber threats could destabilize Indian finance*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector.\n\n👥 *Who should care:* Banks, payment processors, fintech companies and their customers could feel the impact.\n\n🔎 *Why this matters:* The advisory matters because many institutions still rely on rule‑based security that struggles to identify AI‑generated content, creating a blind spot that attackers…\n\n⚡ *What this actually means:* RBI is alerting to potential future risks, not confirming an ongoing breach.\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all financial accounts.\n- Deploy AI‑enhanced email and voice‑call verification tools.\n- Review and update incident‑response plans to include AI‑driven scenarios.\n\n⛔ *Avoid:* Do not ignore AI‑generated messages that appear legitimate.\n\n📖 *Full breakdown & verified sources (Rediff Money):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html\n_— Tanay Shandilya_"
     }
   ]
 }

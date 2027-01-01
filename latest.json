@@ -24,7 +24,7 @@
     "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-7.png"
   ],
   "whatsapp_caption": "🛠️ *#TechAdvisory | PaperCut Patches Seven Zero-Day Vulnerabilities in Urgent Update*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* PaperCut has released security updates to address seven vulnerabilities that were targeted in active zero-day attacks.\n\n👥 *Who should care:* Enterprises and organizations utilizing PaperCut print management servers face potential exposure if systems remain unpatched.\n\n🔎 *Why this matters:* Enterprise printing infrastructure is frequently overlooked during routine vulnerability management cycles, yet it represents a critical boundary. Treating print…\n\n⚡ *What this actually means:* This advisory strictly concerns enterprise-grade PaperCut print management server software and requires action from organizational IT staff.\n\n🛡 *What to do now:*\n- Review PaperCut advisory and identify affected servers\n- Apply official vendor patches immediately\n- Audit server access logs for anomalous activity\n\n⛔ *Avoid:* Do not delay patch deployment on production print servers\n\n🧑‍💻 *Technical note:* Vendor: PaperCut\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-01T11:29:03.188224+00:00",
+  "generated_at": "2027-01-01T15:23:36.293772+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,

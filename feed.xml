@@ -134,6 +134,14 @@
       <description>BW Businessworld reports that the DPDP law will force Indian businesses to adjust data practices. Impact: All Indian companies that collect, store or process personal data of residents may be affected.</description>
     </item>
     <item>
+      <title>#AIRisk | Microsoft details new defense tools against emerging AI-powered cyber attacks</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-30-microsoft-details-new-defense-tools-against.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-microsoft-details-new-defense-tools-against.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 +0000</pubDate>
+      <category>#AIRisk</category>
+      <description>Microsoft outlined how its Perception and Defender security platforms apply new agentic defenses against emerging AI-powered threats reported by its threat intelligence team. Impact: Enterprise IT and security teams tracking advanced Microsoft security capabilities may need to review their defensive posture.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 08:36:09 +0000</pubDate>
       <category>#DataBreach</category>
       <description>The Leaked.cx forum and marketplace permanently shut down after hackers stole its entire database, exposing 325,000 user accounts. Impact: Users who registered on the Leaked.cx platform may have had their account credentials, messages, and crypto payments exposed.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-thousands-of-iphones-infected-with-malware-that.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-thousands-of-iphones-infected-with-malware-that.html</guid>
-      <pubDate>Wed, 30 Dec 2026 07:57:59 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones. Impact: Organizations and users directly relying on the affected service.</description>
     </item>
   </channel>
 </rss>

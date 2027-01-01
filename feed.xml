@@ -62,6 +62,14 @@
       <description>A digital arrest scam that demanded a Rs 1 crore payment was exposed; the Calcutta High Court upheld the perpetrator’s life sentence. Impact: Anyone in India who received fake arrest notices or payment demands could be targeted.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Critical HaloPSA Authentication Bypass Under Active Exploitation</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-critical-halopsa-authentication-bypass-under.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-critical-halopsa-authentication-bypass-under.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>CISA added CVE-2026-160777, a critical authentication bypass in HaloPSA, to its KEV catalog following evidence of active exploitation. Impact: Enterprise networks and organizations using vulnerable HaloPSA helpdesk software could face unauthorized administrative access.</description>
+    </item>
+    <item>
       <title>#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 06:03:20 +0000</pubDate>
       <category>#ScamAlert</category>
       <description>News Mobile Impact: Everyday smartphone, banking, and UPI users in India.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Bank of Maharashtra Heist: 10 Arrested in Rs 92.5 Crore Cyber Theft</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-bank-of-maharashtra-heist-10-arrested-in-rs-925.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:59:49 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Authorities say a coordinated cyber attack stole about Rs 92.5 crore from Bank of Maharashtra, leading to ten arrests. Impact: Bank of Maharashtra account holders across India may be exposed to unauthorized transactions.</description>
     </item>
   </channel>
 </rss>

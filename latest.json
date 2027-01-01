@@ -23,11 +23,11 @@
     "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-6.png"
   ],
   "whatsapp_caption": "🔓 *#DataBreach | Zoho Confirms Data Breach Following Employee Account Compromise*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Zoho confirmed a data breach after attackers gained unauthorized access to internal employee accounts. Specific details regarding the scope of affected customer data remain under investigation.\n\n👥 *Who should care:* Global users and enterprise customers of Zoho services may face potential exposure depending on the extent of the internal compromise.\n\n🔎 *Why this matters:* This incident underscores a persistent enterprise vulnerability where human identity remains the primary attack vector. Even heavily fortified software platforms can…\n\n⚡ *What this actually means:* Zoho confirmed an employee account compromise leading to a data breach, but the exact breadth of affected customer data is still being determined.\n\n🛡 *What to do now:*\n- {'label': 'Monitor official Zoho security advisory pages for updates'}\n- {'label': 'Ensure multi-factor authentication is active on all accounts'}\n\n⛔ *Avoid:* Do not panic-delete your Zoho accounts without official guidance\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-01T06:37:36.253683+00:00",
+  "generated_at": "2027-01-01T06:37:44.176330+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 13,
+  "unposted_count": 14,
   "unposted_items": [
     {
       "slug": "2026-12-31-zoho-confirms-data-breach-following-employee",
@@ -54,6 +54,33 @@
         "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-6.png"
       ],
       "whatsapp_caption": "🔓 *#DataBreach | Zoho Confirms Data Breach Following Employee Account Compromise*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Zoho confirmed a data breach after attackers gained unauthorized access to internal employee accounts. Specific details regarding the scope of affected customer data remain under investigation.\n\n👥 *Who should care:* Global users and enterprise customers of Zoho services may face potential exposure depending on the extent of the internal compromise.\n\n🔎 *Why this matters:* This incident underscores a persistent enterprise vulnerability where human identity remains the primary attack vector. Even heavily fortified software platforms can…\n\n⚡ *What this actually means:* Zoho confirmed an employee account compromise leading to a data breach, but the exact breadth of affected customer data is still being determined.\n\n🛡 *What to do now:*\n- {'label': 'Monitor official Zoho security advisory pages for updates'}\n- {'label': 'Ensure multi-factor authentication is active on all accounts'}\n\n⛔ *Avoid:* Do not panic-delete your Zoho accounts without official guidance\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-31-critical-halopsa-authentication-bypass-under",
+      "headline": "Critical HaloPSA Authentication Bypass Under Active Exploitation",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "critical",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T12:00:00+00:00",
+      "published_at_iso": "2027-01-01T06:37:07.941508+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "CISA Cybersecurity Advisories",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-critical-halopsa-authentication-bypass-under.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under.png",
+      "slide_count": 7,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-6.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-7.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Critical HaloPSA Authentication Bypass Under Active Exploitation*\n_🗓 Dec 31, 2026 · Severity: CRITICAL · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* CISA added `CVE-2026-160777`, a critical authentication bypass in HaloPSA, to its KEV catalog following evidence of active exploitation.\n\n👥 *Who should care:* Enterprise networks and organizations using vulnerable HaloPSA helpdesk software could face unauthorized administrative access.\n\n🔎 *Why this matters:* Helpdesk and ticketing platforms represent highly attractive targets because they centralize organizational asset data, client records, and integration credentials.…\n\n⚡ *What this actually means:* CISA alerts serve as a primary indicator of active cyberattacks; any enterprise running the vulnerable software worldwide is at risk.\n\n🛡 *What to do now:*\n- Upgrade HaloPSA to version 2.250.115 or later immediately\n- Audit API logs for unauthorized administrator account creations\n- Review database logs for unusual SQL execution patterns\n\n⛔ *Avoid:* Do not delay patching public-facing helpdesk infrastructure\n\n🧑‍💻 *Technical note:* Affected Products: HaloPSA prior to 2.250.115 and beta builds prior to 2.264.9\n\n📖 *Full breakdown & verified sources (CISA Cybersecurity Advisories):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-critical-halopsa-authentication-bypass-under.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-31-icici-bank-rules-out-cyber-breach-after-sudden",
@@ -395,6 +422,33 @@
         "https://tanayshandilya.github.io/cards/2026-12-31-zoho-confirms-data-breach-following-employee-slide-6.png"
       ],
       "whatsapp_caption": "🔓 *#DataBreach | Zoho Confirms Data Breach Following Employee Account Compromise*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Zoho confirmed a data breach after attackers gained unauthorized access to internal employee accounts. Specific details regarding the scope of affected customer data remain under investigation.\n\n👥 *Who should care:* Global users and enterprise customers of Zoho services may face potential exposure depending on the extent of the internal compromise.\n\n🔎 *Why this matters:* This incident underscores a persistent enterprise vulnerability where human identity remains the primary attack vector. Even heavily fortified software platforms can…\n\n⚡ *What this actually means:* Zoho confirmed an employee account compromise leading to a data breach, but the exact breadth of affected customer data is still being determined.\n\n🛡 *What to do now:*\n- {'label': 'Monitor official Zoho security advisory pages for updates'}\n- {'label': 'Ensure multi-factor authentication is active on all accounts'}\n\n⛔ *Avoid:* Do not panic-delete your Zoho accounts without official guidance\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zoho-confirms-data-breach-following-employee.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2026-12-31-critical-halopsa-authentication-bypass-under",
+      "headline": "Critical HaloPSA Authentication Bypass Under Active Exploitation",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "critical",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T12:00:00+00:00",
+      "published_at_iso": "2027-01-01T06:37:07.941508+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "CISA Cybersecurity Advisories",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-critical-halopsa-authentication-bypass-under.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under.png",
+      "slide_count": 7,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-6.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-critical-halopsa-authentication-bypass-under-slide-7.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Critical HaloPSA Authentication Bypass Under Active Exploitation*\n_🗓 Dec 31, 2026 · Severity: CRITICAL · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* CISA added `CVE-2026-160777`, a critical authentication bypass in HaloPSA, to its KEV catalog following evidence of active exploitation.\n\n👥 *Who should care:* Enterprise networks and organizations using vulnerable HaloPSA helpdesk software could face unauthorized administrative access.\n\n🔎 *Why this matters:* Helpdesk and ticketing platforms represent highly attractive targets because they centralize organizational asset data, client records, and integration credentials.…\n\n⚡ *What this actually means:* CISA alerts serve as a primary indicator of active cyberattacks; any enterprise running the vulnerable software worldwide is at risk.\n\n🛡 *What to do now:*\n- Upgrade HaloPSA to version 2.250.115 or later immediately\n- Audit API logs for unauthorized administrator account creations\n- Review database logs for unusual SQL execution patterns\n\n⛔ *Avoid:* Do not delay patching public-facing helpdesk infrastructure\n\n🧑‍💻 *Technical note:* Affected Products: HaloPSA prior to 2.250.115 and beta builds prior to 2.264.9\n\n📖 *Full breakdown & verified sources (CISA Cybersecurity Advisories):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-critical-halopsa-authentication-bypass-under.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2026-12-31-icici-bank-rules-out-cyber-breach-after-sudden",
@@ -1125,32 +1179,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-rbi-warns-ai-and-cyber-threats-could-slide-6.png"
       ],
       "whatsapp_caption": "📜 *#PolicyUpdate | RBI warns AI and cyber threats could destabilize Indian finance*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector.\n\n👥 *Who should care:* Banks, payment processors, fintech companies and their customers could feel the impact.\n\n🔎 *Why this matters:* The advisory matters because many institutions still rely on rule‑based security that struggles to identify AI‑generated content, creating a blind spot that attackers…\n\n⚡ *What this actually means:* RBI is alerting to potential future risks, not confirming an ongoing breach.\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all financial accounts.\n- Deploy AI‑enhanced email and voice‑call verification tools.\n- Review and update incident‑response plans to include AI‑driven scenarios.\n\n⛔ *Avoid:* Do not ignore AI‑generated messages that appear legitimate.\n\n📖 *Full breakdown & verified sources (Rediff Money):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-rbi-warns-ai-and-cyber-threats-could.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore",
-      "headline": "Bank of India Cyber Fraud Drains Over Rs 5 Crore",
-      "category": "scam_alert",
-      "hashtag": "#ScamAlert",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T12:55:28+00:00",
-      "published_at_iso": "2026-12-30T14:39:04.933514+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-30T14:41:31.526572+00:00",
-      "source_name": "NDTV Profit",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore-slide-6.png"
-      ],
-      "whatsapp_caption": "🚨 *#ScamAlert | Bank of India Cyber Fraud Drains Over Rs 5 Crore*\n_🗓 Dec 30, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Fraudsters siphoned Rs 5.22 crore from 67 Bank of India accounts, bypassing standard one-time password verification mechanisms.\n\n👥 *Who should care:* Bank of India account holders in India could face unexpected financial losses through unauthorized account drainage.\n\n🔎 *Why this matters:* This incident highlights a critical vulnerability in relying solely on standard OTP checks as a silver bullet for transaction security. When multi-factor…\n\n⚡ *What this actually means:* Advanced fraud techniques can circumvent OTP validation via session hijacking or compromised device trust.\n\n🛡 *What to do now:*\n- Review your Bank of India statements for unauthorized transfers\n- Report financial fraud immediately via cybercrime.gov.in or call `1930`\n- Contact your bank to freeze compromised accounts right away\n\n⛔ *Avoid:* Do not ignore small unauthorized debit alerts\n\n📖 *Full breakdown & verified sources (NDTV Profit):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html\n_— Tanay Shandilya_"
     }
   ]
 }

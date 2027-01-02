@@ -14,6 +14,14 @@
       <description>AlmaLinux reset passwords for all accounts on its public bug tracker after attackers compromised the site using a suspected zero-day flaw in MantisBT. Impact: Developers and contributors who have logged into the AlmaLinux bug tracking system must reset their credentials.</description>
     </item>
     <item>
+      <title>#DataBreach | Italian Utility A2A Confirms Customer Data Stolen in Cyberattack</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-02-italian-utility-a2a-confirms-customer-data.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-italian-utility-a2a-confirms-customer-data.html</guid>
+      <pubDate>Sat, 02 Jan 2027 10:51:51 +0000</pubDate>
+      <category>#DataBreach</category>
+      <description>Italian multi-utility company A2A confirmed that attackers stole customer personal and banking information during a cyberattack detected on December 24, 2026. Impact: Customers of the Italian utility company face elevated risks of targeted fraud and phishing utilizing their leaked personal data.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Craftsman Automation and DR Axion India Report Ransomware Attacks</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>CISA added CVE-2026-160777, a critical authentication bypass in HaloPSA, to its KEV catalog following evidence of active exploitation. Impact: Enterprise networks and organizations using vulnerable HaloPSA helpdesk software could face unauthorized administrative access.</description>
-    </item>
-    <item>
-      <title>#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html</guid>
-      <pubDate>Thu, 31 Dec 2026 11:19:07 +0000</pubDate>
-      <category>#TechAdvisory</category>
-      <description>Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers. Impact: Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.</description>
     </item>
   </channel>
 </rss>

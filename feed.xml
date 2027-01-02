@@ -38,6 +38,14 @@
       <description>Industry projections indicate that the implementation of DPDP compliance and rising AI-driven cyber threats will accelerate enterprise cybersecurity spending in India throughout 2027. Impact: Indian organizations and businesses handling digital data will need to allocate increased budgets toward data protection and compliance measures.</description>
     </item>
     <item>
+      <title>#CyberAttack | New d0wnp0ur exploit kit targets iPhones to steal session cookies</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-new-d0wnp0ur-exploit-kit-targets-iphones-to.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-new-d0wnp0ur-exploit-kit-targets-iphones-to.html</guid>
+      <pubDate>Fri, 01 Jan 2027 13:31:39 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Security researchers have identified a new iOS exploit kit named "d0wnp0ur" that specifically targets iPhones to steal active session cookies. Impact: IPhone users globally, including those in India, could be affected if targeted by malicious campaigns deploying this exploit kit.</description>
+    </item>
+    <item>
       <title>#DataBreach | Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 01:27:11 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>BW Businessworld reports that the DPDP law will force Indian businesses to adjust data practices. Impact: All Indian companies that collect, store or process personal data of residents may be affected.</description>
-    </item>
-    <item>
-      <title>#AIRisk | Microsoft details new defense tools against emerging AI-powered cyber attacks</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-microsoft-details-new-defense-tools-against.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-microsoft-details-new-defense-tools-against.html</guid>
-      <pubDate>Wed, 30 Dec 2026 21:00:00 +0000</pubDate>
-      <category>#AIRisk</category>
-      <description>Microsoft outlined how its Perception and Defender security platforms apply new agentic defenses against emerging AI-powered threats reported by its threat intelligence team. Impact: Enterprise IT and security teams tracking advanced Microsoft security capabilities may need to review their defensive posture.</description>
     </item>
   </channel>
 </rss>

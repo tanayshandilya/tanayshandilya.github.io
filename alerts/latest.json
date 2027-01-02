@@ -1,34 +1,60 @@
 {
-  "slug": "2026-12-31-changing-the-economics-of-agentic-cybersecurity",
-  "headline": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
-  "category": "tech_advisory",
-  "hashtag": "#TechAdvisory",
-  "severity": "medium",
-  "india_relevant": false,
-  "reported_date": "Dec 31, 2026",
-  "published_iso": "2026-12-31T20:00:00+00:00",
-  "published_at_iso": "2027-01-02T14:04:19.913955+00:00",
+  "slug": "2027-01-02-craftsman-automation-and-dr-axion-india-report",
+  "headline": "Craftsman Automation and DR Axion India Report Ransomware Attacks",
+  "category": "cyber_attack",
+  "hashtag": "#CyberAttack",
+  "severity": "high",
+  "india_relevant": true,
+  "reported_date": "Jan 2, 2027",
+  "published_iso": "2027-01-02T10:12:38+00:00",
+  "published_at_iso": "2027-01-02T14:04:40.693806+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "Microsoft Security Blog",
-  "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-changing-the-economics-of-agentic-cybersecurity.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity.png",
+  "source_name": "NewsBytes",
+  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2026-12-31-changing-the-economics-of-agentic-cybersecurity-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-6.png"
   ],
-  "whatsapp_caption": "🛠️ *#TechAdvisory | Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · Global_\n\n> *Quick summary:* AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with…\n\n👥 *Who should care:* Users and organizations running the named software or device.\n\n🔎 *Why this matters:* Vendor patches close known technical weaknesses, so asset visibility and timely update verification matter far more than dramatic severity headlines.\n\n🛡 *What to do now:*\n- Check your installed software version against the official advisory\n- Install the latest vendor update through official app stores/settings\n- IT teams: prioritize internet-facing or affected endpoints first\n\n⛔ *Avoid:* Do not click verification links or run unknown scripts shared in forwards.\n\n📖 *Full breakdown & verified sources (Microsoft Security Blog):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-changing-the-economics-of-agentic-cybersecurity.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-02T14:04:52.526428+00:00",
+  "whatsapp_caption": "⚠️ *#CyberAttack | Craftsman Automation and DR Axion India Report Ransomware Attacks*\n_🗓 Jan 2, 2027 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Craftsman Automation and DR Axion India have officially informed CERT-In about ransomware attacks impacting their systems.\n\n👥 *Who should care:* Industrial manufacturing operations and corporate networks of the involved firms in India may experience operational disruptions.\n\n🔎 *Why this matters:* Public disclosures by manufacturing firms underscore the growing regulatory and operational necessity of transparency during cyber incidents. Promptly notifying…\n\n⚡ *What this actually means:* This incident is strictly confined to the corporate network infrastructure and internal IT systems of the named manufacturing firms.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume personal data or consumer accounts are affected by this enterprise incident.\n\n📖 *Full breakdown & verified sources (NewsBytes):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-02T14:05:04.421115+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 3,
+  "unposted_count": 4,
   "unposted_items": [
+    {
+      "slug": "2027-01-02-craftsman-automation-and-dr-axion-india-report",
+      "headline": "Craftsman Automation and DR Axion India Report Ransomware Attacks",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T10:12:38+00:00",
+      "published_at_iso": "2027-01-02T14:04:40.693806+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "NewsBytes",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Craftsman Automation and DR Axion India Report Ransomware Attacks*\n_🗓 Jan 2, 2027 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Craftsman Automation and DR Axion India have officially informed CERT-In about ransomware attacks impacting their systems.\n\n👥 *Who should care:* Industrial manufacturing operations and corporate networks of the involved firms in India may experience operational disruptions.\n\n🔎 *Why this matters:* Public disclosures by manufacturing firms underscore the growing regulatory and operational necessity of transparency during cyber incidents. Promptly notifying…\n\n⚡ *What this actually means:* This incident is strictly confined to the corporate network infrastructure and internal IT systems of the named manufacturing firms.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume personal data or consumer accounts are affected by this enterprise incident.\n\n📖 *Full breakdown & verified sources (NewsBytes):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-changing-the-economics-of-agentic-cybersecurity",
       "headline": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
@@ -109,6 +135,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2027-01-02-craftsman-automation-and-dr-axion-india-report",
+      "headline": "Craftsman Automation and DR Axion India Report Ransomware Attacks",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T10:12:38+00:00",
+      "published_at_iso": "2027-01-02T14:04:40.693806+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "NewsBytes",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-craftsman-automation-and-dr-axion-india-report-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Craftsman Automation and DR Axion India Report Ransomware Attacks*\n_🗓 Jan 2, 2027 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Craftsman Automation and DR Axion India have officially informed CERT-In about ransomware attacks impacting their systems.\n\n👥 *Who should care:* Industrial manufacturing operations and corporate networks of the involved firms in India may experience operational disruptions.\n\n🔎 *Why this matters:* Public disclosures by manufacturing firms underscore the growing regulatory and operational necessity of transparency during cyber incidents. Promptly notifying…\n\n⚡ *What this actually means:* This incident is strictly confined to the corporate network infrastructure and internal IT systems of the named manufacturing firms.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not assume personal data or consumer accounts are affected by this enterprise incident.\n\n📖 *Full breakdown & verified sources (NewsBytes):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-31-changing-the-economics-of-agentic-cybersecurity",
       "headline": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
@@ -869,32 +921,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-navigating-fast-ds-2026-for-foreign-asset-slide-6.png"
       ],
       "whatsapp_caption": "📜 *#PolicyUpdate | Navigating FAST-DS 2026 for Foreign Asset Reporting in India*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* India Briefing published guidelines regarding FAST-DS 2026, detailing rules for disclosing foreign assets to Indian tax authorities.\n\n👥 *Who should care:* Taxpayers in India holding foreign financial interests, accounts, or assets must adhere to these reporting standards.\n\n🔎 *Why this matters:* Regulatory updates of this nature highlight the growing emphasis on cross-border financial visibility. Organizations and individuals frequently underestimate the…\n\n⚡ *What this actually means:* FAST-DS 2026 is a standard regulatory reporting guideline published for tax compliance, not a security incident.\n\n🛡 *What to do now:*\n- Audit your portfolio for overseas financial assets.\n- Consult a qualified tax advisor regarding disclosure.\n- Review official tax portals for filing instructions.\n\n⛔ *Avoid:* Do not ignore disclosure requirements for overseas bank accounts.\n\n📖 *Full breakdown & verified sources (India Briefing):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-navigating-fast-ds-2026-for-foreign-asset.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-30-jio-financial-services-flags-cyber-incident-at",
-      "headline": "Jio Financial Services Flags Cyber Incident at Jio Payments Bank",
-      "category": "cyber_attack",
-      "hashtag": "#CyberAttack",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 30, 2026",
-      "published_iso": "2026-12-30T06:18:59+00:00",
-      "published_at_iso": "2027-01-01T06:40:05.380995+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T07:51:47.579878+00:00",
-      "source_name": "The Economic Times",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-30-jio-financial-services-flags-cyber-incident-at.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-30-jio-financial-services-flags-cyber-incident-at-slide-6.png"
-      ],
-      "whatsapp_caption": "⚠️ *#CyberAttack | Jio Financial Services Flags Cyber Incident at Jio Payments Bank*\n_🗓 Dec 30, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Jio Financial Services reported a cyber incident affecting its subsidiary, Jio Payments Bank, according to a corporate filing.\n\n👥 *Who should care:* Customers using Jio Payments Bank services in India should monitor official communications for specific impacts.\n\n🔎 *Why this matters:* Public disclosures by major financial institutions highlight the ongoing threat landscape targeting the banking sector. While the immediate reporting confirms an…\n\n⚡ *What this actually means:* A reported incident at the corporate or institutional level does not inherently equate to widespread customer financial loss or data theft.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or rush to close your bank accounts based on initial headlines.\n\n📖 *Full breakdown & verified sources (The Economic Times):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-jio-financial-services-flags-cyber-incident-at.html\n_— Tanay Shandilya_"
     }
   ]
 }

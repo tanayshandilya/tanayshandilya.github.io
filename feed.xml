@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | Craftsman Automation and DR Axion India Report Ransomware Attacks</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html</guid>
+      <pubDate>Sat, 02 Jan 2027 10:12:38 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Craftsman Automation and DR Axion India have officially informed CERT-In about ransomware attacks impacting their systems. Impact: Industrial manufacturing operations and corporate networks of the involved firms in India may experience operational disruptions.</description>
+    </item>
+    <item>
       <title>#TechAdvisory | CERT-In Issues Security Advisory for Windows and Adobe Users</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 10:11:07 +0000</pubDate>
       <category>#DataBreach</category>
       <description>Hackers used social engineering to compromise two employee accounts, allowing them to copy customer information from Zoho's internal systems. Impact: Zoho customers worldwide, including businesses and professionals in India using the platform, could face targeted phishing.</description>
-    </item>
-    <item>
-      <title>#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</guid>
-      <pubDate>Thu, 31 Dec 2026 07:53:00 +0000</pubDate>
-      <category>#TechAdvisory</category>
-      <description>Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack. Impact: ICICI Bank mobile application users in India attempting to access online banking services during the disruption.</description>
     </item>
   </channel>
 </rss>

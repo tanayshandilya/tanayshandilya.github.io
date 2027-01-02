@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#PolicyUpdate | India Unveils 2027 Strategic AI Action Plan</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html</guid>
+      <pubDate>Fri, 01 Jan 2027 18:31:00 +0000</pubDate>
+      <category>#PolicyUpdate</category>
+      <description>Reports indicate a strategic shift toward a war footing for India's national artificial intelligence action plan in 2027. Impact: Policy updates and strategic shifts shape technology governance and regulatory frameworks affecting developers and enterprises.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | Why India's Cybersecurity Budgets and DPDP Compliance Are Set to Surge</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-why-indias-cybersecurity-budgets-and-dpdp.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-why-indias-cybersecurity-budgets-and-dpdp.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 18:22:04 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>CERT-In and SIA-India have released joint cybersecurity guidelines aimed at strengthening the defense mechanisms of India's growing space sector. Impact: Space agencies, private aerospace contractors, and satellite operators in India will need to adopt these security standards.</description>
-    </item>
-    <item>
-      <title>#TechAdvisory | Ubiquiti Issues Critical Patch for UniFi Router Authentication Flaw</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-ubiquiti-issues-critical-patch-for-unifi-router.html</guid>
-      <pubDate>Wed, 30 Dec 2026 15:07:26 +0000</pubDate>
-      <category>#TechAdvisory</category>
-      <description>Ubiquiti released updates fixing ten UniFi OS flaws, including a critical CVE‑2026‑162355 that could bypass authentication and expose data. Impact: Owners of UniFi routers, gateways, or firewalls in India may be exposed until they apply the update.</description>
     </item>
   </channel>
 </rss>

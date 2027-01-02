@@ -1,34 +1,60 @@
 {
-  "slug": "2027-01-01-why-autonomous-pentesting-is-shifting-focus",
-  "headline": "Why Autonomous Pentesting Is Shifting Focus from Vulnerability Counts to Proofs",
-  "category": "ai_risk",
-  "hashtag": "#AIRisk",
+  "slug": "2027-01-01-india-unveils-2027-strategic-ai-action-plan",
+  "headline": "India Unveils 2027 Strategic AI Action Plan",
+  "category": "policy_update",
+  "hashtag": "#PolicyUpdate",
   "severity": "info",
   "india_relevant": true,
   "reported_date": "Jan 1, 2027",
-  "published_iso": "2027-01-01T11:30:00+00:00",
-  "published_at_iso": "2027-01-02T03:37:47.143380+00:00",
+  "published_iso": "2027-01-01T18:31:00+00:00",
+  "published_at_iso": "2027-01-02T03:38:36.308472+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "The Hacker News",
-  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-why-autonomous-pentesting-is-shifting-focus.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus.png",
+  "source_name": "The New Indian Express",
+  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-why-autonomous-pentesting-is-shifting-focus-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-6.png"
   ],
-  "whatsapp_caption": "🤖 *#AIRisk | Why Autonomous Pentesting Is Shifting Focus from Vulnerability Counts to Proofs*\n_🗓 Jan 1, 2027 · Severity: INFO · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Autonomous penetration testing has evolved as enterprises look beyond static vulnerability counts to verify real-world exploit paths.\n\n👥 *Who should care:* Security teams managing rapid software release cycles face changing evaluation standards.\n\n🔎 *Why this matters:* The fundamental flaw in traditional vulnerability management is the assumption that raw count equates to actual risk. By focusing heavily on verification rather than…\n\n⚡ *What this actually means:* Automated tools help validate known or systemic paths, but human creativity and contextual judgment remain vital for complex threat detection.\n\n🛡 *What to do now:*\n- Audit current vulnerability triage workflows for excessive false positives.\n- Evaluate pilot programs for continuous automated security validation.\n- Prioritize remediation efforts on verified exploit paths over raw scan counts.\n\n⛔ *Avoid:* Do not deploy autonomous testing tools on production systems without strict guardrails.\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-why-autonomous-pentesting-is-shifting-focus.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-02T03:38:15.153934+00:00",
+  "whatsapp_caption": "📜 *#PolicyUpdate | India Unveils 2027 Strategic AI Action Plan*\n_🗓 Jan 1, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Reports indicate a strategic shift toward a war footing for India's national artificial intelligence action plan in 2027.\n\n👥 *Who should care:* Policy updates and strategic shifts shape technology governance and regulatory frameworks affecting developers and enterprises.\n\n🔎 *Why this matters:* Strategic policy announcements signal shifting priorities at the state level, highlighting an increasing urgency in how governments approach technological…\n\n⚡ *What this actually means:* Policy announcements outline long-term government goals and focus areas rather than immediate technical mandates.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not panic or assume immediate changes to existing software tools.\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-02T03:39:07.922835+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 3,
+  "unposted_count": 4,
   "unposted_items": [
+    {
+      "slug": "2027-01-01-india-unveils-2027-strategic-ai-action-plan",
+      "headline": "India Unveils 2027 Strategic AI Action Plan",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T18:31:00+00:00",
+      "published_at_iso": "2027-01-02T03:38:36.308472+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The New Indian Express",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | India Unveils 2027 Strategic AI Action Plan*\n_🗓 Jan 1, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Reports indicate a strategic shift toward a war footing for India's national artificial intelligence action plan in 2027.\n\n👥 *Who should care:* Policy updates and strategic shifts shape technology governance and regulatory frameworks affecting developers and enterprises.\n\n🔎 *Why this matters:* Strategic policy announcements signal shifting priorities at the state level, highlighting an increasing urgency in how governments approach technological…\n\n⚡ *What this actually means:* Policy announcements outline long-term government goals and focus areas rather than immediate technical mandates.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not panic or assume immediate changes to existing software tools.\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-why-autonomous-pentesting-is-shifting-focus",
       "headline": "Why Autonomous Pentesting Is Shifting Focus from Vulnerability Counts to Proofs",
@@ -109,6 +135,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2027-01-01-india-unveils-2027-strategic-ai-action-plan",
+      "headline": "India Unveils 2027 Strategic AI Action Plan",
+      "category": "policy_update",
+      "hashtag": "#PolicyUpdate",
+      "severity": "info",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T18:31:00+00:00",
+      "published_at_iso": "2027-01-02T03:38:36.308472+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The New Indian Express",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-india-unveils-2027-strategic-ai-action-plan-slide-6.png"
+      ],
+      "whatsapp_caption": "📜 *#PolicyUpdate | India Unveils 2027 Strategic AI Action Plan*\n_🗓 Jan 1, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Reports indicate a strategic shift toward a war footing for India's national artificial intelligence action plan in 2027.\n\n👥 *Who should care:* Policy updates and strategic shifts shape technology governance and regulatory frameworks affecting developers and enterprises.\n\n🔎 *Why this matters:* Strategic policy announcements signal shifting priorities at the state level, highlighting an increasing urgency in how governments approach technological…\n\n⚡ *What this actually means:* Policy announcements outline long-term government goals and focus areas rather than immediate technical mandates.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not panic or assume immediate changes to existing software tools.\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-why-autonomous-pentesting-is-shifting-focus",
       "headline": "Why Autonomous Pentesting Is Shifting Focus from Vulnerability Counts to Proofs",
@@ -867,32 +919,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-31-over-five-crore-rupees-siphoned-from-bank-slide-6.png"
       ],
       "whatsapp_caption": "🚨 *#ScamAlert | Over five crore rupees siphoned from bank customers in cyber fraud*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Fraudsters siphoned ₹5.22 crore from 67 Bank of India customers, prompting an active investigation into the large-scale digital financial scam.\n\n👥 *Who should care:* Bank customers and account holders in India dealing with unauthorized fund transfers could be directly affected.\n\n🔎 *Why this matters:* The scale of this incident highlights the persistent vulnerability of retail banking customers to sophisticated fraud networks. When tens of millions of rupees vanish…\n\n⚡ *What this actually means:* This incident involves targeted fraudulent transfers affecting 67 specific customer accounts, not a direct breach of core bank databases.\n\n🛡 *What to do now:*\n- Review your bank statements for unauthorized transactions\n- Freeze compromised debit cards or netbanking access immediately\n- Report financial fraud via cybercrime.gov.in or call `1930`\n\n⛔ *Avoid:* Do not share banking credentials, OTPs, or UPI PINs with anyone\n\n📖 *Full breakdown & verified sources (Hindustan Times):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-over-five-crore-rupees-siphoned-from-bank.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-31-jio-payments-bank-confirms-recent-cyber",
-      "headline": "Jio Payments Bank Confirms Recent Cyber Incident Brought No Material Impact",
-      "category": "cyber_attack",
-      "hashtag": "#CyberAttack",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 31, 2026",
-      "published_iso": "2026-12-31T06:07:51+00:00",
-      "published_at_iso": "2026-12-31T15:01:42.883775+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T07:58:29.858247+00:00",
-      "source_name": "India News Network",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-jio-payments-bank-confirms-recent-cyber.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-jio-payments-bank-confirms-recent-cyber-slide-6.png"
-      ],
-      "whatsapp_caption": "⚠️ *#CyberAttack | Jio Payments Bank Confirms Recent Cyber Incident Brought No Material Impact*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Jio Financial Services disclosed a cyber incident affecting Jio Payments Bank, assuring stakeholders that operations faced no material impact.\n\n👥 *Who should care:* Customers and users of Jio Payments Bank in India experience no direct disruption or data loss based on current company disclosures.\n\n🔎 *Why this matters:* Publicly traded financial entities must balance timely transparency with preventing unwarranted panic. When an incident causes no material harm, distinguishing…\n\n⚡ *What this actually means:* A reported cyber incident often refers to a contained security event or blocked probe with zero material impact on customer assets.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or share unverified rumors about account closures on social media.\n\n📖 *Full breakdown & verified sources (India News Network):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-jio-payments-bank-confirms-recent-cyber.html\n_— Tanay Shandilya_"
     }
   ]
 }

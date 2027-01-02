@@ -14,6 +14,14 @@
       <description>Reports indicate a strategic shift toward a war footing for India's national artificial intelligence action plan in 2027. Impact: Policy updates and strategic shifts shape technology governance and regulatory frameworks affecting developers and enterprises.</description>
     </item>
     <item>
+      <title>#TechAdvisory | CISA warns active exploitation of critical HaloPSA authentication bypass flaw</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-cisa-warns-active-exploitation-of-critical.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-cisa-warns-active-exploitation-of-critical.html</guid>
+      <pubDate>Fri, 01 Jan 2027 18:29:07 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>U.S. CISA added a critical HaloPSA authentication bypass flaw, tracked as CVE-2026-160777, to its Known Exploited Vulnerabilities catalog following active exploitation. Impact: Enterprise IT teams and organizations using vulnerable HaloPSA platforms globally face potential unauthorized database access and admin account creation.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | Why India's Cybersecurity Budgets and DPDP Compliance Are Set to Surge</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-why-indias-cybersecurity-budgets-and-dpdp.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-why-indias-cybersecurity-budgets-and-dpdp.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 18:28:13 +0000</pubDate>
       <category>#AIRisk</category>
       <description>A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported. Impact: Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.</description>
-    </item>
-    <item>
-      <title>#PolicyUpdate | India Releases New Cybersecurity Guidelines for the Space Sector</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-india-releases-new-cybersecurity-guidelines-for.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-india-releases-new-cybersecurity-guidelines-for.html</guid>
-      <pubDate>Wed, 30 Dec 2026 18:22:04 +0000</pubDate>
-      <category>#PolicyUpdate</category>
-      <description>CERT-In and SIA-India have released joint cybersecurity guidelines aimed at strengthening the defense mechanisms of India's growing space sector. Impact: Space agencies, private aerospace contractors, and satellite operators in India will need to adopt these security standards.</description>
     </item>
   </channel>
 </rss>

@@ -1,34 +1,60 @@
 {
-  "slug": "2027-01-02-bank-of-maharashtra-faces-reported-cyberattack",
-  "headline": "Bank of Maharashtra Faces Reported Cyberattack",
-  "category": "cyber_attack",
-  "hashtag": "#CyberAttack",
-  "severity": "info",
-  "india_relevant": true,
+  "slug": "2027-01-02-ransomware-gang-leaks-files-from-french-case",
+  "headline": "Ransomware Gang Leaks Files From French Case Against Telegram Founder",
+  "category": "data_breach",
+  "hashtag": "#DataBreach",
+  "severity": "medium",
+  "india_relevant": false,
   "reported_date": "Jan 2, 2027",
-  "published_iso": "2027-01-02T12:27:11+00:00",
-  "published_at_iso": "2027-01-02T16:59:52.026917+00:00",
+  "published_iso": "2027-01-02T14:59:23+00:00",
+  "published_at_iso": "2027-01-02T17:00:29.909272+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "Deccan Herald",
-  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.png",
+  "source_name": "Security Affairs",
+  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-6.png"
   ],
-  "whatsapp_caption": "⚠️ *#CyberAttack | Bank of Maharashtra Faces Reported Cyberattack*\n_🗓 Jan 2, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Deccan Herald reports a cyberattack targeting Bank of Maharashtra, but specifics have not been disclosed.\n\n👥 *Who should care:* Indian customers of Bank of Maharashtra could be affected if personal data was accessed.\n\n🔎 *Why this matters:* The lack of concrete information means readers should not assume their accounts are compromised, but they should recognize that a reputable bank is under…\n\n⚡ *What this actually means:* There is no confirmed evidence of data loss yet; the bank is still investigating and may not have been breached.\n\n🛡 *What to do now:*\n- Enable two‑factor authentication on your bank account.\n- Review recent statements for unauthorized transactions.\n\n⛔ *Avoid:* Do not share personal or banking details with unsolicited callers.\n\n📖 *Full breakdown & verified sources (Deccan Herald):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-02T17:00:21.828440+00:00",
+  "whatsapp_caption": "🔓 *#DataBreach | Ransomware Gang Leaks Files From French Case Against Telegram Founder*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Anubis ransomware group leaked documents purporting to be part of the French criminal case file against Telegram founder Pavel Durov.\n\n👥 *Who should care:* Global users tracking high-profile legal developments or privacy matters may follow these unverified disclosures.\n\n🔎 *Why this matters:* Publicly released ransomware leak site documents are often partially redacted, outdated, or selectively framed to maximize psychological impact. Treating such dumps…\n\n⚡ *What this actually means:* The leak involves external legal case files, not Telegram's platform infrastructure or user account data.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Avoid sharing or amplifying unverified document leaks from ransomware sites.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-02T17:00:55.801870+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 2,
+  "unposted_count": 3,
   "unposted_items": [
+    {
+      "slug": "2027-01-02-ransomware-gang-leaks-files-from-french-case",
+      "headline": "Ransomware Gang Leaks Files From French Case Against Telegram Founder",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "medium",
+      "india_relevant": false,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T14:59:23+00:00",
+      "published_at_iso": "2027-01-02T17:00:29.909272+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Security Affairs",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Ransomware Gang Leaks Files From French Case Against Telegram Founder*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Anubis ransomware group leaked documents purporting to be part of the French criminal case file against Telegram founder Pavel Durov.\n\n👥 *Who should care:* Global users tracking high-profile legal developments or privacy matters may follow these unverified disclosures.\n\n🔎 *Why this matters:* Publicly released ransomware leak site documents are often partially redacted, outdated, or selectively framed to maximize psychological impact. Treating such dumps…\n\n⚡ *What this actually means:* The leak involves external legal case files, not Telegram's platform infrastructure or user account data.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Avoid sharing or amplifying unverified document leaks from ransomware sites.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-02-bank-of-maharashtra-faces-reported-cyberattack",
       "headline": "Bank of Maharashtra Faces Reported Cyberattack",
@@ -83,6 +109,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2027-01-02-ransomware-gang-leaks-files-from-french-case",
+      "headline": "Ransomware Gang Leaks Files From French Case Against Telegram Founder",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "medium",
+      "india_relevant": false,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T14:59:23+00:00",
+      "published_at_iso": "2027-01-02T17:00:29.909272+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Security Affairs",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Ransomware Gang Leaks Files From French Case Against Telegram Founder*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Anubis ransomware group leaked documents purporting to be part of the French criminal case file against Telegram founder Pavel Durov.\n\n👥 *Who should care:* Global users tracking high-profile legal developments or privacy matters may follow these unverified disclosures.\n\n🔎 *Why this matters:* Publicly released ransomware leak site documents are often partially redacted, outdated, or selectively framed to maximize psychological impact. Treating such dumps…\n\n⚡ *What this actually means:* The leak involves external legal case files, not Telegram's platform infrastructure or user account data.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Avoid sharing or amplifying unverified document leaks from ransomware sites.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-02-bank-of-maharashtra-faces-reported-cyberattack",
       "headline": "Bank of Maharashtra Faces Reported Cyberattack",
@@ -842,33 +894,6 @@
         "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-6.png"
       ],
       "whatsapp_caption": "🔓 *#DataBreach | Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach*\n_🗓 Jan 1, 2027 · Severity: HIGH · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Maharashtra Cyber officials arrested a Madhya Pradesh student in connection with an alleged State Bank of India data breach.\n\n👥 *Who should care:* Bank customers in India could be affected if compromised financial data leads to unauthorized account access.\n\n🔎 *Why this matters:* The rapid apprehension of a suspect highlights the growing coordination and tracking capabilities of specialized state cyber units in India. However, an arrest does…\n\n⚡ *What this actually means:* Apprehending a suspect is a major enforcement step, but exposed data may already persist elsewhere, requiring ongoing personal vigilance.\n\n🛡 *What to do now:*\n- Review online banking statements for unauthorized transactions\n- Enable instant transaction alerts on all bank accounts\n- Report suspicious financial activity to cybercrime.gov.in\n\n⛔ *Avoid:* Do not click on unverified SMS links claiming to offer breach compensation\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-29-papercut-patches-seven-zero-day-vulnerabilities",
-      "headline": "PaperCut Patches Seven Zero-Day Vulnerabilities in Urgent Update",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 29, 2026",
-      "published_iso": "2026-12-29T20:36:45+00:00",
-      "published_at_iso": "2027-01-01T11:25:19.120109+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T11:27:41.280123+00:00",
-      "source_name": "BleepingComputer",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities.png",
-      "slide_count": 7,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-6.png",
-        "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-7.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | PaperCut Patches Seven Zero-Day Vulnerabilities in Urgent Update*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* PaperCut has released security updates to address seven vulnerabilities that were targeted in active zero-day attacks.\n\n👥 *Who should care:* Enterprises and organizations utilizing PaperCut print management servers face potential exposure if systems remain unpatched.\n\n🔎 *Why this matters:* Enterprise printing infrastructure is frequently overlooked during routine vulnerability management cycles, yet it represents a critical boundary. Treating print…\n\n⚡ *What this actually means:* This advisory strictly concerns enterprise-grade PaperCut print management server software and requires action from organizational IT staff.\n\n🛡 *What to do now:*\n- Review PaperCut advisory and identify affected servers\n- Apply official vendor patches immediately\n- Audit server access logs for anomalous activity\n\n⛔ *Avoid:* Do not delay patch deployment on production print servers\n\n🧑‍💻 *Technical note:* Vendor: PaperCut\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities.html\n_— Tanay Shandilya_"
     }
   ]
 }

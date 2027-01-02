@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | Looking back at the major cybersecurity and cyberattack stories of 2026</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html</guid>
+      <pubDate>Sat, 02 Jan 2027 15:11:21 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>BleepingComputer published a year-in-review summary highlighting the biggest cybersecurity and cyberattack stories of 2026. Impact: Technology professionals and general readers interested in digital security trends can review past developments.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Maharashtra Cyber Arrests Second Suspect in SBI Data Breach Probe</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 14:45:30 +0000</pubDate>
       <category>#DataBreach</category>
       <description>Zoho confirmed a data breach after attackers gained unauthorized access to internal employee accounts. Specific details regarding the scope of affected customer data remain under investigation. Impact: Global users and enterprise customers of Zoho services may face potential exposure depending on the extent of the internal compromise.</description>
-    </item>
-    <item>
-      <title>#DataBreach | Italian Luxury Brand Brunello Cucinelli Confirms Data Theft</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-italian-luxury-brand-brunello-cucinelli.html</guid>
-      <pubDate>Thu, 31 Dec 2026 14:37:00 +0000</pubDate>
-      <category>#DataBreach</category>
-      <description>Luxury fashion house Brunello Cucinelli confirmed data theft and a ransom demand on December 30, following an earlier industry-wide claim. Impact: Global customers and retail partners of the luxury brand may be impacted if personal or business data was compromised.</description>
     </item>
   </channel>
 </rss>

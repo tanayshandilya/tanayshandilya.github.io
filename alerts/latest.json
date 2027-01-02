@@ -1,34 +1,60 @@
 {
-  "slug": "2027-01-02-ransomware-gang-leaks-files-from-french-case",
-  "headline": "Ransomware Gang Leaks Files From French Case Against Telegram Founder",
-  "category": "data_breach",
-  "hashtag": "#DataBreach",
-  "severity": "medium",
+  "slug": "2027-01-02-looking-back-at-the-major-cybersecurity-and",
+  "headline": "Looking back at the major cybersecurity and cyberattack stories of 2026",
+  "category": "cyber_attack",
+  "hashtag": "#CyberAttack",
+  "severity": "info",
   "india_relevant": false,
   "reported_date": "Jan 2, 2027",
-  "published_iso": "2027-01-02T14:59:23+00:00",
-  "published_at_iso": "2027-01-02T17:00:29.909272+00:00",
+  "published_iso": "2027-01-02T15:11:21+00:00",
+  "published_at_iso": "2027-01-02T17:00:47.047936+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
-  "source_name": "Security Affairs",
-  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case.png",
+  "source_name": "BleepingComputer",
+  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and.png",
   "slide_count": 6,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2027-01-02-ransomware-gang-leaks-files-from-french-case-slide-6.png"
+    "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-6.png"
   ],
-  "whatsapp_caption": "🔓 *#DataBreach | Ransomware Gang Leaks Files From French Case Against Telegram Founder*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* The Anubis ransomware group leaked documents purporting to be part of the French criminal case file against Telegram founder Pavel Durov.\n\n👥 *Who should care:* Global users tracking high-profile legal developments or privacy matters may follow these unverified disclosures.\n\n🔎 *Why this matters:* Publicly released ransomware leak site documents are often partially redacted, outdated, or selectively framed to maximize psychological impact. Treating such dumps…\n\n⚡ *What this actually means:* The leak involves external legal case files, not Telegram's platform infrastructure or user account data.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Avoid sharing or amplifying unverified document leaks from ransomware sites.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-ransomware-gang-leaks-files-from-french-case.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-02T17:00:55.801870+00:00",
+  "whatsapp_caption": "⚠️ *#CyberAttack | Looking back at the major cybersecurity and cyberattack stories of 2026*\n_🗓 Jan 2, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* BleepingComputer published a year-in-review summary highlighting the biggest cybersecurity and cyberattack stories of 2026.\n\n👥 *Who should care:* Technology professionals and general readers interested in digital security trends can review past developments.\n\n🔎 *Why this matters:* Retrospective summaries underscore how recurring vulnerabilities and persistence techniques continue to dominate the threat landscape year after year, illustrating…\n\n⚡ *What this actually means:* This piece is strictly a retrospective summary of past events from 2026 and contains no new threat alerts or active exploits.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not mistake historical summaries for active security advisories requiring immediate patching.\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-02T17:01:11.771039+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 3,
+  "unposted_count": 4,
   "unposted_items": [
+    {
+      "slug": "2027-01-02-looking-back-at-the-major-cybersecurity-and",
+      "headline": "Looking back at the major cybersecurity and cyberattack stories of 2026",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "info",
+      "india_relevant": false,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T15:11:21+00:00",
+      "published_at_iso": "2027-01-02T17:00:47.047936+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "BleepingComputer",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Looking back at the major cybersecurity and cyberattack stories of 2026*\n_🗓 Jan 2, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* BleepingComputer published a year-in-review summary highlighting the biggest cybersecurity and cyberattack stories of 2026.\n\n👥 *Who should care:* Technology professionals and general readers interested in digital security trends can review past developments.\n\n🔎 *Why this matters:* Retrospective summaries underscore how recurring vulnerabilities and persistence techniques continue to dominate the threat landscape year after year, illustrating…\n\n⚡ *What this actually means:* This piece is strictly a retrospective summary of past events from 2026 and contains no new threat alerts or active exploits.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not mistake historical summaries for active security advisories requiring immediate patching.\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-02-ransomware-gang-leaks-files-from-french-case",
       "headline": "Ransomware Gang Leaks Files From French Case Against Telegram Founder",
@@ -109,6 +135,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2027-01-02-looking-back-at-the-major-cybersecurity-and",
+      "headline": "Looking back at the major cybersecurity and cyberattack stories of 2026",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "info",
+      "india_relevant": false,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T15:11:21+00:00",
+      "published_at_iso": "2027-01-02T17:00:47.047936+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "BleepingComputer",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-looking-back-at-the-major-cybersecurity-and-slide-6.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Looking back at the major cybersecurity and cyberattack stories of 2026*\n_🗓 Jan 2, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* BleepingComputer published a year-in-review summary highlighting the biggest cybersecurity and cyberattack stories of 2026.\n\n👥 *Who should care:* Technology professionals and general readers interested in digital security trends can review past developments.\n\n🔎 *Why this matters:* Retrospective summaries underscore how recurring vulnerabilities and persistence techniques continue to dominate the threat landscape year after year, illustrating…\n\n⚡ *What this actually means:* This piece is strictly a retrospective summary of past events from 2026 and contains no new threat alerts or active exploits.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not mistake historical summaries for active security advisories requiring immediate patching.\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-looking-back-at-the-major-cybersecurity-and.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-02-ransomware-gang-leaks-files-from-french-case",
       "headline": "Ransomware Gang Leaks Files From French Case Against Telegram Founder",
@@ -868,32 +920,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats-slide-6.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | Indian banks see rising wave of cyber threats*\n_🗓 Dec 30, 2026 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Recent reports say Indian banks are facing a surge in cyber threat activity, though no concrete breach has been confirmed.\n\n👥 *Who should care:* Bank customers and financial institutions across India could be indirectly affected.\n\n🔎 *Why this matters:* The reported surge matters because it signals that threat actors are actively probing banks and their customers, exploiting gaps in authentication and user vigilance.…\n\n🛡 *What to do now:*\n- Enable multi‑factor authentication on all banking apps\n- Verify URLs before logging in\n- Report suspicious messages to your bank\n\n⛔ *Avoid:* Do not share OTPs or passwords with anyone\n\n📖 *Full breakdown & verified sources (The 420.in):*\nhttps://tanayshandilya.github.io/posts/2026-12-30-indian-banks-see-rising-wave-of-cyber-threats.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2027-01-01-maharashtra-cyber-arrests-student-over-alleged",
-      "headline": "Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach",
-      "category": "data_breach",
-      "hashtag": "#DataBreach",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Jan 1, 2027",
-      "published_iso": "2027-01-01T13:31:05+00:00",
-      "published_at_iso": "2027-01-01T15:34:01.421654+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T15:57:34.002902+00:00",
-      "source_name": "The New Indian Express",
-      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-maharashtra-cyber-arrests-student-over-alleged-slide-6.png"
-      ],
-      "whatsapp_caption": "🔓 *#DataBreach | Maharashtra Cyber Arrests Student Over Alleged SBI Data Breach*\n_🗓 Jan 1, 2027 · Severity: HIGH · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Maharashtra Cyber officials arrested a Madhya Pradesh student in connection with an alleged State Bank of India data breach.\n\n👥 *Who should care:* Bank customers in India could be affected if compromised financial data leads to unauthorized account access.\n\n🔎 *Why this matters:* The rapid apprehension of a suspect highlights the growing coordination and tracking capabilities of specialized state cyber units in India. However, an arrest does…\n\n⚡ *What this actually means:* Apprehending a suspect is a major enforcement step, but exposed data may already persist elsewhere, requiring ongoing personal vigilance.\n\n🛡 *What to do now:*\n- Review online banking statements for unauthorized transactions\n- Enable instant transaction alerts on all bank accounts\n- Report suspicious financial activity to cybercrime.gov.in\n\n⛔ *Avoid:* Do not click on unverified SMS links claiming to offer breach compensation\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-maharashtra-cyber-arrests-student-over-alleged.html\n_— Tanay Shandilya_"
     }
   ]
 }

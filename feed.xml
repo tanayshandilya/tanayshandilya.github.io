@@ -110,6 +110,14 @@
       <description>A server glitch at the Bank of Maharashtra caused government employees' salary accounts to reflect a zero balance. Impact: Government employees in India holding salary accounts with the Bank of Maharashtra may experience temporary balance display errors.</description>
     </item>
     <item>
+      <title>#ScamAlert | Calcutta High Court Warns As Cybercriminals Refine Digital Arrest Scams</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-calcutta-high-court-warns-as-cybercriminals.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-calcutta-high-court-warns-as-cybercriminals.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:53:06 +0000</pubDate>
+      <category>#ScamAlert</category>
+      <description>The Calcutta High Court refused to free a convict serving a life term and issued a sharp warning that cybercriminals are learning from past mistakes and refining digital arrest extortion scams. Impact: Individuals and families across India face ongoing exposure to high-pressure video call extortion tactics impersonating law enforcement.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 10:30:44 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>Security advisories confirm that CVE-2026-149566, an authenticated command-injection flaw in VMware vCenter, is actively exploited in the wild. Impact: Enterprise IT environments and cloud administrators managing vCenter infrastructure across India and globally could be affected.</description>
-    </item>
-    <item>
-      <title>#DataBreach | Zoho Customer Data Copied After Employee Social Engineering Attack</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-zoho-customer-data-copied-after-employee-social.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-zoho-customer-data-copied-after-employee-social.html</guid>
-      <pubDate>Thu, 31 Dec 2026 10:11:07 +0000</pubDate>
-      <category>#DataBreach</category>
-      <description>Hackers used social engineering to compromise two employee accounts, allowing them to copy customer information from Zoho's internal systems. Impact: Zoho customers worldwide, including businesses and professionals in India using the platform, could face targeted phishing.</description>
     </item>
   </channel>
 </rss>

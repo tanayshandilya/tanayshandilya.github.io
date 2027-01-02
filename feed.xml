@@ -126,6 +126,14 @@
       <description>Recent crime reports highlight threat actors abusing legitimate remote support tools, wallet upgrade issues costing millions, and AI-driven ransomware. Impact: Global organizations and digital wallet users may face emerging risks from abused enterprise software and flawed upgrades.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-changing-the-economics-of-agentic-cybersecurity.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-changing-the-economics-of-agentic-cybersecurity.html</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with… Impact: Users and organizations running the named software or device.</description>
+    </item>
+    <item>
       <title>#CyberAttack | RBI Flags Emerging Cyberattack Risks Facing India's Banking System</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-rbi-flags-emerging-cyberattack-risks-facing.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 07:53:00 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack. Impact: ICICI Bank mobile application users in India attempting to access online banking services during the disruption.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Jio Payments Bank Confirms Recent Cyber Incident Brought No Material Impact</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-jio-payments-bank-confirms-recent-cyber.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-jio-payments-bank-confirms-recent-cyber.html</guid>
-      <pubDate>Thu, 31 Dec 2026 06:07:51 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Jio Financial Services disclosed a cyber incident affecting Jio Payments Bank, assuring stakeholders that operations faced no material impact. Impact: Customers and users of Jio Payments Bank in India experience no direct disruption or data loss based on current company disclosures.</description>
     </item>
   </channel>
 </rss>

@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#TechAdvisory | CERT-In Issues Security Advisory for Windows and Adobe Users</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html</guid>
+      <pubDate>Sat, 02 Jan 2027 05:53:28 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>CERT-In published a technical advisory warning Adobe and Windows users about potential security vulnerabilities in their software. Impact: Desktop users and organizations in India running unpatched Adobe or Windows versions could be exposed.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 02:40:54 +0000</pubDate>
       <category>#ScamAlert</category>
       <description>Investigators uncovered an ₹8,096 crore cryptocurrency trail tied to an extensive cyber fraud economy operating across India. Impact: Digital banking users, crypto investors, and everyday citizens across India risk falling victim to these large-scale syndicates.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | Over five crore rupees siphoned from bank customers in cyber fraud</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-over-five-crore-rupees-siphoned-from-bank.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-over-five-crore-rupees-siphoned-from-bank.html</guid>
-      <pubDate>Thu, 31 Dec 2026 01:56:35 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>Fraudsters siphoned ₹5.22 crore from 67 Bank of India customers, prompting an active investigation into the large-scale digital financial scam. Impact: Bank customers and account holders in India dealing with unauthorized fund transfers could be directly affected.</description>
     </item>
   </channel>
 </rss>

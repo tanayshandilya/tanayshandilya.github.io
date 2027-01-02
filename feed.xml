@@ -22,6 +22,14 @@
       <description>Maharashtra Cyber officials arrested a Madhya Pradesh student in connection with an alleged State Bank of India data breach. Impact: Bank customers in India could be affected if compromised financial data leads to unauthorized account access.</description>
     </item>
     <item>
+      <title>#AIRisk | Why Autonomous Pentesting Is Shifting Focus from Vulnerability Counts to Proofs</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-why-autonomous-pentesting-is-shifting-focus.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-why-autonomous-pentesting-is-shifting-focus.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:30:00 +0000</pubDate>
+      <category>#AIRisk</category>
+      <description>Autonomous penetration testing has evolved as enterprises look beyond static vulnerability counts to verify real-world exploit paths. Impact: Security teams managing rapid software release cycles face changing evaluation standards.</description>
+    </item>
+    <item>
       <title>#AIRisk | ProjectDiscovery AI Agents Accidentally Push Credential-Stealing Code into Templates</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-projectdiscovery-ai-agents-accidentally-push.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-projectdiscovery-ai-agents-accidentally-push.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 15:07:26 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>Ubiquiti released updates fixing ten UniFi OS flaws, including a critical CVE‑2026‑162355 that could bypass authentication and expose data. Impact: Owners of UniFi routers, gateways, or firewalls in India may be exposed until they apply the update.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | Bank of India Cyber Fraud Drains Over Rs 5 Crore</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-bank-of-india-cyber-fraud-drains-over-rs-5-crore.html</guid>
-      <pubDate>Wed, 30 Dec 2026 12:55:28 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>Fraudsters siphoned Rs 5.22 crore from 67 Bank of India accounts, bypassing standard one-time password verification mechanisms. Impact: Bank of India account holders in India could face unexpected financial losses through unauthorized account drainage.</description>
     </item>
   </channel>
 </rss>

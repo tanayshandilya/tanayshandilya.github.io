@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html</guid>
+      <pubDate>Fri, 01 Jan 2027 18:53:42 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Security researchers have detailed Linux/VC2, a stealthy IoT botnet targeting routers, IP cameras, DVRs, and small Linux servers with DDoS and proxy capabilities. Impact: Device owners and network operators in India and globally risk having their hardware hijacked for malicious traffic routing.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India Unveils 2027 Strategic AI Action Plan</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-unveils-2027-strategic-ai-action-plan.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 18:30:00 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>A Singapore nonprofit offering HIV prevention and treatment received a ransom demand from hackers claiming access to its testing registration system. Impact: Clients and registered users of the Singapore HIV testing registration system could face sensitive data exposure.</description>
-    </item>
-    <item>
-      <title>#AIRisk | RBI Survey Reveals 70 Percent of Financial Institutions Face AI Attacks</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-rbi-survey-reveals-70-percent-of-financial.html</guid>
-      <pubDate>Wed, 30 Dec 2026 18:28:13 +0000</pubDate>
-      <category>#AIRisk</category>
-      <description>A recent Reserve Bank of India survey revealed that 70 percent of surveyed banks and NBFCs detected AI attack attempts, with actual deepfake financial losses reported. Impact: Financial institutions and customers across India face heightened risks of sophisticated AI-driven impersonation and fraud.</description>
     </item>
   </channel>
 </rss>

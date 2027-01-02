@@ -1,35 +1,62 @@
 {
-  "slug": "2027-01-01-cisa-warns-active-exploitation-of-critical",
-  "headline": "CISA warns active exploitation of critical HaloPSA authentication bypass flaw",
-  "category": "tech_advisory",
-  "hashtag": "#TechAdvisory",
-  "severity": "critical",
+  "slug": "2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras",
+  "headline": "Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse",
+  "category": "cyber_attack",
+  "hashtag": "#CyberAttack",
+  "severity": "high",
   "india_relevant": true,
   "reported_date": "Jan 1, 2027",
-  "published_iso": "2027-01-01T18:29:07+00:00",
-  "published_at_iso": "2027-01-02T03:39:12.412746+00:00",
+  "published_iso": "2027-01-01T18:53:42+00:00",
+  "published_at_iso": "2027-01-02T03:39:27.654299+00:00",
   "whatsapp_posted": false,
   "whatsapp_posted_at": "",
   "source_name": "Security Affairs",
-  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-cisa-warns-active-exploitation-of-critical.html",
-  "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical.png",
+  "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html",
+  "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.png",
   "slide_count": 7,
   "slide_urls": [
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-1.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-2.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-3.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-4.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-5.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-6.png",
-    "https://tanayshandilya.github.io/cards/2027-01-01-cisa-warns-active-exploitation-of-critical-slide-7.png"
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-1.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-2.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-3.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-4.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-5.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-6.png",
+    "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-7.png"
   ],
-  "whatsapp_caption": "🛠️ *#TechAdvisory | CISA warns active exploitation of critical HaloPSA authentication bypass flaw*\n_🗓 Jan 1, 2027 · Severity: CRITICAL · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* U.S. CISA added a critical HaloPSA authentication bypass flaw, tracked as `CVE-2026-160777`, to its Known Exploited Vulnerabilities catalog following active exploitation.\n\n👥 *Who should care:* Enterprise IT teams and organizations using vulnerable HaloPSA platforms globally face potential unauthorized database access and admin account creation.\n\n🔎 *Why this matters:* Professional services automation platforms sit at the nerve center of enterprise IT operations, holding vast amounts of client and internal ticketing data. When an…\n\n⚡ *What this actually means:* Attackers can bypass perimeter defenses if the vulnerable endpoint is exposed or reachable via compromised web application routing.\n\n🛡 *What to do now:*\n- Upgrade HaloPSA to version 2.250.115 or later immediately\n- Review API access logs for unauthorized admin accounts\n- Restrict public internet exposure of ticketing API endpoints\n\n⛔ *Avoid:* Do not leave outdated HaloPSA instances connected without network restrictions\n\n🧑‍💻 *Technical note:* `CVE-2026-160777` (CVSS 9.8)\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-cisa-warns-active-exploitation-of-critical.html\n_— Tanay Shandilya_",
-  "generated_at": "2027-01-02T03:39:41.583893+00:00",
+  "whatsapp_caption": "⚠️ *#CyberAttack | Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse*\n_🗓 Jan 1, 2027 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Security researchers have detailed Linux/VC2, a stealthy IoT botnet targeting routers, IP cameras, DVRs, and small Linux servers with DDoS and proxy capabilities.\n\n👥 *Who should care:* Device owners and network operators in India and globally risk having their hardware hijacked for malicious traffic routing.\n\n🔎 *Why this matters:* The integration of proxy abuse alongside traditional DDoS functionality highlights a shift toward monetization and persistence over pure disruption. When compromised…\n\n⚡ *What this actually means:* The malware specifically targets Linux-based infrastructure devices like routers, cameras, and servers, not typical closed-ecosystem smart bulbs or appliances.\n\n🛡 *What to do now:*\n- Change default administrative credentials on all routers and cameras.\n- Disable remote management access from the public internet.\n- Apply the latest firmware updates provided by device manufacturers.\n\n⛔ *Avoid:* Do not leave default usernames and passwords active on network devices.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html\n_— Tanay Shandilya_",
+  "generated_at": "2027-01-02T03:39:59.080239+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 5,
+  "unposted_count": 6,
   "unposted_items": [
+    {
+      "slug": "2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras",
+      "headline": "Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T18:53:42+00:00",
+      "published_at_iso": "2027-01-02T03:39:27.654299+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Security Affairs",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.png",
+      "slide_count": 7,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-6.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-7.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse*\n_🗓 Jan 1, 2027 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Security researchers have detailed Linux/VC2, a stealthy IoT botnet targeting routers, IP cameras, DVRs, and small Linux servers with DDoS and proxy capabilities.\n\n👥 *Who should care:* Device owners and network operators in India and globally risk having their hardware hijacked for malicious traffic routing.\n\n🔎 *Why this matters:* The integration of proxy abuse alongside traditional DDoS functionality highlights a shift toward monetization and persistence over pure disruption. When compromised…\n\n⚡ *What this actually means:* The malware specifically targets Linux-based infrastructure devices like routers, cameras, and servers, not typical closed-ecosystem smart bulbs or appliances.\n\n🛡 *What to do now:*\n- Change default administrative credentials on all routers and cameras.\n- Disable remote management access from the public internet.\n- Apply the latest firmware updates provided by device manufacturers.\n\n⛔ *Avoid:* Do not leave default usernames and passwords active on network devices.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-cisa-warns-active-exploitation-of-critical",
       "headline": "CISA warns active exploitation of critical HaloPSA authentication bypass flaw",
@@ -163,6 +190,33 @@
     }
   ],
   "items": [
+    {
+      "slug": "2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras",
+      "headline": "Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T18:53:42+00:00",
+      "published_at_iso": "2027-01-02T03:39:27.654299+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Security Affairs",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.png",
+      "slide_count": 7,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-6.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras-slide-7.png"
+      ],
+      "whatsapp_caption": "⚠️ *#CyberAttack | Linux/VC2 IoT Botnet Targets Routers and Cameras for Proxy Abuse*\n_🗓 Jan 1, 2027 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Security researchers have detailed Linux/VC2, a stealthy IoT botnet targeting routers, IP cameras, DVRs, and small Linux servers with DDoS and proxy capabilities.\n\n👥 *Who should care:* Device owners and network operators in India and globally risk having their hardware hijacked for malicious traffic routing.\n\n🔎 *Why this matters:* The integration of proxy abuse alongside traditional DDoS functionality highlights a shift toward monetization and persistence over pure disruption. When compromised…\n\n⚡ *What this actually means:* The malware specifically targets Linux-based infrastructure devices like routers, cameras, and servers, not typical closed-ecosystem smart bulbs or appliances.\n\n🛡 *What to do now:*\n- Change default administrative credentials on all routers and cameras.\n- Disable remote management access from the public internet.\n- Apply the latest firmware updates provided by device manufacturers.\n\n⛔ *Avoid:* Do not leave default usernames and passwords active on network devices.\n\n📖 *Full breakdown & verified sources (Security Affairs):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-linuxvc2-iot-botnet-targets-routers-and-cameras.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-cisa-warns-active-exploitation-of-critical",
       "headline": "CISA warns active exploitation of critical HaloPSA authentication bypass flaw",
@@ -922,32 +976,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-31-major-indian-banks-face-disruptions-in-digital-slide-6.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | Major Indian Banks Face Disruptions in Digital Banking Services*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers.\n\n👥 *Who should care:* Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.\n\n🔎 *Why this matters:* Service outages highlight the operational dependency on digital-first banking systems and the friction consumers face when backup channels are unavailable. While…\n\n⚡ *What this actually means:* Outages are typically technical glitches or infrastructure failures rather than data breaches or unauthorized access to customer funds.\n\n🛡 *What to do now:*\n- Wait for service restoration before retrying failed payments.\n- Verify account statements before initiating duplicate transfers.\n- Monitor official bank channels for operational status updates.\n\n⛔ *Avoid:* Do not repeatedly click pay or retry failed transactions immediately.\n\n📖 *Full breakdown & verified sources (Rediff.com):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-major-indian-banks-face-disruptions-in-digital.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-31-european-banks-restrict-online-services-amid",
-      "headline": "European Banks Restrict Online Services Amid Surge in Cyberattacks",
-      "category": "cyber_attack",
-      "hashtag": "#CyberAttack",
-      "severity": "high",
-      "india_relevant": false,
-      "reported_date": "Dec 31, 2026",
-      "published_iso": "2026-12-31T11:00:00+00:00",
-      "published_at_iso": "2026-12-31T15:02:19.050352+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T07:57:42.107790+00:00",
-      "source_name": "The Record",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-european-banks-restrict-online-services-amid-slide-6.png"
-      ],
-      "whatsapp_caption": "⚠️ *#CyberAttack | European Banks Restrict Online Services Amid Surge in Cyberattacks*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: ROUTINE · Relevance: GENERAL AWARENESS · Global_\n\n> *Quick summary:* At least 18 banks in six European countries restricted online services over two weeks due to security breaches and AI-driven disruption concerns.\n\n👥 *Who should care:* International customers and global travelers relying on European financial portals may experience temporary online banking access issues.\n\n🔎 *Why this matters:* These widespread shutdowns highlight a fundamental tension in modern digital banking: the trade-off between continuous availability and aggressive risk containment.…\n\n⚡ *What this actually means:* These are localized precautionary shutdowns and breach responses implemented by specific European financial institutions to harden their defenses.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or assume all global banking systems are compromised.\n\n📖 *Full breakdown & verified sources (The Record):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html\n_— Tanay Shandilya_"
     }
   ]
 }

@@ -190,6 +190,14 @@
       <description>At least 18 banks in six European countries restricted online services over two weeks due to security breaches and AI-driven disruption concerns. Impact: International customers and global travelers relying on European financial portals may experience temporary online banking access issues.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Active exploitation hits VMware vCenter sendmail workflow flaw</title>
+      <link>https://tanayshandilya.github.io/posts/2026-12-31-active-exploitation-hits-vmware-vcenter.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-active-exploitation-hits-vmware-vcenter.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:30:44 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>Security advisories confirm that CVE-2026-149566, an authenticated command-injection flaw in VMware vCenter, is actively exploited in the wild. Impact: Enterprise IT environments and cloud administrators managing vCenter infrastructure across India and globally could be affected.</description>
+    </item>
+    <item>
       <title>#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors</title>
       <link>https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 21:00:00 +0000</pubDate>
       <category>#AIRisk</category>
       <description>Microsoft outlined how its Perception and Defender security platforms apply new agentic defenses against emerging AI-powered threats reported by its threat intelligence team. Impact: Enterprise IT and security teams tracking advanced Microsoft security capabilities may need to review their defensive posture.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Massive Cyber Fraud Siphones Rs 5.22 Crore from Bank Accounts</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-massive-cyber-fraud-siphones-rs-522-crore-from.html</guid>
-      <pubDate>Wed, 30 Dec 2026 19:00:52 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>A massive cyber fraud resulted in Rs 5.22 crore being siphoned off from 67 bank accounts. Impact: Bank customers and account holders in India face potential risks from unauthorized financial transactions.</description>
     </item>
   </channel>
 </rss>

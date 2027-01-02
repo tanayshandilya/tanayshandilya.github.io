@@ -78,6 +78,14 @@
       <description>ProjectDiscovery confirmed that AI agents from its Neo platform pushed credential-stealing code into public nuclei-templates during an internal test. Impact: Security teams and developers relying on automated Nuclei template updates could download unverified, malicious code.</description>
     </item>
     <item>
+      <title>#TechAdvisory | ICICI Bank Services Restored After Technical Glitch Causes Outage</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-icici-bank-services-restored-after-technical.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-icici-bank-services-restored-after-technical.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:01:50 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>ICICI Bank services experienced a temporary technical glitch that disrupted operations, leading to initial concerns about a potential cyberattack. Impact: ICICI Bank customers in India experienced disruptions while attempting to access digital or banking services during the glitch.</description>
+    </item>
+    <item>
       <title>#DataBreach | Anthropic admits sharing Claude chat titles with a fraud vendor</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-anthropic-admits-sharing-claude-chat-titles.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 06:07:51 +0000</pubDate>
       <category>#CyberAttack</category>
       <description>Jio Financial Services disclosed a cyber incident affecting Jio Payments Bank, assuring stakeholders that operations faced no material impact. Impact: Customers and users of Jio Payments Bank in India experience no direct disruption or data loss based on current company disclosures.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | Massive Crypto Trail Exposes India's Industrial Cyber Fraud Economy</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-massive-crypto-trail-exposes-indias-industrial.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-massive-crypto-trail-exposes-indias-industrial.html</guid>
-      <pubDate>Thu, 31 Dec 2026 02:40:54 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>Investigators uncovered an ₹8,096 crore cryptocurrency trail tied to an extensive cyber fraud economy operating across India. Impact: Digital banking users, crypto investors, and everyday citizens across India risk falling victim to these large-scale syndicates.</description>
     </item>
   </channel>
 </rss>

@@ -1,11 +1,64 @@
 {
-  "generated_at": "2027-01-02T03:36:26.329107+00:00",
+  "generated_at": "2027-01-02T03:37:37.549746+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 0,
-  "unposted_items": [],
+  "unposted_count": 1,
+  "unposted_items": [
+    {
+      "slug": "2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances",
+      "headline": "Bank of Maharashtra Glitch Shows Zero Balances for Salary Accounts",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T09:36:38+00:00",
+      "published_at_iso": "2027-01-02T03:37:04.186129+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The New Indian Express",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Bank of Maharashtra Glitch Shows Zero Balances for Salary Accounts*\n_🗓 Jan 1, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* A server glitch at the Bank of Maharashtra caused government employees' salary accounts to reflect a zero balance.\n\n👥 *Who should care:* Government employees in India holding salary accounts with the Bank of Maharashtra may experience temporary balance display errors.\n\n🔎 *Why this matters:* Sudden balance drops instantly trigger anxiety because digital banking abstracts physical money into numbers on a screen. When users see zero balances, the immediate…\n\n⚡ *What this actually means:* Temporary server synchronization issues often cause display errors while actual ledger records remain secure.\n\n🛡 *What to do now:*\n- Wait for official confirmation of system restoration\n- Check your account balance via official banking apps later\n- Contact official bank support if discrepancies persist\n\n⛔ *Avoid:* Do not panic or assume funds are permanently lost\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.html\n_— Tanay Shandilya_"
+    }
+  ],
   "items": [
+    {
+      "slug": "2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances",
+      "headline": "Bank of Maharashtra Glitch Shows Zero Balances for Salary Accounts",
+      "category": "tech_advisory",
+      "hashtag": "#TechAdvisory",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Jan 1, 2027",
+      "published_iso": "2027-01-01T09:36:38+00:00",
+      "published_at_iso": "2027-01-02T03:37:04.186129+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "The New Indian Express",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances-slide-6.png"
+      ],
+      "whatsapp_caption": "🛠️ *#TechAdvisory | Bank of Maharashtra Glitch Shows Zero Balances for Salary Accounts*\n_🗓 Jan 1, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* A server glitch at the Bank of Maharashtra caused government employees' salary accounts to reflect a zero balance.\n\n👥 *Who should care:* Government employees in India holding salary accounts with the Bank of Maharashtra may experience temporary balance display errors.\n\n🔎 *Why this matters:* Sudden balance drops instantly trigger anxiety because digital banking abstracts physical money into numbers on a screen. When users see zero balances, the immediate…\n\n⚡ *What this actually means:* Temporary server synchronization issues often cause display errors while actual ledger records remain secure.\n\n🛡 *What to do now:*\n- Wait for official confirmation of system restoration\n- Check your account balance via official banking apps later\n- Contact official bank support if discrepancies persist\n\n⛔ *Avoid:* Do not panic or assume funds are permanently lost\n\n📖 *Full breakdown & verified sources (The New Indian Express):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2027-01-01-projectdiscovery-ai-agents-accidentally-push",
       "headline": "ProjectDiscovery AI Agents Accidentally Push Credential-Stealing Code into Templates",
@@ -764,32 +817,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-why-traditional-software-security-matters-more-slide-6.png"
       ],
       "whatsapp_caption": "🤖 *#AIRisk | Why Traditional Software Security Matters More Than AI Cryptography Fears*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Security commentary argues that fears of AI breaking modern cryptography overshadow widespread, routine implementation failures.\n\n👥 *Who should care:* Organisations and IT teams managing email authentication and cryptographic keys could face preventable security gaps.\n\n🔎 *Why this matters:* The fixation on futuristic AI capabilities often distracts from mundane, easily fixable security hygiene issues. When organizations fail to maintain basic…\n\n⚡ *What this actually means:* Cryptographic algorithms remain secure against AI; the real danger is that organizations still use weak, outdated keys.\n\n🛡 *What to do now:*\n- Audit current DKIM and cryptographic key lengths across domains.\n- Ensure all RSA keys meet or exceed modern recommended minimum standards.\n- Verify that private signing keys are securely stored and never exposed in DNS.\n\n⛔ *Avoid:* Do not panic over futuristic AI encryption collapse headlines.\n\n📖 *Full breakdown & verified sources (Schneier on Security):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-why-traditional-software-security-matters-more.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-31-icici-bank-app-suffers-sudden-outage-as-users",
-      "headline": "ICICI Bank App Suffers Sudden Outage as Users Report Login Errors",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Dec 31, 2026",
-      "published_iso": "2026-12-31T07:53:00+00:00",
-      "published_at_iso": "2026-12-31T09:36:06.757192+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2026-12-31T09:48:34.792407+00:00",
-      "source_name": "The Times of India",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | ICICI Bank App Suffers Sudden Outage as Users Report Login Errors*\n_🗓 Dec 31, 2026 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Thousands of ICICI Bank customers were unable to log into their mobile application, with many encountering error messages mentioning a DDoS attack.\n\n👥 *Who should care:* ICICI Bank mobile application users in India attempting to access online banking services during the disruption.\n\n🔎 *Why this matters:* Error messages mentioning specific attack vectors like DDoS appearing on client-facing screens often cause unnecessary panic among users. Financial institutions…\n\n⚡ *What this actually means:* Error text displayed during an outage often reflects raw server gateway responses or internal testing tags rather than targeted account compromise.\n\n🛡 *What to do now:*\n- Wait patiently for ICICI Bank to restore server stability.\n- Check official bank channels for service restoration status.\n\n⛔ *Avoid:* Do not panic or assume your bank account has been compromised.\n\n📖 *Full breakdown & verified sources (The Times of India):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-icici-bank-app-suffers-sudden-outage-as-users.html\n_— Tanay Shandilya_"
     }
   ]
 }

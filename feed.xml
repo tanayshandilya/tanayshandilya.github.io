@@ -30,6 +30,14 @@
       <description>Anthropic confirmed that it unintentionally transmitted user chat, project, and artifact titles to third-party fraud platform Sift for over two years. Impact: Claude users worldwide who created chats, projects, or artifacts over a two-and-a-half-year period may have had their titles shared.</description>
     </item>
     <item>
+      <title>#TechAdvisory | Bank of Maharashtra Glitch Shows Zero Balances for Salary Accounts</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-bank-of-maharashtra-glitch-shows-zero-balances.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:36:38 +0000</pubDate>
+      <category>#TechAdvisory</category>
+      <description>A server glitch at the Bank of Maharashtra caused government employees' salary accounts to reflect a zero balance. Impact: Government employees in India holding salary accounts with the Bank of Maharashtra may experience temporary balance display errors.</description>
+    </item>
+    <item>
       <title>#PolicyUpdate | India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Wed, 30 Dec 2026 12:35:30 +0000</pubDate>
       <category>#PolicyUpdate</category>
       <description>The Reserve Bank of India issued a public advisory stating that emerging AI tools and cyber threats pose a systemic risk to the country's financial sector. Impact: Banks, payment processors, fintech companies and their customers could feel the impact.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | Hackers shift focus from user OTPs to bank infrastructure targets</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-30-hackers-shift-focus-from-user-otps-to-bank.html</guid>
-      <pubDate>Wed, 30 Dec 2026 12:08:00 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>Security observations indicate that attackers are increasingly looking past user-level OTP interception to target institutional banking infrastructure directly. Impact: Digital banking users across India could face broader institutional security challenges as threat actor tactics evolve.</description>
     </item>
   </channel>
 </rss>

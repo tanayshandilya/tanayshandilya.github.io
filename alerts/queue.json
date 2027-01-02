@@ -1,37 +1,10 @@
 {
-  "generated_at": "2027-01-02T07:33:40.881073+00:00",
+  "generated_at": "2027-01-02T07:34:09.346458+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2027-01-02-cert-in-issues-security-advisory-for-windows",
-      "headline": "CERT-In Issues Security Advisory for Windows and Adobe Users",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Jan 2, 2027",
-      "published_iso": "2027-01-02T05:53:28+00:00",
-      "published_at_iso": "2027-01-02T06:49:29.053511+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "Dailyhunt",
-      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | CERT-In Issues Security Advisory for Windows and Adobe Users*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* CERT-In published a technical advisory warning Adobe and Windows users about potential security vulnerabilities in their software.\n\n👥 *Who should care:* Desktop users and organizations in India running unpatched Adobe or Windows versions could be exposed.\n\n🔎 *Why this matters:* Advisories of this nature highlight the ongoing challenge of maintaining baseline hygiene across massive enterprise and consumer software ecosystems. Many security…\n\n⚡ *What this actually means:* Advisories are proactive warnings about identified software flaws, not confirmation that an active breach or widespread exploit is underway.\n\n🛡 *What to do now:*\n- Enable automatic updates on Windows operating systems\n- Update Adobe applications to the latest stable versions\n- Verify software updates come only from official vendor channels\n\n⛔ *Avoid:* Do not panic or download patches from unverified third-party forums\n\n📖 *Full breakdown & verified sources (Dailyhunt):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2026-12-30-princess-cruises-customers-targeted-by",
@@ -122,8 +95,8 @@
       "reported_date": "Jan 2, 2027",
       "published_iso": "2027-01-02T05:53:28+00:00",
       "published_at_iso": "2027-01-02T06:49:29.053511+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2027-01-02T07:34:00.360487+00:00",
       "source_name": "Dailyhunt",
       "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-cert-in-issues-security-advisory-for-windows.html",
       "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-cert-in-issues-security-advisory-for-windows.png",

@@ -1,10 +1,36 @@
 {
-  "generated_at": "2027-01-02T03:42:24.915194+00:00",
+  "generated_at": "2027-01-02T03:43:02.895736+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 10,
+  "unposted_count": 11,
   "unposted_items": [
+    {
+      "slug": "2026-12-31-zoho-customer-data-copied-after-employee-social",
+      "headline": "Zoho Customer Data Copied After Employee Social Engineering Attack",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T10:11:07+00:00",
+      "published_at_iso": "2027-01-02T03:42:34.376720+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "SecurityWeek",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-zoho-customer-data-copied-after-employee-social.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Zoho Customer Data Copied After Employee Social Engineering Attack*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Hackers used social engineering to compromise two employee accounts, allowing them to copy customer information from Zoho's internal systems.\n\n👥 *Who should care:* Zoho customers worldwide, including businesses and professionals in India using the platform, could face targeted phishing.\n\n🔎 *Why this matters:* This incident highlights how credential theft via human manipulation remains one of the most effective bypasses for modern security architectures. Even robust…\n\n⚡ *What this actually means:* The breach stemmed from social engineering targeting specific employee accounts, not a flaw in Zoho's core software infrastructure.\n\n🛡 *What to do now:*\n- Watch out for targeted phishing emails referencing Zoho\n- Verify unexpected requests for account credentials carefully\n- Review official Zoho security updates for further instructions\n\n⛔ *Avoid:* Do not click links in unsolicited messages claiming to be from Zoho\n\n📖 *Full breakdown & verified sources (SecurityWeek):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zoho-customer-data-copied-after-employee-social.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-jio-payments-bank-reports-363-crore-theft-in",
       "headline": "Jio Payments Bank reports ₹3.63 crore theft in cyberattack",
@@ -270,6 +296,32 @@
     }
   ],
   "items": [
+    {
+      "slug": "2026-12-31-zoho-customer-data-copied-after-employee-social",
+      "headline": "Zoho Customer Data Copied After Employee Social Engineering Attack",
+      "category": "data_breach",
+      "hashtag": "#DataBreach",
+      "severity": "high",
+      "india_relevant": true,
+      "reported_date": "Dec 31, 2026",
+      "published_iso": "2026-12-31T10:11:07+00:00",
+      "published_at_iso": "2027-01-02T03:42:34.376720+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "SecurityWeek",
+      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-zoho-customer-data-copied-after-employee-social.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2026-12-31-zoho-customer-data-copied-after-employee-social-slide-6.png"
+      ],
+      "whatsapp_caption": "🔓 *#DataBreach | Zoho Customer Data Copied After Employee Social Engineering Attack*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* Hackers used social engineering to compromise two employee accounts, allowing them to copy customer information from Zoho's internal systems.\n\n👥 *Who should care:* Zoho customers worldwide, including businesses and professionals in India using the platform, could face targeted phishing.\n\n🔎 *Why this matters:* This incident highlights how credential theft via human manipulation remains one of the most effective bypasses for modern security architectures. Even robust…\n\n⚡ *What this actually means:* The breach stemmed from social engineering targeting specific employee accounts, not a flaw in Zoho's core software infrastructure.\n\n🛡 *What to do now:*\n- Watch out for targeted phishing emails referencing Zoho\n- Verify unexpected requests for account credentials carefully\n- Review official Zoho security updates for further instructions\n\n⛔ *Avoid:* Do not click links in unsolicited messages claiming to be from Zoho\n\n📖 *Full breakdown & verified sources (SecurityWeek):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zoho-customer-data-copied-after-employee-social.html\n_— Tanay Shandilya_"
+    },
     {
       "slug": "2026-12-30-jio-payments-bank-reports-363-crore-theft-in",
       "headline": "Jio Payments Bank reports ₹3.63 crore theft in cyberattack",
@@ -1030,33 +1082,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-sbi-data-leak-exposes-details-of-4280-customers-slide-6.png"
       ],
       "whatsapp_caption": "🔓 *#DataBreach | SBI Data Leak Exposes Details of 4,280 Customers*\n_🗓 Dec 29, 2026 · Severity: MEDIUM · Action: SOON · Relevance: DIRECT · India_\n\n> *Quick summary:* A reported data leak at State Bank of India has impacted 4,280 customers, exposing their information.\n\n👥 *Who should care:* SBI customers in India whose records were part of the leak could face targeted fraud or unauthorized account access.\n\n🔎 *Why this matters:* While 4,280 records represent a relatively small percentage of SBI's massive customer base, targeted leaks are particularly dangerous because fraudsters can use…\n\n⚡ *What this actually means:* The incident is limited to 4,280 specific customer records, and a data leak exposes information rather than automatically granting direct access to bank funds.\n\n🛡 *What to do now:*\n- Review SBI account statements for unauthorized transactions\n- Ignore unsolicited calls asking for banking credentials\n- Report suspicious communications to cybercrime.gov.in\n\n⛔ *Avoid:* Do not share OTPs, PINs, or passwords with anyone claiming to call from SBI\n\n📖 *Full breakdown & verified sources (The Hans India):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-sbi-data-leak-exposes-details-of-4280-customers.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2026-12-31-zerotier-discloses-security-breach-linked-to",
-      "headline": "ZeroTier Discloses Security Breach Linked to Suspected Zero-Day Exploit",
-      "category": "data_breach",
-      "hashtag": "#DataBreach",
-      "severity": "high",
-      "india_relevant": true,
-      "reported_date": "Dec 31, 2026",
-      "published_iso": "2026-12-31T15:17:26+00:00",
-      "published_at_iso": "2026-12-31T18:24:46.446598+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T07:55:27.753027+00:00",
-      "source_name": "The Hacker News",
-      "blog_url": "https://tanayshandilya.github.io/posts/2026-12-31-zerotier-discloses-security-breach-linked-to.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to.png",
-      "slide_count": 7,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-6.png",
-        "https://tanayshandilya.github.io/cards/2026-12-31-zerotier-discloses-security-breach-linked-to-slide-7.png"
-      ],
-      "whatsapp_caption": "🔓 *#DataBreach | ZeroTier Discloses Security Breach Linked to Suspected Zero-Day Exploit*\n_🗓 Dec 31, 2026 · Severity: HIGH · Action: SOON · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* ZeroTier disclosed an unauthorized intrusion into its Legacy Central platform between December 18 and 22, 2026, leveraging a suspected zero-day flaw.\n\n👥 *Who should care:* Administrators and users managing virtual private networks through ZeroTier's Legacy Central platform could be affected.\n\n🔎 *Why this matters:* Infrastructure-level incidents on networking platforms highlight the inherent risks of centralized management planes. Even when end-to-end traffic encryption remains…\n\n⚡ *What this actually means:* The breach impacted internal management databases and billing data, prompting network recreation as a precaution for administrative control integrity.\n\n🛡 *What to do now:*\n- Review ZeroTier account advisory guidelines\n- Recreate affected virtual networks\n- Rotate administrative credentials promptly\n\n⛔ *Avoid:* Avoid ignoring provider migration recommendations\n\n📖 *Full breakdown & verified sources (The Hacker News):*\nhttps://tanayshandilya.github.io/posts/2026-12-31-zerotier-discloses-security-breach-linked-to.html\n_— Tanay Shandilya_"
     }
   ]
 }

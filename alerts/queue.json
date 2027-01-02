@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T17:00:15.832958+00:00",
+  "generated_at": "2027-01-02T17:00:21.828440+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
+  "unposted_count": 2,
   "unposted_items": [
     {
       "slug": "2027-01-02-bank-of-maharashtra-faces-reported-cyberattack",
@@ -30,6 +30,32 @@
         "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Bank of Maharashtra Faces Reported Cyberattack*\n_🗓 Jan 2, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Deccan Herald reports a cyberattack targeting Bank of Maharashtra, but specifics have not been disclosed.\n\n👥 *Who should care:* Indian customers of Bank of Maharashtra could be affected if personal data was accessed.\n\n🔎 *Why this matters:* The lack of concrete information means readers should not assume their accounts are compromised, but they should recognize that a reputable bank is under…\n\n⚡ *What this actually means:* There is no confirmed evidence of data loss yet; the bank is still investigating and may not have been breached.\n\n🛡 *What to do now:*\n- Enable two‑factor authentication on your bank account.\n- Review recent statements for unauthorized transactions.\n\n⛔ *Avoid:* Do not share personal or banking details with unsolicited callers.\n\n📖 *Full breakdown & verified sources (Deccan Herald):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi",
+      "headline": "Maharashtra Cyber Arrests Second Suspect in SBI Data Breach Probe",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T15:01:26+00:00",
+      "published_at_iso": "2027-01-02T16:59:44.032988+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Livemint",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-6.png"
+      ],
+      "whatsapp_caption": "🔄 *UPDATE* · ⚠️ *#CyberAttack | Maharashtra Cyber Arrests Second Suspect in SBI Data Breach Probe*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Maharashtra Cyber arrested a second suspect, expanding the ongoing investigation into the alleged State Bank of India data breach.\n\n👥 *Who should care:* Bank customers in India may experience heightened security scrutiny or concerns regarding leaked customer records as the probe widens.\n\n🔎 *Why this matters:* The progression from an initial arrest to a widening multi-suspect investigation highlights how digital crimes frequently involve distributed networks rather than…\n\n⚡ *What this actually means:* An investigation into leaked customer data records does not inherently mean your direct credentials or banking pins have been exposed.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or share bank credentials with callers claiming to help with the data breach\n\n📖 *Full breakdown & verified sources (Livemint):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html\n_— Tanay Shandilya_"
     }
   ],
   "items": [
@@ -58,6 +84,32 @@
         "https://tanayshandilya.github.io/cards/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack-slide-6.png"
       ],
       "whatsapp_caption": "⚠️ *#CyberAttack | Bank of Maharashtra Faces Reported Cyberattack*\n_🗓 Jan 2, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Deccan Herald reports a cyberattack targeting Bank of Maharashtra, but specifics have not been disclosed.\n\n👥 *Who should care:* Indian customers of Bank of Maharashtra could be affected if personal data was accessed.\n\n🔎 *Why this matters:* The lack of concrete information means readers should not assume their accounts are compromised, but they should recognize that a reputable bank is under…\n\n⚡ *What this actually means:* There is no confirmed evidence of data loss yet; the bank is still investigating and may not have been breached.\n\n🛡 *What to do now:*\n- Enable two‑factor authentication on your bank account.\n- Review recent statements for unauthorized transactions.\n\n⛔ *Avoid:* Do not share personal or banking details with unsolicited callers.\n\n📖 *Full breakdown & verified sources (Deccan Herald):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.html\n_— Tanay Shandilya_"
+    },
+    {
+      "slug": "2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi",
+      "headline": "Maharashtra Cyber Arrests Second Suspect in SBI Data Breach Probe",
+      "category": "cyber_attack",
+      "hashtag": "#CyberAttack",
+      "severity": "medium",
+      "india_relevant": true,
+      "reported_date": "Jan 2, 2027",
+      "published_iso": "2027-01-02T15:01:26+00:00",
+      "published_at_iso": "2027-01-02T16:59:44.032988+00:00",
+      "whatsapp_posted": false,
+      "whatsapp_posted_at": "",
+      "source_name": "Livemint",
+      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html",
+      "card_url": "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.png",
+      "slide_count": 6,
+      "slide_urls": [
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-1.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-2.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-3.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-4.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-5.png",
+        "https://tanayshandilya.github.io/cards/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi-slide-6.png"
+      ],
+      "whatsapp_caption": "🔄 *UPDATE* · ⚠️ *#CyberAttack | Maharashtra Cyber Arrests Second Suspect in SBI Data Breach Probe*\n_🗓 Jan 2, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Maharashtra Cyber arrested a second suspect, expanding the ongoing investigation into the alleged State Bank of India data breach.\n\n👥 *Who should care:* Bank customers in India may experience heightened security scrutiny or concerns regarding leaked customer records as the probe widens.\n\n🔎 *Why this matters:* The progression from an initial arrest to a widening multi-suspect investigation highlights how digital crimes frequently involve distributed networks rather than…\n\n⚡ *What this actually means:* An investigation into leaked customer data records does not inherently mean your direct credentials or banking pins have been exposed.\n\n🛡 *What to do now:*\n- Verify details through official notifications or advisories\n- Apply official software or app updates if your product is listed\n- Avoid clicking unverified links sharing urgent warnings\n\n⛔ *Avoid:* Do not panic or share bank credentials with callers claiming to help with the data breach\n\n📖 *Full breakdown & verified sources (Livemint):*\nhttps://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html\n_— Tanay Shandilya_"
     },
     {
       "slug": "2027-01-02-italian-utility-a2a-confirms-customer-data",
@@ -793,32 +845,6 @@
         "https://tanayshandilya.github.io/cards/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities-slide-7.png"
       ],
       "whatsapp_caption": "🛠️ *#TechAdvisory | PaperCut Patches Seven Zero-Day Vulnerabilities in Urgent Update*\n_🗓 Dec 29, 2026 · Severity: HIGH · Action: IMMEDIATE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* PaperCut has released security updates to address seven vulnerabilities that were targeted in active zero-day attacks.\n\n👥 *Who should care:* Enterprises and organizations utilizing PaperCut print management servers face potential exposure if systems remain unpatched.\n\n🔎 *Why this matters:* Enterprise printing infrastructure is frequently overlooked during routine vulnerability management cycles, yet it represents a critical boundary. Treating print…\n\n⚡ *What this actually means:* This advisory strictly concerns enterprise-grade PaperCut print management server software and requires action from organizational IT staff.\n\n🛡 *What to do now:*\n- Review PaperCut advisory and identify affected servers\n- Apply official vendor patches immediately\n- Audit server access logs for anomalous activity\n\n⛔ *Avoid:* Do not delay patch deployment on production print servers\n\n🧑‍💻 *Technical note:* Vendor: PaperCut\n\n📖 *Full breakdown & verified sources (BleepingComputer):*\nhttps://tanayshandilya.github.io/posts/2026-12-29-papercut-patches-seven-zero-day-vulnerabilities.html\n_— Tanay Shandilya_"
-    },
-    {
-      "slug": "2027-01-01-india-prepares-new-it-regulations-to-target",
-      "headline": "India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams",
-      "category": "policy_update",
-      "hashtag": "#PolicyUpdate",
-      "severity": "info",
-      "india_relevant": true,
-      "reported_date": "Jan 1, 2027",
-      "published_iso": "2027-01-01T07:18:58+00:00",
-      "published_at_iso": "2027-01-01T11:23:27.028003+00:00",
-      "whatsapp_posted": true,
-      "whatsapp_posted_at": "2027-01-01T11:28:19.449216+00:00",
-      "source_name": "Outlook Money",
-      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-india-prepares-new-it-regulations-to-target-slide-6.png"
-      ],
-      "whatsapp_caption": "📜 *#PolicyUpdate | India Prepares New IT Regulations to Target Deepfakes and Digital Arrest Scams*\n_🗓 Jan 1, 2027 · Severity: INFO · Action: INFORMATIONAL · Relevance: GENERAL AWARENESS · India_\n\n> *Quick summary:* Union Minister Ashwini Vaishnaw announced that a new IT law will soon be introduced in India to mandate rapid platform action against deepfakes and digital arrest scams.\n\n👥 *Who should care:* Digital platforms, intermediaries, and internet users across India will soon see stricter compliance timelines for handling cyber fraud content.\n\n🔎 *Why this matters:* Legislation alone cannot eliminate sophisticated fraud schemes, but shortening platform response windows drastically reduces the window of exposure for victims. When…\n\n⚡ *What this actually means:* This is a policy announcement for upcoming legislation; platforms are not yet bound by the new mandates until the law is formally enacted.\n\n🛡 *What to do now:*\n- Review official regulator notifications and deadlines\n- Align internal data consent and governance policies with updated rules\n- Track official CERT-In or statutory implementation guidance\n\n⛔ *Avoid:* Do not assume online platforms are currently operating under the new statutory timelines.\n\n📖 *Full breakdown & verified sources (Outlook Money):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-india-prepares-new-it-regulations-to-target.html\n_— Tanay Shandilya_"
     }
   ]
 }

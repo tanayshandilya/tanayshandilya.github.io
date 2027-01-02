@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | Maharashtra Cyber Arrests Second Suspect in SBI Data Breach Probe</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-maharashtra-cyber-arrests-second-suspect-in-sbi.html</guid>
+      <pubDate>Sat, 02 Jan 2027 15:01:26 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>Maharashtra Cyber officials arrested a second suspect as their investigation into an alleged State Bank of India data breach expands. Impact: Bank customers in India may experience heightened security scrutiny or concerns regarding leaked customer records as the probe widens.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Bank of Maharashtra Faces Reported Cyberattack</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-bank-of-maharashtra-faces-reported-cyberattack.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 13:47:54 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>Following widespread login issues, ICICI Bank confirmed that the disruption was caused by an internal technical glitch rather than a cyber attack. Impact: ICICI Bank mobile application users in India who faced sudden login disruptions are affected by this clarification.</description>
-    </item>
-    <item>
-      <title>#ScamAlert | Court Confirms Life Sentence in Rs 1 Crore Digital Arrest Scam</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-court-confirms-life-sentence-in-rs-1-crore.html</guid>
-      <pubDate>Thu, 31 Dec 2026 13:00:36 +0000</pubDate>
-      <category>#ScamAlert</category>
-      <description>A digital arrest scam that demanded a Rs 1 crore payment was exposed; the Calcutta High Court upheld the perpetrator’s life sentence. Impact: Anyone in India who received fake arrest notices or payment demands could be targeted.</description>
     </item>
   </channel>
 </rss>

@@ -6,6 +6,14 @@
     <description>Plain-English cybersecurity alerts with step-by-step checklists and technical breakdowns.</description>
     <language>en-IN</language>
     <item>
+      <title>#CyberAttack | AlmaLinux Resets Bug Tracker Passwords After Suspected Zero-Day Breach</title>
+      <link>https://tanayshandilya.github.io/posts/2027-01-02-almalinux-resets-bug-tracker-passwords-after.html</link>
+      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-almalinux-resets-bug-tracker-passwords-after.html</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:38 +0000</pubDate>
+      <category>#CyberAttack</category>
+      <description>AlmaLinux reset passwords for all accounts on its public bug tracker after attackers compromised the site using a suspected zero-day flaw in MantisBT. Impact: Developers and contributors who have logged into the AlmaLinux bug tracking system must reset their credentials.</description>
+    </item>
+    <item>
       <title>#CyberAttack | Craftsman Automation and DR Axion India Report Ransomware Attacks</title>
       <link>https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html</link>
       <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2027-01-02-craftsman-automation-and-dr-axion-india-report.html</guid>
@@ -236,14 +244,6 @@
       <pubDate>Thu, 31 Dec 2026 11:19:07 +0000</pubDate>
       <category>#TechAdvisory</category>
       <description>Major Indian banks are experiencing digital outages, disrupting online banking platforms and digital transaction channels for customers. Impact: Bank customers across India may experience failed digital transactions, login errors, and delayed mobile banking services.</description>
-    </item>
-    <item>
-      <title>#CyberAttack | European Banks Restrict Online Services Amid Surge in Cyberattacks</title>
-      <link>https://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html</link>
-      <guid isPermaLink="true">https://tanayshandilya.github.io/posts/2026-12-31-european-banks-restrict-online-services-amid.html</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
-      <category>#CyberAttack</category>
-      <description>At least 18 banks in six European countries restricted online services over two weeks due to security breaches and AI-driven disruption concerns. Impact: International customers and global travelers relying on European financial portals may experience temporary online banking access issues.</description>
     </item>
   </channel>
 </rss>

@@ -1,37 +1,10 @@
 {
-  "generated_at": "2027-01-02T14:24:27.318109+00:00",
+  "generated_at": "2027-01-02T14:24:53.853873+00:00",
   "whatsapp_channel_url": "https://whatsapp.com/channel/0029Va6npeSCMY0MD7YfkV0q",
   "telegram_channel_url": "https://t.me/imtanayshandilya",
   "count": 30,
-  "unposted_count": 1,
-  "unposted_items": [
-    {
-      "slug": "2027-01-01-icici-bank-services-restored-after-technical",
-      "headline": "ICICI Bank Services Restored After Technical Glitch Causes Outage",
-      "category": "tech_advisory",
-      "hashtag": "#TechAdvisory",
-      "severity": "medium",
-      "india_relevant": true,
-      "reported_date": "Jan 1, 2027",
-      "published_iso": "2027-01-01T11:01:50+00:00",
-      "published_at_iso": "2027-01-02T14:03:36.143511+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
-      "source_name": "Business Today",
-      "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-icici-bank-services-restored-after-technical.html",
-      "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical.png",
-      "slide_count": 6,
-      "slide_urls": [
-        "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical-slide-1.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical-slide-2.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical-slide-3.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical-slide-4.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical-slide-5.png",
-        "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical-slide-6.png"
-      ],
-      "whatsapp_caption": "🛠️ *#TechAdvisory | ICICI Bank Services Restored After Technical Glitch Causes Outage*\n_🗓 Jan 1, 2027 · Severity: MEDIUM · Action: ROUTINE · Relevance: CONDITIONAL · India_\n\n> *Quick summary:* ICICI Bank services experienced a temporary technical glitch that disrupted operations, leading to initial concerns about a potential cyberattack.\n\n👥 *Who should care:* ICICI Bank customers in India experienced disruptions while attempting to access digital or banking services during the glitch.\n\n🔎 *Why this matters:* Public reactions to banking outages frequently jump straight to severe cyberattacks due to heightened anxiety around digital financial security. However, complex IT…\n\n⚡ *What this actually means:* IT infrastructure glitches and software bugs occur frequently in large banking networks and are usually resolved without any malicious breach of security.\n\n🛡 *What to do now:*\n- Log into official ICICI net banking to check transaction history.\n- Verify that pending fund transfers completed successfully.\n- Report any persistent balance discrepancies directly to the bank.\n\n⛔ *Avoid:* Do not panic or share unverified social media claims about cyberattacks.\n\n📖 *Full breakdown & verified sources (Business Today):*\nhttps://tanayshandilya.github.io/posts/2027-01-01-icici-bank-services-restored-after-technical.html\n_— Tanay Shandilya_"
-    }
-  ],
+  "unposted_count": 0,
+  "unposted_items": [],
   "items": [
     {
       "slug": "2027-01-02-italian-utility-a2a-confirms-customer-data",
@@ -226,8 +199,8 @@
       "reported_date": "Jan 1, 2027",
       "published_iso": "2027-01-01T11:01:50+00:00",
       "published_at_iso": "2027-01-02T14:03:36.143511+00:00",
-      "whatsapp_posted": false,
-      "whatsapp_posted_at": "",
+      "whatsapp_posted": true,
+      "whatsapp_posted_at": "2027-01-02T14:24:48.257086+00:00",
       "source_name": "Business Today",
       "blog_url": "https://tanayshandilya.github.io/posts/2027-01-01-icici-bank-services-restored-after-technical.html",
       "card_url": "https://tanayshandilya.github.io/cards/2027-01-01-icici-bank-services-restored-after-technical.png",
